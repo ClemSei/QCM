@@ -30,8 +30,10 @@ sont justes. L’explication est facultative.
 ```
 
 Les 160 questions du texte transmis ont été ajoutées à DIP et réparties entre les
-quatre chapitres relevés dans le cours. Contrats Spéciaux et Procédure Civile sont
-configurées, en attente de leurs chapitres et QCM.
+quatre chapitres relevés dans le cours. Contrats Spéciaux contient 90 questions
+fondées sur les PDF du cours, réparties entre l’introduction et la formation de la
+vente, les avant-contrats, les effets et garanties de la vente, et le contrat
+d’entreprise. Procédure Civile reste en attente de ses chapitres et QCM.
 
 Pour une seule bonne réponse, `answer` peut aussi être une chaîne :
 `"answer": "Option B"`.

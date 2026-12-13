@@ -2114,7 +2114,1324 @@ QCM_DATA = {
     ]
   },
   "Contrats Spéciaux": {
-    "Chapitre à compléter": []
+    "Introduction et formation de la vente": [
+      {
+        "question": "Quelle(s) règle(s) décrit(vent) correctement l’articulation entre droit commun et droit spécial des contrats ?",
+        "options": [
+          "Selon l’article 1105 du Code civil, les règles particulières s’appliquent sous réserve des règles générales.",
+          "Les règles spéciales écartent les règles générales lorsqu’elles sont incompatibles.",
+          "Le droit commun ne s’applique jamais aux contrats spéciaux.",
+          "Un contrat doit nécessairement porter le nom d’un contrat prévu par la loi pour être valable."
+        ],
+        "answer": [
+          "Les règles spéciales écartent les règles générales lorsqu’elles sont incompatibles.",
+          "Selon l’article 1105 du Code civil, les règles particulières s’appliquent sous réserve des règles générales."
+        ],
+        "explanation": "Les règles générales s’appliquent sous réserve des règles particulières ; le droit commun comble notamment les lacunes du régime spécial."
+      },
+      {
+        "question": "Quelle(s) affirmation(s) distingue(nt) correctement les contrats nommés, innommés et sui generis ?",
+        "options": [
+          "Un contrat nommé est prévu par un texte et dispose d’un régime juridique propre.",
+          "Un contrat innommé est nécessairement nul faute de régime spécial.",
+          "Un contrat innommé peut être rapproché par analogie d’un contrat nommé.",
+          "Un contrat sui generis est entièrement régi par le régime légal de la vente."
+        ],
+        "answer": [
+          "Un contrat nommé est prévu par un texte et dispose d’un régime juridique propre.",
+          "Un contrat innommé peut être rapproché par analogie d’un contrat nommé."
+        ],
+        "explanation": "Un contrat innommé reste valable sous l’empire du droit commun ; sui generis désigne un contrat conçu comme autonome."
+      },
+      {
+        "question": "Que signifie qualifier un contrat ?",
+        "options": [
+          "Rechercher, à partir des faits, la catégorie juridique correspondant à l’opération.",
+          "Choisir librement le régime le plus avantageux pour chaque partie.",
+          "Déterminer les règles applicables en identifiant l’obligation principale et les éléments essentiels.",
+          "Se fier exclusivement au titre donné au document par les parties."
+        ],
+        "answer": [
+          "Rechercher, à partir des faits, la catégorie juridique correspondant à l’opération.",
+          "Déterminer les règles applicables en identifiant l’obligation principale et les éléments essentiels."
+        ],
+        "explanation": "La qualification repose sur le contenu réel de l’accord, et non uniquement sur son intitulé."
+      },
+      {
+        "question": "Quels principes peuvent guider la qualification lorsque plusieurs obligations sont présentes dans un contrat ?",
+        "options": [
+          "L’obligation accessoire suit en principe le régime de l’obligation principale.",
+          "La prestation la plus importante peut attirer à elle la prestation secondaire.",
+          "Toute prestation doit recevoir simultanément le régime de chacun des contrats auxquels elle ressemble.",
+          "Le juge peut s’appuyer sur des critères spéciaux forgés par la jurisprudence."
+        ],
+        "answer": [
+          "L’obligation accessoire suit en principe le régime de l’obligation principale.",
+          "La prestation la plus importante peut attirer à elle la prestation secondaire.",
+          "Le juge peut s’appuyer sur des critères spéciaux forgés par la jurisprudence."
+        ],
+        "explanation": "Les adages accessorium sequitur principale et major pars trahit ad se minorem aident à dégager l’obligation principale."
+      },
+      {
+        "question": "Quelle(s) proposition(s) correspond(ent) au droit positif concernant la qualification des contrats mixtes ?",
+        "options": [
+          "La qualification unitaire est le principe, notamment pour la vente et le contrat d’entreprise.",
+          "La qualification distributive consiste à appliquer un régime distinct à chaque prestation ou phase.",
+          "La qualification cumulative permet de choisir le régime de la vente pour la formation et celui de l’entreprise pour les garanties.",
+          "La qualification distributive est systématiquement imposée par le droit positif actuel."
+        ],
+        "answer": [
+          "La qualification unitaire est le principe, notamment pour la vente et le contrat d’entreprise.",
+          "La qualification distributive consiste à appliquer un régime distinct à chaque prestation ou phase."
+        ],
+        "explanation": "La qualification ne peut pas être cumulative ; la méthode distributive généralisée relève de l’avant-projet de réforme de 2022, non en vigueur."
+      },
+      {
+        "question": "Quelle(s) affirmation(s) sur la classification des contrats spéciaux est(sont) exacte(s) ?",
+        "options": [
+          "La distinction entre obligation de donner et obligation de faire a été abandonnée comme classification centrale après la réforme de 2016.",
+          "Le cours distingue pédagogiquement les contrats translatifs de propriété et les contrats de prestation de service.",
+          "Tous les contrats de prestation de service sont dépourvus de toute obligation accessoire de délivrance.",
+          "La vente et le contrat d’entreprise appartiennent nécessairement à la même famille."
+        ],
+        "answer": [
+          "La distinction entre obligation de donner et obligation de faire a été abandonnée comme classification centrale après la réforme de 2016.",
+          "Le cours distingue pédagogiquement les contrats translatifs de propriété et les contrats de prestation de service."
+        ],
+        "explanation": "La frontière entre les deux familles pédagogiques n’est pas totalement étanche."
+      },
+      {
+        "question": "Quelle(s) proposition(s) décrit(vent) correctement l’évolution historique des contrats spéciaux ?",
+        "options": [
+          "En droit romain, seuls certains contrats nommés ouvraient une action en justice.",
+          "Le Code civil de 1804 a développé un socle général du droit des contrats.",
+          "L’avant-projet de réforme de 2022 est entré en vigueur.",
+          "Un accord innommé est aujourd’hui nécessairement un pacte nu dépourvu d’effet juridique."
+        ],
+        "answer": [
+          "En droit romain, seuls certains contrats nommés ouvraient une action en justice.",
+          "Le Code civil de 1804 a développé un socle général du droit des contrats."
+        ],
+        "explanation": "L’avant-projet de juin 2022 n’a pas été adopté ; le droit actuel permet aux parties de conclure des contrats innommés."
+      },
+      {
+        "question": "Quels sont les éléments essentiels de la vente selon les articles 1582 et 1583 du Code civil ?",
+        "options": [
+          "Une chose.",
+          "Un prix.",
+          "Un acte authentique dans tous les cas.",
+          "La livraison matérielle préalable de la chose."
+        ],
+        "answer": [
+          "Une chose.",
+          "Un prix."
+        ],
+        "explanation": "La vente est en principe consensuelle : elle est parfaite dès l’accord sur la chose et le prix."
+      },
+      {
+        "question": "Quelles conséquences découlent en principe du transfert solo consensu dans une vente ?",
+        "options": [
+          "La propriété passe dès l’accord sur la chose et le prix.",
+          "Le transfert peut intervenir avant le paiement et la livraison.",
+          "Le vendeur conserve toujours les risques jusqu’au paiement intégral.",
+          "Les risques suivent en principe la propriété."
+        ],
+        "answer": [
+          "La propriété passe dès l’accord sur la chose et le prix.",
+          "Le transfert peut intervenir avant le paiement et la livraison.",
+          "Les risques suivent en principe la propriété."
+        ],
+        "explanation": "Le principe connaît des exceptions, notamment pour les choses de genre non individualisées, les choses futures et la réserve de propriété."
+      },
+      {
+        "question": "Quels caractères correspondent classiquement au contrat de vente ?",
+        "options": [
+          "Consensuel, sous réserve d’exceptions légales.",
+          "Synallagmatique, car les parties ont des obligations réciproques.",
+          "Commutatif en principe, même si certaines ventes sont aléatoires.",
+          "Réel, car la remise de la chose est toujours nécessaire à sa formation."
+        ],
+        "answer": [
+          "Consensuel, sous réserve d’exceptions légales.",
+          "Synallagmatique, car les parties ont des obligations réciproques.",
+          "Commutatif en principe, même si certaines ventes sont aléatoires."
+        ],
+        "explanation": "La vente se forme en principe par le seul échange des consentements ; la vente en viager illustre un caractère aléatoire."
+      },
+      {
+        "question": "À quelles conditions une proposition constitue-t-elle une offre de vente ?",
+        "options": [
+          "Elle doit être ferme.",
+          "Elle doit être précise quant à la chose et au prix.",
+          "Elle doit obligatoirement fixer le lieu et la date de livraison.",
+          "Elle doit être faite à une personne nommément désignée."
+        ],
+        "answer": [
+          "Elle doit être ferme.",
+          "Elle doit être précise quant à la chose et au prix."
+        ],
+        "explanation": "Une offre peut être adressée au public ; les modalités secondaires peuvent être réglées par les usages ou les règles supplétives."
+      },
+      {
+        "question": "Une petite annonce précise désigne un véhicule et son prix. Quelle(s) conséquence(s) est/sont possible(s) ?",
+        "options": [
+          "Elle peut constituer une offre faite au public.",
+          "L’acceptation du premier destinataire peut former la vente.",
+          "Elle ne peut jamais lier son auteur car elle n’est pas adressée nominativement.",
+          "Elle vaut nécessairement promesse unilatérale de vente."
+        ],
+        "answer": [
+          "Elle peut constituer une offre faite au public.",
+          "L’acceptation du premier destinataire peut former la vente."
+        ],
+        "explanation": "L’offre au public est possible lorsque ses éléments essentiels sont suffisamment précis et que l’auteur manifeste sa volonté d’être lié."
+      },
+      {
+        "question": "Quel est le mécanisme du double clic pour la formation d’un contrat électronique avec un professionnel ?",
+        "options": [
+          "L’acheteur peut vérifier le détail de sa commande et son prix total.",
+          "L’acheteur peut corriger les erreurs avant de confirmer définitivement.",
+          "Le premier clic forme nécessairement et irrévocablement la vente.",
+          "La confirmation finale intervient après une première étape de vérification."
+        ],
+        "answer": [
+          "L’acheteur peut vérifier le détail de sa commande et son prix total.",
+          "L’acheteur peut corriger les erreurs avant de confirmer définitivement.",
+          "La confirmation finale intervient après une première étape de vérification."
+        ],
+        "explanation": "Les articles 1127-1 et 1127-2 du Code civil imposent un parcours permettant la vérification puis la confirmation."
+      },
+      {
+        "question": "Quelle(s) conséquence(s) entraîne la rétractation fautive d’une offre déjà parvenue à son destinataire ?",
+        "options": [
+          "Elle peut engager la responsabilité extracontractuelle de son auteur.",
+          "Elle empêche néanmoins la conclusion forcée du contrat.",
+          "Le destinataire peut toujours exiger judiciairement la vente.",
+          "L’offre est un contrat dès qu’elle est reçue."
+        ],
+        "answer": [
+          "Elle peut engager la responsabilité extracontractuelle de son auteur.",
+          "Elle empêche néanmoins la conclusion forcée du contrat."
+        ],
+        "explanation": "L’article 1116 permet des dommages-intérêts, mais exclut l’exécution forcée de la vente après révocation fautive de l’offre."
+      },
+      {
+        "question": "Dans quelle(s) situation(s) une offre devient-elle caduque selon l’article 1117 du Code civil ?",
+        "options": [
+          "À l’expiration du délai fixé ou d’un délai raisonnable.",
+          "En cas de décès de son auteur.",
+          "En cas de décès de son destinataire.",
+          "Dès que son auteur reçoit une demande de négociation."
+        ],
+        "answer": [
+          "À l’expiration du délai fixé ou d’un délai raisonnable.",
+          "En cas de décès de son auteur.",
+          "En cas de décès de son destinataire."
+        ],
+        "explanation": "La caducité intervient notamment à l’expiration du délai et en cas de décès de l’offrant ou du destinataire."
+      },
+      {
+        "question": "Quelle(s) affirmation(s) décrit(vent) la condition suspensive en matière de vente ?",
+        "options": [
+          "Elle dépend d’un événement futur et incertain.",
+          "L’obtention d’un prêt immobilier peut en constituer un exemple.",
+          "Depuis 2016, elle produit automatiquement un effet rétroactif à la date du contrat.",
+          "Elle ne peut être purement potestative."
+        ],
+        "answer": [
+          "Elle dépend d’un événement futur et incertain.",
+          "L’obtention d’un prêt immobilier peut en constituer un exemple.",
+          "Elle ne peut être purement potestative."
+        ],
+        "explanation": "Depuis 2016, sauf clause contraire, la condition suspensive accomplie produit ses effets à la date de son accomplissement, sans rétroactivité automatique."
+      },
+      {
+        "question": "Quelle(s) proposition(s) caractérise(nt) la condition résolutoire ?",
+        "options": [
+          "Sa réalisation anéantit en principe rétroactivement la vente.",
+          "Elle dépend d’un événement futur et incertain.",
+          "Son effet rétroactif est exclu dans tous les cas depuis 2016.",
+          "Elle correspond à l’obtention nécessaire d’un prêt pour que la vente naisse."
+        ],
+        "answer": [
+          "Sa réalisation anéantit en principe rétroactivement la vente.",
+          "Elle dépend d’un événement futur et incertain."
+        ],
+        "explanation": "L’article 1304-7 maintient en principe l’effet rétroactif de la condition résolutoire, sous réserve des exceptions prévues."
+      },
+      {
+        "question": "Quel est le régime de principe de la vente à l’essai ?",
+        "options": [
+          "Elle est présumée conclue sous condition suspensive.",
+          "Le vendeur reste propriétaire pendant l’essai si la condition n’est pas réalisée.",
+          "L’acheteur doit toujours justifier objectivement son refus d’agréer.",
+          "Elle est régie par l’article 1588 du Code civil."
+        ],
+        "answer": [
+          "Elle est présumée conclue sous condition suspensive.",
+          "Le vendeur reste propriétaire pendant l’essai si la condition n’est pas réalisée.",
+          "Elle est régie par l’article 1588 du Code civil."
+        ],
+        "explanation": "La condition peut être subjective : l’acheteur n’a généralement pas à justifier son refus."
+      },
+      {
+        "question": "Quelle(s) règle(s) concerne(nt) la vente à l’agréage ?",
+        "options": [
+          "Elle vise notamment certaines denrées qu’il est d’usage de goûter avant l’achat.",
+          "Il n’y a pas de vente tant que l’acheteur n’a pas goûté et agréé la chose.",
+          "Elle est régie par l’article 1587 du Code civil.",
+          "Elle transfère nécessairement la propriété dès la seule remise d’un échantillon."
+        ],
+        "answer": [
+          "Elle vise notamment certaines denrées qu’il est d’usage de goûter avant l’achat.",
+          "Il n’y a pas de vente tant que l’acheteur n’a pas goûté et agréé la chose.",
+          "Elle est régie par l’article 1587 du Code civil."
+        ],
+        "explanation": "L’article 1587 concerne notamment le vin, l’huile et les denrées dont l’usage est de goûter avant l’achat."
+      },
+      {
+        "question": "Quel(s) délai(s) de rétractation figurent dans les supports pour les ventes immobilières et les contrats de consommation concernés ?",
+        "options": [
+          "L’acquéreur non professionnel d’un immeuble bénéficie en principe d’un délai de 10 jours.",
+          "Le délai de rétractation de consommation pour les contrats à distance ou hors établissement est de 14 jours.",
+          "Tout achat entre professionnels ouvre un délai légal général de 30 jours.",
+          "L’exercice de la rétractation à distance ne peut avoir aucun effet sur le transfert de propriété."
+        ],
+        "answer": [
+          "L’acquéreur non professionnel d’un immeuble bénéficie en principe d’un délai de 10 jours.",
+          "Le délai de rétractation de consommation pour les contrats à distance ou hors établissement est de 14 jours."
+        ],
+        "explanation": "Les délais de 10 jours et 14 jours répondent à des régimes distincts ; les risques liés au bien de consommation sont transférés à la prise de possession physique."
+      }
+    ],
+    "Avant-contrats, chose et prix": [
+      {
+        "question": "Quelle(s) caractéristique(s) définit(issent) la promesse unilatérale de vente ?",
+        "options": [
+          "Le promettant accorde au bénéficiaire le droit d’opter pour la conclusion de la vente.",
+          "Le consentement du promettant à la vente est donné dès la promesse.",
+          "Le bénéficiaire est obligé d’acheter dès la signature.",
+          "La promesse est un véritable contrat."
+        ],
+        "answer": [
+          "Le promettant accorde au bénéficiaire le droit d’opter pour la conclusion de la vente.",
+          "Le consentement du promettant à la vente est donné dès la promesse.",
+          "La promesse est un véritable contrat."
+        ],
+        "explanation": "La formation de la vente attend la levée d’option du bénéficiaire, seul consentement manquant."
+      },
+      {
+        "question": "Quelles différences opposent l’offre et la promesse unilatérale de vente ?",
+        "options": [
+          "L’offre n’est pas un contrat, contrairement à la promesse unilatérale.",
+          "La révocation de la promesse pendant le délai d’option n’empêche pas la formation de la vente.",
+          "La rétractation fautive d’une offre permet toujours d’obtenir l’exécution forcée de la vente.",
+          "La promesse unilatérale laisse au bénéficiaire une option d’achat."
+        ],
+        "answer": [
+          "L’offre n’est pas un contrat, contrairement à la promesse unilatérale.",
+          "La révocation de la promesse pendant le délai d’option n’empêche pas la formation de la vente.",
+          "La promesse unilatérale laisse au bénéficiaire une option d’achat."
+        ],
+        "explanation": "La promesse lie le promettant contractuellement ; une offre révoquée fautivement n’ouvre droit qu’à réparation."
+      },
+      {
+        "question": "Quelle formalité s’applique à certaines promesses unilatérales de vente sous signature privée ?",
+        "options": [
+          "La promesse portant sur un immeuble ou un fonds de commerce doit être enregistrée dans les 10 jours de son acceptation par le bénéficiaire.",
+          "Le défaut d’enregistrement dans ce délai est sanctionné par la nullité absolue selon le régime exposé dans le cours.",
+          "La formalité est évitée si la promesse est passée par acte authentique.",
+          "Toutes les promesses portant sur des meubles corporels doivent être enregistrées dans les 10 jours."
+        ],
+        "answer": [
+          "La promesse portant sur un immeuble ou un fonds de commerce doit être enregistrée dans les 10 jours de son acceptation par le bénéficiaire.",
+          "Le défaut d’enregistrement dans ce délai est sanctionné par la nullité absolue selon le régime exposé dans le cours.",
+          "La formalité est évitée si la promesse est passée par acte authentique."
+        ],
+        "explanation": "Les supports présentent cette formalité fiscale pour les PUV sous seing privé portant sur un immeuble, un droit immobilier ou un fonds de commerce."
+      },
+      {
+        "question": "Quelles exigences concernent certaines promesses immobilières de longue durée consenties par une personne physique ?",
+        "options": [
+          "Au-delà de 18 mois, l’acte authentique est obligatoire.",
+          "Une indemnité d’immobilisation d’au moins 5 % du prix doit être prévue.",
+          "Le seuil de 18 mois déclenche automatiquement la nullité sans possibilité de régularisation.",
+          "Ces exigences figurent dans les articles L. 290-1 et L. 290-2 du CCH."
+        ],
+        "answer": [
+          "Au-delà de 18 mois, l’acte authentique est obligatoire.",
+          "Une indemnité d’immobilisation d’au moins 5 % du prix doit être prévue.",
+          "Ces exigences figurent dans les articles L. 290-1 et L. 290-2 du CCH."
+        ],
+        "explanation": "Le non-respect des exigences de forme et d’indemnité est sanctionné par la nullité dans les cas visés."
+      },
+      {
+        "question": "Que se passe-t-il lorsque le bénéficiaire lève régulièrement l’option d’une promesse unilatérale ?",
+        "options": [
+          "La vente est formée par la rencontre des consentements.",
+          "La signature ultérieure chez le notaire est toujours une condition de formation de la vente immobilière.",
+          "Le bénéficiaire peut demander un jugement valant acte de vente si le promettant refuse de réitérer.",
+          "Une vente à un tiers de mauvaise foi peut être annulée si ce tiers connaissait la promesse."
+        ],
+        "answer": [
+          "La vente est formée par la rencontre des consentements.",
+          "Le bénéficiaire peut demander un jugement valant acte de vente si le promettant refuse de réitérer.",
+          "Une vente à un tiers de mauvaise foi peut être annulée si ce tiers connaissait la promesse."
+        ],
+        "explanation": "La vente immobilière est consensuelle ; l’acte authentique sert notamment à la publicité foncière."
+      },
+      {
+        "question": "Quelle est la solution actuelle concernant la rétractation du promettant avant la levée d’option ?",
+        "options": [
+          "La révocation n’empêche pas la formation de la vente si le bénéficiaire lève l’option.",
+          "L’arrêt Cruz de 1993 demeure la solution actuelle pour toutes les promesses.",
+          "Le revirement du 23 juin 2021 a également concerné des promesses antérieures à la réforme de 2016.",
+          "La chambre commerciale a confirmé cette orientation le 15 mars 2023."
+        ],
+        "answer": [
+          "La révocation n’empêche pas la formation de la vente si le bénéficiaire lève l’option.",
+          "Le revirement du 23 juin 2021 a également concerné des promesses antérieures à la réforme de 2016.",
+          "La chambre commerciale a confirmé cette orientation le 15 mars 2023."
+        ],
+        "explanation": "La jurisprudence Cruz, qui refusait l’exécution forcée, a été abandonnée ; l’article 1124 alinéa 2 énonce l’inefficacité de la révocation."
+      },
+      {
+        "question": "Quelle(s) affirmation(s) concerne(nt) l’indemnité d’immobilisation d’une promesse unilatérale ?",
+        "options": [
+          "Elle rémunère l’immobilisation du bien pendant le délai laissé au bénéficiaire.",
+          "Elle est en principe restituée si une condition suspensive telle que l’obtention d’un prêt défaille.",
+          "Elle constitue toujours une clause pénale que le juge peut librement réduire.",
+          "En cas de renonciation libre du bénéficiaire, elle reste généralement acquise au promettant selon le cours."
+        ],
+        "answer": [
+          "Elle rémunère l’immobilisation du bien pendant le délai laissé au bénéficiaire.",
+          "Elle est en principe restituée si une condition suspensive telle que l’obtention d’un prêt défaille.",
+          "En cas de renonciation libre du bénéficiaire, elle reste généralement acquise au promettant selon le cours."
+        ],
+        "explanation": "La jurisprudence citée dans le cours considère qu’elle n’est pas une clause pénale et qu’elle rémunère l’indisponibilité du bien."
+      },
+      {
+        "question": "Quelle(s) proposition(s) décrit(vent) la promesse synallagmatique de vente ?",
+        "options": [
+          "Elle engage réciproquement le vendeur et l’acheteur.",
+          "Elle vaut vente lorsque les parties sont d’accord sur la chose et le prix.",
+          "La somme versée à sa signature constitue en principe un acompte.",
+          "Elle ne peut jamais être assortie d’une condition suspensive."
+        ],
+        "answer": [
+          "Elle engage réciproquement le vendeur et l’acheteur.",
+          "Elle vaut vente lorsque les parties sont d’accord sur la chose et le prix.",
+          "La somme versée à sa signature constitue en principe un acompte."
+        ],
+        "explanation": "La promesse synallagmatique est le compromis de vente ; les parties peuvent néanmoins prévoir des conditions suspensives."
+      },
+      {
+        "question": "Dans quel cas la clause de réitération chez le notaire peut-elle empêcher que la vente soit considérée comme déjà formée ?",
+        "options": [
+          "Lorsque les parties ont expressément érigé l’acte authentique en élément constitutif de leur consentement.",
+          "Lorsque l’acte authentique n’est qu’une modalité de forme ou reporte les effets de la vente.",
+          "Chaque fois qu’une vente porte sur un immeuble.",
+          "Dès lors que les parties ont signé une promesse synallagmatique."
+        ],
+        "answer": [
+          "Lorsque les parties ont expressément érigé l’acte authentique en élément constitutif de leur consentement."
+        ],
+        "explanation": "La rédaction de la clause est déterminante : une simple réitération reporte les effets sans empêcher l’exécution forcée de la vente déjà formée."
+      },
+      {
+        "question": "Quelle(s) proposition(s) définit(issent) le pacte de préférence ?",
+        "options": [
+          "Le promettant s’engage à proposer prioritairement au bénéficiaire de traiter s’il décide de contracter.",
+          "Le propriétaire s’oblige immédiatement à vendre au bénéficiaire à un prix fixé.",
+          "Le pacte constitue un droit de priorité d’origine conventionnelle.",
+          "L’existence du pacte oblige le propriétaire à mettre son bien en vente."
+        ],
+        "answer": [
+          "Le promettant s’engage à proposer prioritairement au bénéficiaire de traiter s’il décide de contracter.",
+          "Le pacte constitue un droit de priorité d’origine conventionnelle."
+        ],
+        "explanation": "Le pacte n’est pas une promesse de vente : le propriétaire reste libre de ne pas vendre."
+      },
+      {
+        "question": "Quelles sanctions peuvent être obtenues en cas de violation d’un pacte de préférence ?",
+        "options": [
+          "Des dommages-intérêts peuvent être demandés au promettant.",
+          "La nullité ou la substitution suppose que le tiers ait connu le pacte et l’intention du bénéficiaire de s’en prévaloir.",
+          "La seule connaissance du pacte par le tiers suffit toujours à obtenir sa substitution.",
+          "La vente au tiers est automatiquement nulle, même si celui-ci ignorait le pacte."
+        ],
+        "answer": [
+          "Des dommages-intérêts peuvent être demandés au promettant.",
+          "La nullité ou la substitution suppose que le tiers ait connu le pacte et l’intention du bénéficiaire de s’en prévaloir."
+        ],
+        "explanation": "L’article 1123 codifie la double connaissance exigée pour obtenir la nullité ou la substitution au tiers."
+      },
+      {
+        "question": "À quoi sert l’action interrogatoire prévue en matière de pacte de préférence ?",
+        "options": [
+          "Un tiers peut demander par écrit au bénéficiaire de confirmer l’existence du pacte et son intention de s’en prévaloir.",
+          "Le délai de réponse doit être raisonnable.",
+          "Le courrier doit indiquer que le silence prive le bénéficiaire de la nullité et de la substitution.",
+          "Le silence vaut automatiquement acceptation de la vente par le bénéficiaire."
+        ],
+        "answer": [
+          "Un tiers peut demander par écrit au bénéficiaire de confirmer l’existence du pacte et son intention de s’en prévaloir.",
+          "Le délai de réponse doit être raisonnable.",
+          "Le courrier doit indiquer que le silence prive le bénéficiaire de la nullité et de la substitution."
+        ],
+        "explanation": "L’action interrogatoire sécurise le tiers, à condition de respecter les mentions et le délai prévus par l’article 1123."
+      },
+      {
+        "question": "Quelle est la solution en cas de conflit entre un pacte de préférence et un droit de préemption légal ?",
+        "options": [
+          "Le droit de préemption légal prime en principe.",
+          "La connaissance du pacte par le titulaire du droit légal suffit à elle seule à faire écarter ce droit.",
+          "Un concert frauduleux ayant pour unique but de faire échec au pacte peut modifier la solution.",
+          "Le pacte de préférence est toujours supérieur à un droit de préemption légal."
+        ],
+        "answer": [
+          "Le droit de préemption légal prime en principe.",
+          "Un concert frauduleux ayant pour unique but de faire échec au pacte peut modifier la solution."
+        ],
+        "explanation": "La seule connaissance du pacte par le titulaire du droit de préemption ne suffit pas à caractériser une fraude."
+      },
+      {
+        "question": "Quelles caractéristiques doit présenter la chose vendue ?",
+        "options": [
+          "Elle doit être déterminée ou déterminable.",
+          "Elle doit être dans le commerce.",
+          "Elle ne doit pas appartenir à autrui au moment de la vente.",
+          "Elle doit toujours exister matériellement au jour de la conclusion."
+        ],
+        "answer": [
+          "Elle doit être déterminée ou déterminable.",
+          "Elle doit être dans le commerce.",
+          "Elle ne doit pas appartenir à autrui au moment de la vente."
+        ],
+        "explanation": "Une chose future peut être vendue ; son transfert de propriété est alors différé jusqu’à son existence et son individualisation."
+      },
+      {
+        "question": "Comment la chose de genre doit-elle être désignée dans une vente ?",
+        "options": [
+          "Par des éléments permettant d’identifier son espèce et sa quantité ou son poids.",
+          "À défaut de précision sur la qualité, le vendeur doit fournir une qualité moyenne.",
+          "Elle doit nécessairement être individualisée avant la conclusion du contrat.",
+          "La vente en bloc d’un ensemble de biens est toujours nulle."
+        ],
+        "answer": [
+          "Par des éléments permettant d’identifier son espèce et sa quantité ou son poids.",
+          "À défaut de précision sur la qualité, le vendeur doit fournir une qualité moyenne."
+        ],
+        "explanation": "L’individualisation de la chose de genre est notamment nécessaire au transfert de propriété, mais pas à la conclusion de la vente."
+      },
+      {
+        "question": "Quelle(s) proposition(s) concerne(nt) la vente de choses hors commerce ou d’activités réglementées ?",
+        "options": [
+          "Le corps humain et les attributs de la personnalité ne peuvent pas faire l’objet d’une vente.",
+          "Certaines activités nécessitent une autorisation attachée au fonds ou à la personne de l’acquéreur.",
+          "La clientèle civile ne peut en aucun cas être cédée.",
+          "Une inaliénabilité conventionnelle doit être temporaire et justifiée par un intérêt sérieux et légitime."
+        ],
+        "answer": [
+          "Le corps humain et les attributs de la personnalité ne peuvent pas faire l’objet d’une vente.",
+          "Certaines activités nécessitent une autorisation attachée au fonds ou à la personne de l’acquéreur.",
+          "Une inaliénabilité conventionnelle doit être temporaire et justifiée par un intérêt sérieux et légitime."
+        ],
+        "explanation": "La jurisprudence admet aujourd’hui la cession de clientèles civiles, sous réserve du respect de la liberté de choix du client."
+      },
+      {
+        "question": "Quel est le régime de la vente de la chose d’autrui selon l’article 1599 du Code civil ?",
+        "options": [
+          "Elle est nulle.",
+          "La nullité est relative et peut être invoquée par l’acheteur.",
+          "L’acheteur qui ignorait que la chose appartenait à autrui peut demander des dommages-intérêts.",
+          "Le véritable propriétaire doit agir en nullité de la vente pour récupérer la chose."
+        ],
+        "answer": [
+          "Elle est nulle.",
+          "La nullité est relative et peut être invoquée par l’acheteur.",
+          "L’acheteur qui ignorait que la chose appartenait à autrui peut demander des dommages-intérêts."
+        ],
+        "explanation": "Le véritable propriétaire agit en revendication ; il n’est pas partie à l’action en nullité réservée à l’acheteur."
+      },
+      {
+        "question": "Quelle(s) affirmation(s) concerne(nt) la chose future et la chose déjà périe ?",
+        "options": [
+          "La vente d’une chose future, telle une vente en l’état futur d’achèvement, peut être valable.",
+          "Si la chose a péri avant la vente, l’article 1601 peut entraîner la nullité.",
+          "Pour une chose de genre non individualisée, le vendeur peut devoir fournir une autre chose de même genre.",
+          "La vente d’une chose future est toujours nulle car la propriété ne peut jamais être transférée ultérieurement."
+        ],
+        "answer": [
+          "La vente d’une chose future, telle une vente en l’état futur d’achèvement, peut être valable.",
+          "Si la chose a péri avant la vente, l’article 1601 peut entraîner la nullité.",
+          "Pour une chose de genre non individualisée, le vendeur peut devoir fournir une autre chose de même genre."
+        ],
+        "explanation": "La solution dépend notamment de l’individualisation de la chose et du moment où elle a péri."
+      },
+      {
+        "question": "Quelles exigences s’appliquent en principe au prix d’une vente isolée ?",
+        "options": [
+          "Il consiste en une somme d’argent.",
+          "Il doit être déterminé ou déterminable sur la base d’éléments objectifs.",
+          "Le juge peut toujours fixer le prix à la place des parties.",
+          "L’absence de prix déterminé ou déterminable peut entraîner la nullité de la vente."
+        ],
+        "answer": [
+          "Il consiste en une somme d’argent.",
+          "Il doit être déterminé ou déterminable sur la base d’éléments objectifs.",
+          "L’absence de prix déterminé ou déterminable peut entraîner la nullité de la vente."
+        ],
+        "explanation": "À la différence du contrat d’entreprise, le juge ne fixe pas le prix d’une vente à la place des parties."
+      },
+      {
+        "question": "Quelle référence peut rendre le prix d’une vente déterminable ?",
+        "options": [
+          "Le cours officiel d’une marchandise au jour de la livraison.",
+          "Le tarif d’un constructeur tiers au contrat de vente.",
+          "Les tarifs du vendeur, qu’il pourrait fixer unilatéralement au jour de la livraison.",
+          "Un mode de calcul qui ne dépend plus de la volonté unilatérale d’une partie."
+        ],
+        "answer": [
+          "Le cours officiel d’une marchandise au jour de la livraison.",
+          "Le tarif d’un constructeur tiers au contrat de vente.",
+          "Un mode de calcul qui ne dépend plus de la volonté unilatérale d’une partie."
+        ],
+        "explanation": "Le prix doit pouvoir être calculé objectivement sans dépendre de la volonté unilatérale du vendeur."
+      },
+      {
+        "question": "Quel est le rôle du tiers dans une vente à dire d’expert au sens de l’article 1592 du Code civil ?",
+        "options": [
+          "Il estime le prix comme mandataire commun des parties.",
+          "Son estimation s’impose en principe aux parties.",
+          "Si le tiers ne peut ou ne veut pas fixer le prix, il n’y a en principe pas de vente.",
+          "Le juge peut toujours réviser librement une estimation qui lui paraît inéquitable."
+        ],
+        "answer": [
+          "Il estime le prix comme mandataire commun des parties.",
+          "Son estimation s’impose en principe aux parties.",
+          "Si le tiers ne peut ou ne veut pas fixer le prix, il n’y a en principe pas de vente."
+        ],
+        "explanation": "L’estimation peut être remise en cause notamment en cas d’erreur grossière, de dol ou de dépassement de pouvoir."
+      },
+      {
+        "question": "Quelle solution résulte des arrêts d’Assemblée plénière du 1er décembre 1995 sur les contrats-cadres ?",
+        "options": [
+          "L’indétermination du prix dans le contrat-cadre n’entraîne pas, à elle seule, sa nullité.",
+          "L’abus dans la fixation du prix peut ouvrir droit à indemnisation ou à la résolution.",
+          "La solution dispense de déterminer le prix dans chaque contrat de vente isolé.",
+          "Cette solution a été reprise à l’article 1164 du Code civil."
+        ],
+        "answer": [
+          "L’indétermination du prix dans le contrat-cadre n’entraîne pas, à elle seule, sa nullité.",
+          "L’abus dans la fixation du prix peut ouvrir droit à indemnisation ou à la résolution.",
+          "Cette solution a été reprise à l’article 1164 du Code civil."
+        ],
+        "explanation": "Le régime des contrats-cadres ne supprime pas l’exigence d’un prix déterminé ou déterminable dans une vente isolée."
+      },
+      {
+        "question": "Dans quelles limites la lésion est-elle admise en matière de vente ?",
+        "options": [
+          "Elle est admise dans certains cas déterminés par la loi, dont la vente immobilière.",
+          "En matière immobilière, le vendeur est protégé s’il a été lésé de plus des 7/12e du juste prix.",
+          "L’acheteur peut demander la rescision pour lésion dans toute vente mobilière.",
+          "L’action immobilière doit être intentée dans les deux ans de la vente."
+        ],
+        "answer": [
+          "Elle est admise dans certains cas déterminés par la loi, dont la vente immobilière.",
+          "En matière immobilière, le vendeur est protégé s’il a été lésé de plus des 7/12e du juste prix.",
+          "L’action immobilière doit être intentée dans les deux ans de la vente."
+        ],
+        "explanation": "La lésion immobilière protège le vendeur, sous réserve des conditions strictes des articles 1674 et suivants."
+      },
+      {
+        "question": "Si une lésion immobilière est établie, quelle option appartient à l’acquéreur ?",
+        "options": [
+          "Accepter la rescision de la vente.",
+          "Conserver l’immeuble en payant le supplément de juste prix, diminué d’un dixième.",
+          "Imposer au vendeur une réduction supplémentaire du prix.",
+          "Faire réévaluer le prix par un expert unique choisi unilatéralement."
+        ],
+        "answer": [
+          "Accepter la rescision de la vente.",
+          "Conserver l’immeuble en payant le supplément de juste prix, diminué d’un dixième."
+        ],
+        "explanation": "Le régime prévoit une procédure d’expertise par trois experts et laisse à l’acquéreur le choix entre rescision et supplément."
+      },
+      {
+        "question": "Quelle(s) distinction(s) entre arrhes, acompte et dédit est/sont exacte(s) ?",
+        "options": [
+          "L’acompte confirme en principe un contrat ferme et définitif.",
+          "Les arrhes permettent en principe à chacune des parties de se dédire, selon le mécanisme de perte ou de restitution du double.",
+          "Le dédit permet à une partie de se délier selon les modalités convenues.",
+          "Les arrhes et l’acompte ont toujours exactement les mêmes effets."
+        ],
+        "answer": [
+          "L’acompte confirme en principe un contrat ferme et définitif.",
+          "Les arrhes permettent en principe à chacune des parties de se dédire, selon le mécanisme de perte ou de restitution du double.",
+          "Le dédit permet à une partie de se délier selon les modalités convenues."
+        ],
+        "explanation": "La qualification de la somme versée dépend des stipulations contractuelles ; dans une promesse synallagmatique, la somme constitue en principe un acompte."
+      }
+    ],
+    "Effets et garanties de la vente": [
+      {
+        "question": "Quel est le principe de transfert de propriété posé par l’article 1196 du Code civil ?",
+        "options": [
+          "Le transfert intervient en principe à la conclusion du contrat.",
+          "Le transfert suppose toujours le paiement intégral du prix.",
+          "Les risques suivent en principe la propriété.",
+          "Le transfert est indépendant de la délivrance matérielle."
+        ],
+        "answer": [
+          "Le transfert intervient en principe à la conclusion du contrat.",
+          "Les risques suivent en principe la propriété.",
+          "Le transfert est indépendant de la délivrance matérielle."
+        ],
+        "explanation": "Le transfert solo consensu peut être différé par la loi, la nature du bien ou la volonté des parties."
+      },
+      {
+        "question": "En cas de double vente d’un immeuble, quelle règle d’opposabilité aux tiers est présentée dans le cours ?",
+        "options": [
+          "Le premier acquéreur à publier son acte l’emporte en principe.",
+          "La mauvaise foi de l’acquéreur qui publie en premier peut faire obstacle à cette priorité.",
+          "Le premier acquéreur à avoir payé le prix l’emporte toujours.",
+          "La règle d’opposabilité aux tiers se confond avec le transfert entre les parties."
+        ],
+        "answer": [
+          "Le premier acquéreur à publier son acte l’emporte en principe.",
+          "La mauvaise foi de l’acquéreur qui publie en premier peut faire obstacle à cette priorité."
+        ],
+        "explanation": "Le transfert entre les parties et l’opposabilité aux tiers sont deux questions distinctes."
+      },
+      {
+        "question": "En cas de double vente d’un meuble, quel acquéreur peut l’emporter à l’égard des tiers ?",
+        "options": [
+          "Le premier acquéreur mis en possession réelle de bonne foi.",
+          "Celui qui a conclu le contrat le plus ancien, sans autre condition.",
+          "Celui qui a payé le prix le plus élevé.",
+          "Celui qui a publié l’acte au service de la publicité foncière."
+        ],
+        "answer": [
+          "Le premier acquéreur mis en possession réelle de bonne foi."
+        ],
+        "explanation": "Le cours rattache cette solution aux articles 1198 et 2276 du Code civil."
+      },
+      {
+        "question": "Quand le transfert de propriété d’une chose de genre intervient-il en principe ?",
+        "options": [
+          "Au moment de la conclusion, même si les biens ne sont pas individualisés.",
+          "Après l’individualisation, par exemple par pesage ou comptage.",
+          "Seulement après paiement intégral du prix dans tous les cas.",
+          "Au jour de la livraison au domicile de l’acheteur."
+        ],
+        "answer": [
+          "Après l’individualisation, par exemple par pesage ou comptage."
+        ],
+        "explanation": "Le transfert des risques est également retardé jusqu’à l’individualisation de la chose de genre."
+      },
+      {
+        "question": "Quel est l’effet d’une clause de réserve de propriété ?",
+        "options": [
+          "Elle peut différer le transfert de propriété jusqu’à la livraison ou au paiement intégral.",
+          "Elle permet au vendeur de revendiquer le bien en cas de défaillance de l’acheteur, selon les conditions applicables.",
+          "Elle supprime automatiquement l’obligation de délivrance du vendeur.",
+          "Elle est incompatible avec une vente à crédit."
+        ],
+        "answer": [
+          "Elle peut différer le transfert de propriété jusqu’à la livraison ou au paiement intégral.",
+          "Elle permet au vendeur de revendiquer le bien en cas de défaillance de l’acheteur, selon les conditions applicables."
+        ],
+        "explanation": "La réserve de propriété est fréquemment stipulée dans les ventes à crédit."
+      },
+      {
+        "question": "Comment l’article 1604 du Code civil définit-il la délivrance ?",
+        "options": [
+          "Comme le transport de la chose vendue en la puissance et possession de l’acheteur.",
+          "Comme la remise nécessairement effectuée au domicile de l’acheteur.",
+          "Comme la mise à disposition de la chose, sauf convention contraire.",
+          "Comme le transfert de propriété au jour du paiement."
+        ],
+        "answer": [
+          "Comme le transport de la chose vendue en la puissance et possession de l’acheteur.",
+          "Comme la mise à disposition de la chose, sauf convention contraire."
+        ],
+        "explanation": "Le vendeur doit conserver la chose avec soin jusqu’à sa remise, conformément à l’article 1197."
+      },
+      {
+        "question": "Quels éléments peuvent être compris dans la délivrance des accessoires de la chose vendue ?",
+        "options": [
+          "Les accessoires matériels attachés au bien selon les règles applicables.",
+          "Certains droits réels et documents administratifs indispensables à l’usage du bien.",
+          "Les actions en justice attachées à la chose.",
+          "Tous les biens appartenant au vendeur, même sans lien avec la chose."
+        ],
+        "answer": [
+          "Les accessoires matériels attachés au bien selon les règles applicables.",
+          "Certains droits réels et documents administratifs indispensables à l’usage du bien.",
+          "Les actions en justice attachées à la chose."
+        ],
+        "explanation": "L’article 1615 prévoit la délivrance des accessoires ; la règle est supplétive et les parties peuvent en convenir autrement."
+      },
+      {
+        "question": "Quelle(s) règle(s) supplétive(s) concerne(nt) les frais, le lieu et le délai de délivrance ?",
+        "options": [
+          "Les frais de délivrance sont en principe à la charge du vendeur.",
+          "Les frais d’enlèvement et de transport sont en principe à la charge de l’acheteur.",
+          "La chose est en principe délivrée au lieu où elle se trouvait au moment de la vente.",
+          "À défaut de date convenue, le consommateur doit toujours attendre un délai supérieur à 30 jours."
+        ],
+        "answer": [
+          "Les frais de délivrance sont en principe à la charge du vendeur.",
+          "Les frais d’enlèvement et de transport sont en principe à la charge de l’acheteur.",
+          "La chose est en principe délivrée au lieu où elle se trouvait au moment de la vente."
+        ],
+        "explanation": "Pour une vente à un consommateur, la livraison intervient à la date convenue ou, à défaut, dans les 30 jours suivant la conclusion."
+      },
+      {
+        "question": "Quelle différence fondamentale oppose le défaut de conformité et le vice caché ?",
+        "options": [
+          "La non-conformité porte sur l’écart entre la chose livrée et les spécifications convenues.",
+          "Le vice caché affecte une chose correspondant à la commande mais impropre à son usage normal ou dont l’usage est diminué.",
+          "Les deux actions peuvent toujours être cumulées pour un même défaut.",
+          "La non-conformité concerne notamment une chose d’une autre identité ou dépourvue d’une qualité promise."
+        ],
+        "answer": [
+          "La non-conformité porte sur l’écart entre la chose livrée et les spécifications convenues.",
+          "Le vice caché affecte une chose correspondant à la commande mais impropre à son usage normal ou dont l’usage est diminué.",
+          "La non-conformité concerne notamment une chose d’une autre identité ou dépourvue d’une qualité promise."
+        ],
+        "explanation": "Le non-cumul évite de contourner le régime de la garantie des vices cachés lorsque le défaut rend la chose impropre à son usage normal."
+      },
+      {
+        "question": "Un immeuble vendu comme raccordé au réseau public ne l’est pas. Quel fondement le cours rattache-t-il à cette situation ?",
+        "options": [
+          "La non-conformité à une caractéristique expressément convenue.",
+          "La garantie des vices cachés dans tous les cas, même si le défaut porte sur une qualité promise.",
+          "La délivrance de la chose conformément aux stipulations contractuelles.",
+          "Une action nécessairement soumise au délai de deux ans des vices cachés."
+        ],
+        "answer": [
+          "La non-conformité à une caractéristique expressément convenue.",
+          "La délivrance de la chose conformément aux stipulations contractuelles."
+        ],
+        "explanation": "L’arrêt Civ. 3e du 28 janvier 2015 retient la non-conformité dans l’exemple du raccordement au tout-à-l’égout."
+      },
+      {
+        "question": "Quelles sanctions peuvent répondre à un manquement à l’obligation de délivrance ?",
+        "options": [
+          "L’exécution forcée en nature.",
+          "La résolution de la vente si les conditions sont réunies.",
+          "Des dommages-intérêts en présence d’un préjudice.",
+          "La réduction judiciaire du prix n’est jamais possible en droit commun."
+        ],
+        "answer": [
+          "L’exécution forcée en nature.",
+          "La résolution de la vente si les conditions sont réunies.",
+          "Des dommages-intérêts en présence d’un préjudice."
+        ],
+        "explanation": "La réfaction du prix est également prévue en cas d’exécution imparfaite par l’article 1223 du Code civil."
+      },
+      {
+        "question": "Quelle(s) proposition(s) décrit(vent) la garantie d’éviction du fait personnel du vendeur ?",
+        "options": [
+          "Elle interdit au vendeur de troubler lui-même la possession paisible de l’acheteur.",
+          "Elle est d’ordre public et ne peut pas être écartée par une clause.",
+          "Elle couvre les troubles de droit et les troubles de fait.",
+          "Elle cesse toujours avec l’expiration d’une clause contractuelle de non-concurrence."
+        ],
+        "answer": [
+          "Elle interdit au vendeur de troubler lui-même la possession paisible de l’acheteur.",
+          "Elle est d’ordre public et ne peut pas être écartée par une clause.",
+          "Elle couvre les troubles de droit et les troubles de fait."
+        ],
+        "explanation": "La garantie légale du fait personnel subsiste même après l’expiration d’une clause de non-concurrence."
+      },
+      {
+        "question": "Quelles conditions caractérisent la garantie d’éviction du fait des tiers ?",
+        "options": [
+          "Le trouble doit être un trouble de droit.",
+          "Le droit invoqué par le tiers doit trouver sa source avant la vente.",
+          "L’acheteur doit ignorer le risque d’éviction lors de l’achat.",
+          "Une simple menace éventuelle du tiers permet toujours une action préventive."
+        ],
+        "answer": [
+          "Le trouble doit être un trouble de droit.",
+          "Le droit invoqué par le tiers doit trouver sa source avant la vente.",
+          "L’acheteur doit ignorer le risque d’éviction lors de l’achat."
+        ],
+        "explanation": "Le trouble doit être actuel ; une simple menace ou la découverte d’un droit susceptible de gêner l’acheteur ne suffit pas."
+      },
+      {
+        "question": "Quelle précaution procédurale doit prendre l’acheteur assigné par un tiers qui revendique le bien ?",
+        "options": [
+          "Appeler immédiatement son vendeur en garantie dans le procès.",
+          "Attendre que la décision soit devenue définitive avant d’informer le vendeur.",
+          "Ne jamais communiquer au vendeur les arguments de défense du tiers.",
+          "Renoncer à toute action contre son vendeur."
+        ],
+        "answer": [
+          "Appeler immédiatement son vendeur en garantie dans le procès."
+        ],
+        "explanation": "Selon l’article 1640, le vendeur peut être libéré s’il prouve qu’il disposait de moyens suffisants pour faire rejeter la demande du tiers."
+      },
+      {
+        "question": "Quelle(s) limite(s) concerne(nt) une clause excluant la garantie d’éviction du fait des tiers ?",
+        "options": [
+          "La clause est nulle si le vendeur connaissait le risque et l’a caché.",
+          "Une clause générale dispense en principe le vendeur de restituer le prix.",
+          "Le vendeur reste en principe tenu de restituer le prix malgré une clause générale.",
+          "Une dispense totale peut être admise si l’acheteur connaissait le danger ou achetait à ses risques et périls."
+        ],
+        "answer": [
+          "La clause est nulle si le vendeur connaissait le risque et l’a caché.",
+          "Le vendeur reste en principe tenu de restituer le prix malgré une clause générale.",
+          "Une dispense totale peut être admise si l’acheteur connaissait le danger ou achetait à ses risques et périls."
+        ],
+        "explanation": "La garantie du fait personnel est d’ordre public, tandis que celle du fait des tiers peut être aménagée dans les limites de l’article 1629."
+      },
+      {
+        "question": "Quelles indemnités peuvent être dues en cas d’éviction totale ?",
+        "options": [
+          "La restitution de l’intégralité du prix, même si le bien a perdu de la valeur.",
+          "La plus-value acquise par le bien avant l’éviction.",
+          "Les frais de contrat et de justice, ainsi que certains dommages-intérêts.",
+          "Le vendeur peut toujours conserver le prix en invoquant une baisse de valeur du bien."
+        ],
+        "answer": [
+          "La restitution de l’intégralité du prix, même si le bien a perdu de la valeur.",
+          "La plus-value acquise par le bien avant l’éviction.",
+          "Les frais de contrat et de justice, ainsi que certains dommages-intérêts."
+        ],
+        "explanation": "Les articles 1630 et suivants organisent une indemnisation étendue de l’acheteur évincé."
+      },
+      {
+        "question": "Quelles sont les trois conditions du vice caché au sens de l’article 1641 du Code civil ?",
+        "options": [
+          "Le défaut doit être suffisamment grave pour rendre la chose impropre à l’usage ou en diminuer fortement l’usage.",
+          "Le défaut doit être caché et non apparent pour l’acheteur.",
+          "Le défaut doit être antérieur à la vente, au moins en germe.",
+          "Le défaut doit nécessairement avoir été connu du vendeur."
+        ],
+        "answer": [
+          "Le défaut doit être suffisamment grave pour rendre la chose impropre à l’usage ou en diminuer fortement l’usage.",
+          "Le défaut doit être caché et non apparent pour l’acheteur.",
+          "Le défaut doit être antérieur à la vente, au moins en germe."
+        ],
+        "explanation": "La connaissance du vice par le vendeur n’est pas une condition de la garantie ; elle influe notamment sur l’octroi de dommages-intérêts."
+      },
+      {
+        "question": "Comment le caractère caché du vice est-il apprécié ?",
+        "options": [
+          "In concreto, notamment selon la qualité de l’acheteur.",
+          "Un acheteur professionnel est frappé d’une présomption simple de connaissance du vice.",
+          "Un acheteur profane doit toujours être assisté d’un expert pour examiner tout bien immobilier.",
+          "Un professionnel peut renverser sa présomption en établissant notamment que le vice était indécelable sans démontage destructif."
+        ],
+        "answer": [
+          "In concreto, notamment selon la qualité de l’acheteur.",
+          "Un acheteur professionnel est frappé d’une présomption simple de connaissance du vice.",
+          "Un professionnel peut renverser sa présomption en établissant notamment que le vice était indécelable sans démontage destructif."
+        ],
+        "explanation": "L’appréciation tient aussi compte de la spécialité de l’acheteur et des circonstances concrètes de la vente."
+      },
+      {
+        "question": "Quelle(s) règle(s) concerne(nt) l’articulation entre vices cachés, erreur et dol ?",
+        "options": [
+          "Lorsque le défaut relève des vices cachés, l’acheteur ne peut pas contourner le régime par une action en erreur sur les qualités essentielles.",
+          "Le dol peut ouvrir une action distincte lorsque le vendeur a intentionnellement dissimulé le vice.",
+          "Le juge est toujours obligé de requalifier d’office l’action en garantie des vices cachés.",
+          "Une garantie commerciale prive le consommateur de la garantie légale des vices cachés."
+        ],
+        "answer": [
+          "Lorsque le défaut relève des vices cachés, l’acheteur ne peut pas contourner le régime par une action en erreur sur les qualités essentielles.",
+          "Le dol peut ouvrir une action distincte lorsque le vendeur a intentionnellement dissimulé le vice."
+        ],
+        "explanation": "Le cours rappelle le non-cumul avec l’erreur, l’option admise en cas de dol et l’absence d’obligation de requalification d’office par le juge."
+      },
+      {
+        "question": "Quels délais encadrent l’action en garantie des vices cachés selon le cours ?",
+        "options": [
+          "Deux ans à compter de la découverte du vice.",
+          "Un délai butoir de vingt ans à compter de la vente initiale.",
+          "Deux ans à compter de la vente, sans égard à la découverte du vice.",
+          "Le délai de deux ans est un délai de prescription, susceptible d’interruption."
+        ],
+        "answer": [
+          "Deux ans à compter de la découverte du vice.",
+          "Un délai butoir de vingt ans à compter de la vente initiale.",
+          "Le délai de deux ans est un délai de prescription, susceptible d’interruption."
+        ],
+        "explanation": "La chambre mixte du 21 juillet 2023 a précisé le double délai et la nature prescriptive du délai de deux ans."
+      },
+      {
+        "question": "Quelles options l’article 1644 offre-t-il à l’acheteur qui invoque un vice caché ?",
+        "options": [
+          "L’action rédhibitoire : rendre la chose et récupérer le prix.",
+          "L’action estimatoire : conserver la chose et obtenir une réduction du prix.",
+          "Le choix appartient en principe à l’acheteur.",
+          "L’acheteur peut imposer simultanément la restitution intégrale et la conservation de la chose."
+        ],
+        "answer": [
+          "L’action rédhibitoire : rendre la chose et récupérer le prix.",
+          "L’action estimatoire : conserver la chose et obtenir une réduction du prix.",
+          "Le choix appartient en principe à l’acheteur."
+        ],
+        "explanation": "L’acheteur choisit entre la résolution et la réduction du prix, sous réserve des exceptions prévues."
+      },
+      {
+        "question": "Quel régime s’applique aux clauses d’exclusion de garantie des vices cachés ?",
+        "options": [
+          "Entre particuliers, une clause peut être valable si le vendeur ignorait le vice.",
+          "Un vendeur professionnel est présumé irréfragablement connaître le vice selon le droit positif présenté dans le cours.",
+          "Un vendeur professionnel peut toujours opposer une clause d’exclusion à un acheteur profane.",
+          "La présomption pesant sur le vendeur professionnel peut engager sa responsabilité en dommages-intérêts."
+        ],
+        "answer": [
+          "Entre particuliers, une clause peut être valable si le vendeur ignorait le vice.",
+          "Un vendeur professionnel est présumé irréfragablement connaître le vice selon le droit positif présenté dans le cours.",
+          "La présomption pesant sur le vendeur professionnel peut engager sa responsabilité en dommages-intérêts."
+        ],
+        "explanation": "La clause est inopposable par le vendeur professionnel à l’acheteur profane ; l’avant-projet de 2022, non en vigueur, envisage une présomption simple."
+      },
+      {
+        "question": "Quelles obligations incombent à l’acheteur concernant le paiement et le retrait de la chose ?",
+        "options": [
+          "Il paie au jour et au lieu prévus par le contrat.",
+          "À défaut de précision, le paiement intervient en principe au lieu et au moment de la délivrance dans une vente au comptant.",
+          "Le vendeur peut retenir la chose tant qu’il n’est pas payé dans le cadre prévu par l’article 1612.",
+          "L’acheteur n’a jamais l’obligation de retirer la chose mise à sa disposition."
+        ],
+        "answer": [
+          "Il paie au jour et au lieu prévus par le contrat.",
+          "À défaut de précision, le paiement intervient en principe au lieu et au moment de la délivrance dans une vente au comptant.",
+          "Le vendeur peut retenir la chose tant qu’il n’est pas payé dans le cadre prévu par l’article 1612."
+        ],
+        "explanation": "L’acheteur doit également retirer la chose ; en matière mobilière, l’absence de retirement au terme convenu peut entraîner la résolution de plein droit."
+      }
+    ],
+    "Contrat d’entreprise et qualifications": [
+      {
+        "question": "Comment l’article 1710 du Code civil définit-il le contrat d’entreprise ?",
+        "options": [
+          "Une partie s’engage à faire quelque chose pour l’autre moyennant un prix convenu.",
+          "L’entrepreneur doit transférer la propriété d’un bien standard à son client.",
+          "Le client est parfois désigné comme maître de l’ouvrage.",
+          "Le contrat porte aussi le nom de louage d’ouvrage dans le Code civil."
+        ],
+        "answer": [
+          "Une partie s’engage à faire quelque chose pour l’autre moyennant un prix convenu.",
+          "Le client est parfois désigné comme maître de l’ouvrage.",
+          "Le contrat porte aussi le nom de louage d’ouvrage dans le Code civil."
+        ],
+        "explanation": "Le contrat d’entreprise est le contrat de prestation de service étudié dans le cours."
+      },
+      {
+        "question": "Quelle(s) évolution(s) historique(s) concerne(nt) le louage d’ouvrage de l’article 1779 ?",
+        "options": [
+          "Le louage de service s’est émancipé pour devenir le contrat de travail.",
+          "Le louage des voituriers a évolué vers le droit des transports.",
+          "Le louage des architectes, entrepreneurs et techniciens constitue le noyau du contrat d’entreprise actuel.",
+          "Les trois catégories de l’article 1779 sont aujourd’hui toutes régies exclusivement par le droit civil des contrats spéciaux."
+        ],
+        "answer": [
+          "Le louage de service s’est émancipé pour devenir le contrat de travail.",
+          "Le louage des voituriers a évolué vers le droit des transports.",
+          "Le louage des architectes, entrepreneurs et techniciens constitue le noyau du contrat d’entreprise actuel."
+        ],
+        "explanation": "Les deux premières catégories ont développé des régimes autonomes, tandis que le troisième pilier demeure au cœur du contrat d’entreprise."
+      },
+      {
+        "question": "Les prestations intellectuelles peuvent-elles relever du contrat d’entreprise ?",
+        "options": [
+          "Oui, depuis la jurisprudence Civ. 3e du 28 février 1984, elles peuvent en relever.",
+          "Non, elles relèvent toujours du mandat en raison de leur nature intellectuelle.",
+          "Un conseil juridique ou une étude d’ingénierie peut constituer un travail intellectuel d’entreprise.",
+          "Le contrat d’entreprise est limité aux tâches matérielles."
+        ],
+        "answer": [
+          "Oui, depuis la jurisprudence Civ. 3e du 28 février 1984, elles peuvent en relever.",
+          "Un conseil juridique ou une étude d’ingénierie peut constituer un travail intellectuel d’entreprise."
+        ],
+        "explanation": "Le contrat d’entreprise couvre des prestations matérielles et intellectuelles."
+      },
+      {
+        "question": "Quels éléments caractérisent le contrat d’entreprise en droit positif selon les supports ?",
+        "options": [
+          "Un travail matériel ou intellectuel.",
+          "Un principe de rémunération en argent.",
+          "L’indépendance de l’entrepreneur et l’absence de représentation juridique du client.",
+          "Un prix nécessairement chiffré dès la conclusion, à peine de nullité."
+        ],
+        "answer": [
+          "Un travail matériel ou intellectuel.",
+          "Un principe de rémunération en argent.",
+          "L’indépendance de l’entrepreneur et l’absence de représentation juridique du client."
+        ],
+        "explanation": "Le prix n’a pas besoin d’être fixé ni déterminable à la formation ; un principe de rémunération suffit en droit positif."
+      },
+      {
+        "question": "Quelle(s) différence(s) distingue(nt) le prix du contrat d’entreprise de celui de la vente ?",
+        "options": [
+          "Dans l’entreprise, le prix peut être déterminé après l’exécution du travail.",
+          "En cas de litige, le juge peut fixer ou réduire le prix de l’entreprise.",
+          "Dans une vente isolée, le prix doit être déterminé ou déterminable à la conclusion.",
+          "Le juge peut toujours fixer le prix d’une vente isolée lorsque les parties ne s’accordent pas."
+        ],
+        "answer": [
+          "Dans l’entreprise, le prix peut être déterminé après l’exécution du travail.",
+          "En cas de litige, le juge peut fixer ou réduire le prix de l’entreprise.",
+          "Dans une vente isolée, le prix doit être déterminé ou déterminable à la conclusion."
+        ],
+        "explanation": "Cette distinction constitue un enjeu majeur de qualification entre vente et contrat d’entreprise."
+      },
+      {
+        "question": "Qu’est-ce qui distingue l’indépendance de l’entrepreneur du lien de subordination du salarié ?",
+        "options": [
+          "L’entrepreneur organise librement son travail et choisit ses moyens.",
+          "L’entrepreneur peut recourir à des sous-traitants.",
+          "Le contrat de travail se caractérise notamment par un lien de subordination.",
+          "L’entrepreneur est nécessairement soumis aux mêmes directives hiérarchiques qu’un salarié."
+        ],
+        "answer": [
+          "L’entrepreneur organise librement son travail et choisit ses moyens.",
+          "L’entrepreneur peut recourir à des sous-traitants.",
+          "Le contrat de travail se caractérise notamment par un lien de subordination."
+        ],
+        "explanation": "L’indépendance est un critère distinctif important du contrat d’entreprise."
+      },
+      {
+        "question": "En quoi le contrat d’entreprise se distingue-t-il du mandat ?",
+        "options": [
+          "L’entrepreneur accomplit un travail sans représenter juridiquement le client.",
+          "Le mandataire peut accomplir des actes juridiques au nom et pour le compte du mandant.",
+          "Le contrat d’entreprise confère toujours un pouvoir de représentation.",
+          "Le simple fait d’agir dans l’intérêt du client transforme le contrat d’entreprise en mandat."
+        ],
+        "answer": [
+          "L’entrepreneur accomplit un travail sans représenter juridiquement le client.",
+          "Le mandataire peut accomplir des actes juridiques au nom et pour le compte du mandant."
+        ],
+        "explanation": "L’absence de représentation, rappelée par Civ. 1re, 19 février 1968, distingue l’entreprise du mandat."
+      },
+      {
+        "question": "Le contrat d’entreprise est-il possible lorsque l’entrepreneur fournit lui-même la matière ?",
+        "options": [
+          "Oui, l’article 1787 du Code civil l’admet.",
+          "Non, dès que l’entrepreneur fournit une matière, le contrat est toujours une vente.",
+          "La question de la frontière avec la vente se pose notamment pour la fabrication d’une chose future.",
+          "Le fait que le client fournisse la matière conduit généralement à retenir l’entreprise."
+        ],
+        "answer": [
+          "Oui, l’article 1787 du Code civil l’admet.",
+          "La question de la frontière avec la vente se pose notamment pour la fabrication d’une chose future.",
+          "Le fait que le client fournisse la matière conduit généralement à retenir l’entreprise."
+        ],
+        "explanation": "La fourniture de matière par l’entrepreneur ne suffit pas à qualifier automatiquement l’accord de vente."
+      },
+      {
+        "question": "Quel critère est aujourd’hui déterminant pour distinguer la vente du contrat d’entreprise portant sur un meuble fabriqué ?",
+        "options": [
+          "Le critère de spécificité, centré sur l’adaptation du travail aux besoins propres du client.",
+          "La comparaison arithmétique entre la valeur des matériaux et celle du travail.",
+          "Le caractère standard ou catalogué du produit, opposé à une réalisation véritablement sur mesure.",
+          "Le seul intitulé donné au contrat par le fabricant."
+        ],
+        "answer": [
+          "Le critère de spécificité, centré sur l’adaptation du travail aux besoins propres du client.",
+          "Le caractère standard ou catalogué du produit, opposé à une réalisation véritablement sur mesure."
+        ],
+        "explanation": "Le critère économique a été abandonné ; la spécificité de l’objet commandé est centrale."
+      },
+      {
+        "question": "Quel rôle le cours attribue-t-il au critère psychologique dans la qualification vente/entreprise ?",
+        "options": [
+          "Il peut être complémentaire : le fabricant travaille-t-il sur les plans et directives du client ?",
+          "Il peut orienter vers l’entreprise lorsque le travail est réalisé selon les directives du client.",
+          "Il remplace toujours le critère de spécificité.",
+          "Il s’agit de mesurer l’état psychologique du client après livraison."
+        ],
+        "answer": [
+          "Il peut être complémentaire : le fabricant travaille-t-il sur les plans et directives du client ?",
+          "Il peut orienter vers l’entreprise lorsque le travail est réalisé selon les directives du client."
+        ],
+        "explanation": "Le critère psychologique est présenté comme un indice complémentaire, et non comme le critère dominant."
+      },
+      {
+        "question": "Pourquoi l’arrêt Alcatel du 6 mars 2001 retient-il la qualification de vente pour la fourniture de câbles ?",
+        "options": [
+          "Les fibres optiques choisies figuraient déjà au catalogue du fournisseur.",
+          "De longues négociations techniques ne suffisent pas à rendre un produit standard spécifique.",
+          "Le client avait fourni toutes les matières premières utilisées.",
+          "La Cour a retenu que toute fabrication de câble constitue nécessairement un contrat d’entreprise."
+        ],
+        "answer": [
+          "Les fibres optiques choisies figuraient déjà au catalogue du fournisseur.",
+          "De longues négociations techniques ne suffisent pas à rendre un produit standard spécifique."
+        ],
+        "explanation": "La spécificité doit être concrètement établie ; des discussions techniques ne transforment pas un produit de catalogue en fabrication sur mesure."
+      },
+      {
+        "question": "Quelle preuve est nécessaire pour retenir la spécificité d’un produit fabriqué pour un client ?",
+        "options": [
+          "Les juges doivent démontrer concrètement l’adaptation du produit aux besoins propres du client.",
+          "Il suffit d’affirmer abstraitement que le produit est spécifique aux exigences du marché.",
+          "Un produit figurant au catalogue est nécessairement du sur-mesure si le client a négocié son prix.",
+          "L’absence de constatations concrètes peut conduire à une cassation pour manque de base légale."
+        ],
+        "answer": [
+          "Les juges doivent démontrer concrètement l’adaptation du produit aux besoins propres du client.",
+          "L’absence de constatations concrètes peut conduire à une cassation pour manque de base légale."
+        ],
+        "explanation": "L’arrêt Com. du 5 décembre 2018 exige une motivation concrète sur les besoins propres auxquels le produit répond."
+      },
+      {
+        "question": "Quelle(s) différence(s) de régime peut entraîner la qualification en vente plutôt qu’en contrat d’entreprise ?",
+        "options": [
+          "L’exigence d’un prix déterminé ou déterminable dès la conclusion.",
+          "L’application éventuelle de la garantie légale des vices cachés en cas de vente.",
+          "La possibilité pour le juge de fixer librement le prix d’une vente isolée.",
+          "Des règles différentes concernant le transfert de propriété et les risques."
+        ],
+        "answer": [
+          "L’exigence d’un prix déterminé ou déterminable dès la conclusion.",
+          "L’application éventuelle de la garantie légale des vices cachés en cas de vente.",
+          "Des règles différentes concernant le transfert de propriété et les risques."
+        ],
+        "explanation": "La qualification affecte notamment le prix, les garanties, les clauses de responsabilité et le transfert de propriété."
+      },
+      {
+        "question": "Quelle proposition décrit correctement la garantie des vices cachés en matière de contrat d’entreprise selon le droit positif présenté ?",
+        "options": [
+          "Elle ne s’applique en principe pas au contrat d’entreprise hors régimes particuliers.",
+          "Le client peut engager la responsabilité contractuelle de l’entrepreneur en établissant une faute.",
+          "Elle s’applique automatiquement à tous les contrats d’entreprise comme à la vente.",
+          "L’avant-projet de 2022 envisage son extension au contrat d’entreprise, mais n’est pas en vigueur."
+        ],
+        "answer": [
+          "Elle ne s’applique en principe pas au contrat d’entreprise hors régimes particuliers.",
+          "Le client peut engager la responsabilité contractuelle de l’entrepreneur en établissant une faute.",
+          "L’avant-projet de 2022 envisage son extension au contrat d’entreprise, mais n’est pas en vigueur."
+        ],
+        "explanation": "Il faut distinguer le droit positif des propositions de l’avant-projet de réforme."
+      },
+      {
+        "question": "Comment le transfert de propriété se distingue-t-il dans une vente et dans un contrat d’entreprise mobilier ?",
+        "options": [
+          "Dans la vente, il intervient en principe à la conclusion, sous réserve d’exceptions.",
+          "Dans l’entreprise, il intervient en principe à la livraison et à la réception de l’ouvrage.",
+          "Dans les deux contrats, le transfert intervient toujours au paiement intégral.",
+          "La nature immobilière de l’ouvrage peut appeler des règles spécifiques."
+        ],
+        "answer": [
+          "Dans la vente, il intervient en principe à la conclusion, sous réserve d’exceptions.",
+          "Dans l’entreprise, il intervient en principe à la livraison et à la réception de l’ouvrage.",
+          "La nature immobilière de l’ouvrage peut appeler des règles spécifiques."
+        ],
+        "explanation": "Le cours souligne des règles distinctes, notamment en matière de risques selon les articles 1788 à 1791."
+      },
+      {
+        "question": "Quelle(s) assimilation(s) légale(s) de contrats d’entreprise ou mixtes est/sont évoquée(s) en droit de la consommation ?",
+        "options": [
+          "Les contrats portant sur des biens à fabriquer ou à produire peuvent être assimilés à une vente pour la garantie légale de conformité.",
+          "Certains contrats mixtes de livraison d’un bien et de prestation de service sont assimilés à une vente pour le droit de rétractation.",
+          "Toute prestation de service est exclue du droit de la consommation.",
+          "Ces assimilations signifient que tous les contrats d’entreprise sont des ventes en droit civil."
+        ],
+        "answer": [
+          "Les contrats portant sur des biens à fabriquer ou à produire peuvent être assimilés à une vente pour la garantie légale de conformité.",
+          "Certains contrats mixtes de livraison d’un bien et de prestation de service sont assimilés à une vente pour le droit de rétractation."
+        ],
+        "explanation": "Ce sont des assimilations propres à certains mécanismes de consommation et non une requalification générale en droit civil."
+      },
+      {
+        "question": "Un client apporte son propre bois à un ébéniste, qui fabrique une table sur mesure. Quelle qualification le cours retient-il généralement ?",
+        "options": [
+          "Un contrat d’entreprise, puisque le client fournit la matière et commande un travail.",
+          "Une vente, puisque le résultat final est une chose mobilière.",
+          "Un mandat, parce que l’ébéniste agit dans l’intérêt du client.",
+          "Un contrat de dépôt, car le bois est remis à l’artisan."
+        ],
+        "answer": [
+          "Un contrat d’entreprise, puisque le client fournit la matière et commande un travail."
+        ],
+        "explanation": "Lorsque le client apporte la matière et commande sa transformation, le contrat d’entreprise est caractérisé."
+      },
+      {
+        "question": "Quelle(s) distinction(s) résume(nt) les frontières entre vente, entreprise, mandat et contrat de travail ?",
+        "options": [
+          "La vente porte principalement sur le transfert de propriété d’un bien contre un prix.",
+          "L’entreprise porte sur un travail réalisé de manière indépendante, sans représentation juridique.",
+          "Le mandat implique un pouvoir de représentation juridique.",
+          "Le contrat de travail se caractérise notamment par l’absence de subordination."
+        ],
+        "answer": [
+          "La vente porte principalement sur le transfert de propriété d’un bien contre un prix.",
+          "L’entreprise porte sur un travail réalisé de manière indépendante, sans représentation juridique.",
+          "Le mandat implique un pouvoir de représentation juridique."
+        ],
+        "explanation": "Le contrat de travail se distingue notamment par l’existence d’un lien de subordination."
+      },
+      {
+        "question": "Un fabricant vend un produit standard figurant à son catalogue après des échanges techniques avec le client. Quelle conclusion est la plus conforme au critère de spécificité ?",
+        "options": [
+          "Les échanges techniques ne suffisent pas, à eux seuls, à caractériser une fabrication sur mesure.",
+          "La présence du produit au catalogue peut orienter vers la vente.",
+          "La qualification d’entreprise s’impose dès qu’une discussion technique a eu lieu.",
+          "Il faut rechercher si le produit répond à des besoins propres et particuliers du client, sans substitut équivalent."
+        ],
+        "answer": [
+          "Les échanges techniques ne suffisent pas, à eux seuls, à caractériser une fabrication sur mesure.",
+          "La présence du produit au catalogue peut orienter vers la vente.",
+          "Il faut rechercher si le produit répond à des besoins propres et particuliers du client, sans substitut équivalent."
+        ],
+        "explanation": "Le critère dominant est concret : objet standard ou produit conçu spécialement pour les besoins propres du donneur d’ordre."
+      },
+      {
+        "question": "Quelle(s) affirmation(s) sur la qualification distributive relève(nt) de l’avant-projet de réforme de 2022 ?",
+        "options": [
+          "Il propose d’appliquer séparément les régimes correspondant aux différentes prestations d’un contrat mixte.",
+          "Il est actuellement en vigueur et a remplacé le principe de qualification unitaire.",
+          "Il envisage d’étendre la garantie des vices cachés au contrat d’entreprise.",
+          "Il doit être présenté comme une règle de droit positif applicable sans réserve."
+        ],
+        "answer": [
+          "Il propose d’appliquer séparément les régimes correspondant aux différentes prestations d’un contrat mixte.",
+          "Il envisage d’étendre la garantie des vices cachés au contrat d’entreprise."
+        ],
+        "explanation": "L’avant-projet de juin 2022 demeure non adopté ; ses propositions doivent être distinguées du droit positif."
+      },
+      {
+        "question": "Un professionnel garde une voiture avant de la réparer. Quelle analyse de qualification est cohérente avec les exemples du cours ?",
+        "options": [
+          "La garde avant la réparation peut relever du dépôt.",
+          "La réparation relève du contrat d’entreprise.",
+          "Les prestations distinctes peuvent conduire à s’interroger sur une qualification distributive, exceptionnelle en droit positif.",
+          "La seule présence d’une garde transforme nécessairement toute l’opération en vente."
+        ],
+        "answer": [
+          "La garde avant la réparation peut relever du dépôt.",
+          "La réparation relève du contrat d’entreprise.",
+          "Les prestations distinctes peuvent conduire à s’interroger sur une qualification distributive, exceptionnelle en droit positif."
+        ],
+        "explanation": "Le dépôt et l’entreprise peuvent coexister dans une opération, mais le droit positif privilégie généralement une qualification unitaire."
+      },
+      {
+        "question": "Quelle(s) règle(s) s’applique(nt) à la rémunération d’un contrat d’entreprise selon le droit positif enseigné ?",
+        "options": [
+          "Le principe d’une rémunération en argent doit être acquis.",
+          "Le prix doit nécessairement être chiffré dans le contrat à peine de nullité.",
+          "Un service gratuit relève en principe d’une autre qualification en droit positif.",
+          "L’avant-projet de 2022 envisage d’admettre le contrat d’entreprise à titre gratuit."
+        ],
+        "answer": [
+          "Le principe d’une rémunération en argent doit être acquis.",
+          "Un service gratuit relève en principe d’une autre qualification en droit positif.",
+          "L’avant-projet de 2022 envisage d’admettre le contrat d’entreprise à titre gratuit."
+        ],
+        "explanation": "L’avant-projet de réforme n’est pas en vigueur ; en droit positif, le principe de rémunération caractérise le contrat d’entreprise."
+      }
+    ]
   },
   "Procédure Civile": {
     "Chapitre à compléter": []
