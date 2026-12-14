@@ -3434,6 +3434,7629 @@ QCM_DATA = {
     ]
   },
   "Procédure Civile": {
-    "Chapitre à compléter": []
+    "Initiative et création de l’instance": [
+      {
+        "question": "Annale 2023-2024 — Comment l’instance civile est-elle en principe introduite ?",
+        "options": [
+          "Par les parties, selon les modes de saisine prévus par les textes.",
+          "Par le juge d’office dans tout litige d’intérêt général.",
+          "Par assignation ou, dans les cas prévus, par requête.",
+          "Par lettre recommandée avec accusé de réception dans toute matière."
+        ],
+        "answer": [
+          "Par les parties, selon les modes de saisine prévus par les textes.",
+          "Par assignation ou, dans les cas prévus, par requête."
+        ],
+        "explanation": "Le principe dispositif réserve l’initiative de l’instance aux parties. La saisine d’office n’existe que dans des hypothèses légales exceptionnelles."
+      },
+      {
+        "question": "Annale 2023-2024 — Quels modes peuvent permettre l’introduction d’une instance devant le tribunal judiciaire ?",
+        "options": [
+          "La présentation volontaire des parties dans les cas admis.",
+          "La déclaration au greffe dans tous les litiges sans avocat.",
+          "La requête lorsque la procédure le permet.",
+          "La requête conjointe."
+        ],
+        "answer": [
+          "La présentation volontaire des parties dans les cas admis.",
+          "La requête lorsque la procédure le permet.",
+          "La requête conjointe."
+        ],
+        "explanation": "Le mode d’introduction dépend de la procédure applicable et des textes qui régissent le litige."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quelle(s) affirmation(s) relative(s) à l’assignation devant le tribunal judiciaire est/sont exacte(s) ?",
+        "options": [
+          "Elle indique les lieu, jour et heure de l’audience à laquelle l’affaire sera appelée.",
+          "Elle expose l’objet de la demande et les moyens en fait et en droit.",
+          "Elle doit toujours être précédée d’une autorisation du juge des requêtes.",
+          "Elle contient le bordereau des pièces invoquées, qui lui est annexé."
+        ],
+        "answer": [
+          "Elle indique les lieu, jour et heure de l’audience à laquelle l’affaire sera appelée.",
+          "Elle expose l’objet de la demande et les moyens en fait et en droit.",
+          "Elle contient le bordereau des pièces invoquées, qui lui est annexé."
+        ],
+        "explanation": "Les mentions obligatoires résultent notamment des articles 54, 56 et 752 du CPC. La requête au juge n’est pas une autorisation générale préalable à toute assignation."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelles mentions doivent figurer dans l’assignation devant le tribunal judiciaire ?",
+        "options": [
+          "Les lieu, jour et heure de l’audience.",
+          "Un bref résumé des faits, à l’exclusion de tout moyen de droit.",
+          "Le bordereau des pièces invoquées, annexé à l’assignation.",
+          "La constitution d’avocat du demandeur dans tous les cas, même lorsque la représentation n’est pas obligatoire."
+        ],
+        "answer": [
+          "Les lieu, jour et heure de l’audience.",
+          "Le bordereau des pièces invoquées, annexé à l’assignation."
+        ],
+        "explanation": "L’assignation expose les moyens en fait et en droit. La constitution d’avocat n’est pas requise dans les procédures sans représentation obligatoire."
+      },
+      {
+        "question": "Annale 2019-2020 — Comment le tribunal judiciaire est-il saisi après la délivrance d’une assignation ?",
+        "options": [
+          "Par la seule signification de l’assignation au défendeur.",
+          "Par la remise au greffe d’une copie de l’assignation pour enrôlement.",
+          "Par l’envoi d’une lettre recommandée au président du tribunal.",
+          "Par l’enregistrement de la décision à intervenir."
+        ],
+        "answer": [
+          "Par la remise au greffe d’une copie de l’assignation pour enrôlement."
+        ],
+        "explanation": "La délivrance de l’assignation et la saisine effective de la juridiction sont deux étapes distinctes."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quel est le principe posé par l’article 750-1 du CPC concernant le préalable amiable ?",
+        "options": [
+          "Dans les matières et sous les seuils prévus par le texte, une tentative préalable de résolution amiable est exigée.",
+          "Une tentative amiable est obligatoire pour toute instance devant le tribunal judiciaire.",
+          "Les exceptions prévues par le texte dispensent de ce préalable dans certaines situations.",
+          "Le préalable amiable interdit ensuite de saisir le tribunal."
+        ],
+        "answer": [
+          "Dans les matières et sous les seuils prévus par le texte, une tentative préalable de résolution amiable est exigée.",
+          "Les exceptions prévues par le texte dispensent de ce préalable dans certaines situations."
+        ],
+        "explanation": "Le préalable de l’article 750-1 ne s’applique pas à toutes les demandes et comporte plusieurs exceptions."
+      },
+      {
+        "question": "Annale 2019-2020 — Dans quelles conditions le ministère public peut-il être à l’origine d’une instance civile ?",
+        "options": [
+          "Il peut agir comme partie principale dans les cas prévus par la loi.",
+          "Il peut intervenir comme partie jointe pour faire connaître son avis.",
+          "Il peut saisir toute juridiction civile à sa seule initiative.",
+          "Son action remplace toujours celle de la partie intéressée."
+        ],
+        "answer": [
+          "Il peut agir comme partie principale dans les cas prévus par la loi.",
+          "Il peut intervenir comme partie jointe pour faire connaître son avis."
+        ],
+        "explanation": "Les articles 422 et 423 CPC encadrent l’action du ministère public ; ils ne consacrent pas un pouvoir général de saisine d’office."
+      }
+    ],
+    "Déroulement, suspension et extinction de l’instance": [
+      {
+        "question": "Annale 2023-2024 — Quelle(s) affirmation(s) relative(s) à l’interruption de l’instance est/sont exacte(s) ?",
+        "options": [
+          "La cessation des fonctions de l’avocat interrompt l’instance lorsque la représentation est obligatoire.",
+          "L’interruption dessaisit définitivement le juge.",
+          "L’interruption peut résulter d’un événement affectant une partie ou son représentant dans les cas prévus par le CPC.",
+          "La dissolution d’une personne morale est toujours assimilée au décès d’une partie."
+        ],
+        "answer": [
+          "La cessation des fonctions de l’avocat interrompt l’instance lorsque la représentation est obligatoire.",
+          "L’interruption peut résulter d’un événement affectant une partie ou son représentant dans les cas prévus par le CPC."
+        ],
+        "explanation": "L’interruption suspend l’instance sans dessaisir le juge. La dissolution d’une personne morale n’est pas automatiquement assimilée au décès d’une personne physique."
+      },
+      {
+        "question": "Annale 2025-2026 photographiée — À quel moment les causes d’interruption de l’instance peuvent-elles produire effet ?",
+        "options": [
+          "Elles peuvent intervenir après l’ouverture des débats dans tous les cas.",
+          "Certaines causes doivent survenir ou être notifiées avant l’ouverture des débats.",
+          "La cessation des fonctions de l’avocat interrompt l’instance lorsque la représentation est obligatoire.",
+          "L’interruption dessaisit le juge de l’affaire."
+        ],
+        "answer": [
+          "Certaines causes doivent survenir ou être notifiées avant l’ouverture des débats.",
+          "La cessation des fonctions de l’avocat interrompt l’instance lorsque la représentation est obligatoire."
+        ],
+        "explanation": "Les articles 369 et 370 CPC distinguent les causes automatiques et celles qui produisent effet à compter de leur notification."
+      },
+      {
+        "question": "Annale photographiée 2022-2023 — Quelle(s) proposition(s) concernant la radiation et le retrait du rôle est/sont exacte(s) ?",
+        "options": [
+          "La radiation peut sanctionner le défaut de diligence des parties.",
+          "Le retrait du rôle peut être demandé par les parties dans les conditions prévues par le CPC.",
+          "La radiation et le retrait du rôle interrompent le délai de péremption.",
+          "La suspension de l’instance suspend nécessairement le délai de péremption."
+        ],
+        "answer": [
+          "La radiation peut sanctionner le défaut de diligence des parties.",
+          "Le retrait du rôle peut être demandé par les parties dans les conditions prévues par le CPC."
+        ],
+        "explanation": "La radiation et le retrait du rôle suspendent l’instance, mais ne suspendent pas par eux-mêmes le délai de péremption."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelle(s) règle(s) concerne(nt) le sursis à statuer ?",
+        "options": [
+          "Il suspend le cours de l’instance jusqu’au terme ou à l’événement fixé.",
+          "Il n’est possible que lorsqu’un texte le prévoit expressément.",
+          "Il peut être ordonné pour une bonne administration de la justice.",
+          "Il constitue une fin de non-recevoir."
+        ],
+        "answer": [
+          "Il suspend le cours de l’instance jusqu’au terme ou à l’événement fixé.",
+          "Il peut être ordonné pour une bonne administration de la justice."
+        ],
+        "explanation": "Le sursis à statuer est une exception de procédure ; il n’est pas limité aux seuls cas expressément prévus par un texte."
+      },
+      {
+        "question": "Annale 2019-2020 — Quelle(s) conséquence(s) entraîne la péremption d’instance ?",
+        "options": [
+          "Elle suppose en principe deux années sans diligences interruptives.",
+          "Elle éteint l’instance mais n’éteint pas, par elle-même, l’action.",
+          "Le juge ne peut jamais la relever d’office.",
+          "Toute diligence accomplie par une partie interrompt nécessairement le délai, même si elle ne fait pas progresser l’instance."
+        ],
+        "answer": [
+          "Elle suppose en principe deux années sans diligences interruptives.",
+          "Elle éteint l’instance mais n’éteint pas, par elle-même, l’action."
+        ],
+        "explanation": "Le délai légal de péremption est de deux ans. La diligence doit manifester une impulsion processuelle pour interrompre le délai."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelle(s) proposition(s) relative(s) au désistement d’instance est/sont exacte(s) ?",
+        "options": [
+          "Il peut être implicite si la volonté de se désister ressort sans équivoque des actes accomplis.",
+          "Il n’a jamais besoin d’être accepté par l’adversaire.",
+          "Le désistement d’appel emporte en principe acquiescement au jugement.",
+          "Les dépens sont en principe supportés par la partie qui se désiste."
+        ],
+        "answer": [
+          "Il peut être implicite si la volonté de se désister ressort sans équivoque des actes accomplis.",
+          "Le désistement d’appel emporte en principe acquiescement au jugement.",
+          "Les dépens sont en principe supportés par la partie qui se désiste."
+        ],
+        "explanation": "Le désistement d’instance doit en principe être accepté si le défendeur a déjà présenté une défense au fond ou une fin de non-recevoir."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quelles propositions décrivent correctement l’acquiescement au jugement ?",
+        "options": [
+          "Il peut être total ou partiel.",
+          "Il peut être implicite si les actes accomplis manifestent sans équivoque la volonté d’acquiescer.",
+          "Il est toujours soumis à l’acceptation de l’adversaire.",
+          "Il emporte renonciation aux voies de recours dans les limites prévues par le CPC."
+        ],
+        "answer": [
+          "Il peut être total ou partiel.",
+          "Il peut être implicite si les actes accomplis manifestent sans équivoque la volonté d’acquiescer.",
+          "Il emporte renonciation aux voies de recours dans les limites prévues par le CPC."
+        ],
+        "explanation": "L’acquiescement porte sur des droits dont la partie a la libre disposition. Il ne se confond pas avec le désistement d’instance."
+      }
+    ],
+    "Contradiction, représentation et communication": [
+      {
+        "question": "Annale 2023-2024 — Quelle(s) affirmation(s) décrit(vent) la procédure orale devant le tribunal judiciaire ?",
+        "options": [
+          "La représentation par avocat n’est en principe pas obligatoire.",
+          "Les parties peuvent toujours s’abstenir de comparaître sans autorisation ni représentation.",
+          "Lorsque les textes le prévoient, les prétentions et moyens peuvent être formulés par écrit sans comparution.",
+          "Les écrits des parties ne jouent aucun rôle dans une procédure orale."
+        ],
+        "answer": [
+          "La représentation par avocat n’est en principe pas obligatoire.",
+          "Lorsque les textes le prévoient, les prétentions et moyens peuvent être formulés par écrit sans comparution."
+        ],
+        "explanation": "La procédure orale n’exclut pas les écrits. Les modalités de dispense de comparution résultent des textes applicables."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quelle(s) proposition(s) concerne(nt) la représentation des parties ?",
+        "options": [
+          "La représentation par avocat est obligatoire dans toutes les juridictions civiles.",
+          "Certaines procédures devant des juridictions d’exception sont sans représentation obligatoire.",
+          "Lorsque la représentation est facultative, les personnes autorisées à assister ou représenter sont déterminées par les textes applicables.",
+          "Toute partie peut toujours être représentée par plusieurs avocats sans restriction."
+        ],
+        "answer": [
+          "Certaines procédures devant des juridictions d’exception sont sans représentation obligatoire.",
+          "Lorsque la représentation est facultative, les personnes autorisées à assister ou représenter sont déterminées par les textes applicables."
+        ],
+        "explanation": "Le régime de représentation varie selon la juridiction et la matière ; les représentants autorisés ne sont pas librement choisis dans toutes les procédures."
+      },
+      {
+        "question": "Annale 2019-2020 — Quelle(s) règle(s) régit(régissent) la communication des pièces entre les parties ?",
+        "options": [
+          "La communication doit être spontanée.",
+          "Une communication tardive peut être écartée si elle porte atteinte au contradictoire.",
+          "La communication est toujours présumée du seul fait que la pièce a été déposée au greffe.",
+          "Le juge ne peut jamais enjoindre la communication d’une pièce."
+        ],
+        "answer": [
+          "La communication doit être spontanée.",
+          "Une communication tardive peut être écartée si elle porte atteinte au contradictoire."
+        ],
+        "explanation": "Les pièces doivent être communiquées en temps utile. Le juge peut ordonner leur communication ou leur production."
+      },
+      {
+        "question": "Annale 2023-2024 — La communication en appel d’une pièce déjà produite en première instance est-elle nécessaire ?",
+        "options": [
+          "Oui, les pièces invoquées en appel doivent être communiquées à nouveau à l’adversaire.",
+          "Non, la production en première instance vaut automatiquement communication pour toute la suite de la procédure.",
+          "La communication doit permettre à l’adversaire d’en prendre effectivement connaissance.",
+          "Le juge est tenu d’écarter toute pièce dont la communication n’a pas été faite par voie électronique."
+        ],
+        "answer": [
+          "Oui, les pièces invoquées en appel doivent être communiquées à nouveau à l’adversaire.",
+          "La communication doit permettre à l’adversaire d’en prendre effectivement connaissance."
+        ],
+        "explanation": "Chaque instance doit respecter le principe du contradictoire ; les pièces invoquées doivent être communiquées dans la procédure concernée."
+      },
+      {
+        "question": "Annale 2025-2026 photographiée — Quelle(s) proposition(s) concerne(nt) les conclusions des parties ?",
+        "options": [
+          "En procédure écrite, elles présentent notamment les prétentions et les moyens des parties.",
+          "Le juge statue sur les prétentions reprises dans le dispositif des dernières conclusions.",
+          "En procédure orale, des conclusions écrites sont toujours irrecevables.",
+          "Les conclusions peuvent être communiquées à l’adversaire après la clôture sans justification."
+        ],
+        "answer": [
+          "En procédure écrite, elles présentent notamment les prétentions et les moyens des parties.",
+          "Le juge statue sur les prétentions reprises dans le dispositif des dernières conclusions."
+        ],
+        "explanation": "En procédure écrite, le dispositif fixe les prétentions soumises au juge. En procédure orale, les écrits peuvent également jouer un rôle selon le régime applicable."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quel est le principe applicable aux débats civils ?",
+        "options": [
+          "Ils sont toujours publics, quelle que soit la matière.",
+          "Le président assure la police de l’audience.",
+          "Les débats peuvent se tenir en chambre du conseil lorsque les textes le prévoient.",
+          "Les parties ne peuvent jamais renoncer à leur audition."
+        ],
+        "answer": [
+          "Le président assure la police de l’audience.",
+          "Les débats peuvent se tenir en chambre du conseil lorsque les textes le prévoient."
+        ],
+        "explanation": "La publicité est le principe, mais elle connaît des exceptions, notamment pour certaines matières gracieuses ou familiales."
+      }
+    ],
+    "Preuve et mesures d’instruction": [
+      {
+        "question": "Annale 2023-2024 — Quelle(s) affirmation(s) relative(s) à la production forcée de pièces est/sont exacte(s) ?",
+        "options": [
+          "Le juge peut ordonner la production d’une pièce sous astreinte.",
+          "La production forcée ne peut jamais concerner un tiers.",
+          "Le juge peut refuser la production demandée lorsqu’elle n’est pas justifiée ou porte une atteinte disproportionnée à un droit protégé.",
+          "Le juge ne peut jamais ordonner la production d’office."
+        ],
+        "answer": [
+          "Le juge peut ordonner la production d’une pièce sous astreinte.",
+          "Le juge peut refuser la production demandée lorsqu’elle n’est pas justifiée ou porte une atteinte disproportionnée à un droit protégé."
+        ],
+        "explanation": "Les articles 11 et 138 à 142 CPC permettent au juge d’ordonner une production, y compris auprès d’un tiers, sous réserve des limites légales."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — À quelles conditions une mesure d’instruction in futurum peut-elle être ordonnée sur le fondement de l’article 145 CPC ?",
+        "options": [
+          "Il faut un motif légitime de conserver ou d’établir, avant tout procès, la preuve de faits pertinents.",
+          "La mesure peut être ordonnée avant tout procès au fond.",
+          "Le demandeur doit toujours démontrer l’urgence.",
+          "La mesure doit être légalement admissible et proportionnée."
+        ],
+        "answer": [
+          "Il faut un motif légitime de conserver ou d’établir, avant tout procès, la preuve de faits pertinents.",
+          "La mesure peut être ordonnée avant tout procès au fond.",
+          "La mesure doit être légalement admissible et proportionnée."
+        ],
+        "explanation": "L’article 145 CPC n’exige pas l’urgence, mais un motif légitime et une mesure admissible, proportionnée et utile à la preuve d’un litige potentiel."
+      },
+      {
+        "question": "Annale 2019-2020 — Quelle(s) proposition(s) concerne(nt) les mesures d’instruction ordonnées en cours d’instance ?",
+        "options": [
+          "Elles peuvent être décidées d’office par le juge.",
+          "Elles sont toujours susceptibles d’un appel immédiat.",
+          "Leur exécution est contrôlée par le juge chargé de l’instruction ou par le juge désigné.",
+          "Le juge est toujours lié par les conclusions du technicien."
+        ],
+        "answer": [
+          "Elles peuvent être décidées d’office par le juge.",
+          "Leur exécution est contrôlée par le juge chargé de l’instruction ou par le juge désigné."
+        ],
+        "explanation": "La décision ordonnant une mesure d’instruction n’est en principe pas immédiatement susceptible de recours, et les conclusions du technicien ne lient pas le juge."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Que peut faire le juge dans le cadre des mesures d’instruction ?",
+        "options": [
+          "Interroger les parties l’une en présence de l’autre.",
+          "Se transporter sur les lieux pour procéder à des constatations ou reconstitutions.",
+          "Déléguer une mesure à un technicien dont l’avis lie nécessairement le juge.",
+          "Tirer les conséquences du refus d’une partie de comparaître personnellement."
+        ],
+        "answer": [
+          "Interroger les parties l’une en présence de l’autre.",
+          "Se transporter sur les lieux pour procéder à des constatations ou reconstitutions.",
+          "Tirer les conséquences du refus d’une partie de comparaître personnellement."
+        ],
+        "explanation": "Le juge conserve son pouvoir d’appréciation : les constatations et avis des techniciens ne s’imposent pas à lui."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelle(s) caractéristique(s) concerne(nt) les mesures d’instruction réalisées par un technicien ?",
+        "options": [
+          "Le technicien doit présenter les garanties d’indépendance nécessaires.",
+          "Les parties doivent pouvoir participer aux opérations dans le respect du contradictoire.",
+          "Toute mesure technique prend nécessairement la forme d’une expertise.",
+          "Les conclusions du technicien lient le juge."
+        ],
+        "answer": [
+          "Le technicien doit présenter les garanties d’indépendance nécessaires.",
+          "Les parties doivent pouvoir participer aux opérations dans le respect du contradictoire."
+        ],
+        "explanation": "Le CPC prévoit plusieurs formes de consultation technique ; les constatations ou conclusions ne lient pas le juge."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quelle(s) règle(s) s’applique(nt) à l’expertise judiciaire ?",
+        "options": [
+          "Elle doit nécessairement avoir été demandée par une partie.",
+          "Une provision peut être consignée pour rémunérer l’expert au cours des opérations.",
+          "Les parties et leurs avocats collaborent aux opérations et peuvent présenter leurs observations.",
+          "Le rapport est toujours lu intégralement à l’audience."
+        ],
+        "answer": [
+          "Une provision peut être consignée pour rémunérer l’expert au cours des opérations.",
+          "Les parties et leurs avocats collaborent aux opérations et peuvent présenter leurs observations."
+        ],
+        "explanation": "Le juge peut ordonner une mesure d’instruction d’office. Le rapport est versé au dossier et soumis au débat contradictoire."
+      },
+      {
+        "question": "Annale 2018-2019 photographiée — Comment le juge peut-il traiter une contestation d’écriture ou de signature ?",
+        "options": [
+          "Il peut procéder à une vérification d’écriture.",
+          "Il peut recueillir des échantillons d’écriture sous sa dictée.",
+          "Toute contestation d’un acte sous seing privé relève d’emblée de l’inscription de faux.",
+          "La procédure de faux concerne notamment la contestation de l’authenticité d’un acte authentique."
+        ],
+        "answer": [
+          "Il peut procéder à une vérification d’écriture.",
+          "Il peut recueillir des échantillons d’écriture sous sa dictée.",
+          "La procédure de faux concerne notamment la contestation de l’authenticité d’un acte authentique."
+        ],
+        "explanation": "La vérification d’écriture et l’inscription de faux répondent à des régimes distincts selon la nature de l’acte contesté."
+      }
+    ],
+    "Juge, actes juridictionnels et jugement": [
+      {
+        "question": "Annale 2023-2024 — Quelle(s) proposition(s) relative(s) au jugement est/sont exacte(s) ?",
+        "options": [
+          "Le jugement peut être contentieux ou gracieux.",
+          "Le jugement avant dire droit tranche nécessairement le principal.",
+          "Le jugement mixte tranche une partie du principal et statue aussi avant dire droit sur un autre point.",
+          "Une mesure d’administration judiciaire est un jugement susceptible des mêmes recours."
+        ],
+        "answer": [
+          "Le jugement peut être contentieux ou gracieux.",
+          "Le jugement mixte tranche une partie du principal et statue aussi avant dire droit sur un autre point."
+        ],
+        "explanation": "Les mesures d’administration judiciaire ne sont pas des décisions juridictionnelles soumises au régime ordinaire des jugements."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quelles affirmations concernant l’élaboration et le délibéré du jugement sont exactes ?",
+        "options": [
+          "Le délibéré est secret.",
+          "Les juges doivent toujours statuer à l’unanimité.",
+          "La minute est l’original du jugement.",
+          "Le délibéré est nécessairement public."
+        ],
+        "answer": [
+          "Le délibéré est secret.",
+          "La minute est l’original du jugement."
+        ],
+        "explanation": "Le jugement est établi sur une minute signée dans les conditions prévues par le CPC ; aucun principe n’impose l’unanimité."
+      },
+      {
+        "question": "Annale 2023-2024 — Comment un jugement peut-il être prononcé ?",
+        "options": [
+          "Par mise à disposition au greffe lorsque la loi le permet.",
+          "Uniquement en présence des parties et de leurs avocats.",
+          "Le prononcé dessaisit en principe le juge de la décision rendue.",
+          "Le prononcé rend automatiquement toute décision exécutoire sans notification ni formule exécutoire."
+        ],
+        "answer": [
+          "Par mise à disposition au greffe lorsque la loi le permet.",
+          "Le prononcé dessaisit en principe le juge de la décision rendue."
+        ],
+        "explanation": "Le dessaisissement n’empêche pas les procédures de rectification d’erreur matérielle ou d’interprétation prévues par le CPC."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quelle(s) conséquence(s) la notification d’un jugement peut-elle entraîner ?",
+        "options": [
+          "Elle fait en principe courir le délai d’exercice des voies de recours.",
+          "Elle est une condition nécessaire de la force exécutoire dans tous les cas.",
+          "Elle doit mentionner de manière apparente les voies et délais de recours.",
+          "Dans une procédure avec représentation obligatoire, elle est toujours faite exclusivement à l’avocat et jamais à la partie."
+        ],
+        "answer": [
+          "Elle fait en principe courir le délai d’exercice des voies de recours.",
+          "Elle doit mentionner de manière apparente les voies et délais de recours."
+        ],
+        "explanation": "La notification obéit aux formes prévues par le CPC. Les règles de force exécutoire et d’information des parties ne se confondent pas."
+      },
+      {
+        "question": "Annale 2019-2020 — Quelle(s) proposition(s) décrit(vent) l’autorité de la chose jugée ?",
+        "options": [
+          "Elle s’attache au dispositif de la décision.",
+          "Elle s’étend automatiquement à tous les motifs décisifs.",
+          "Elle peut être opposée au moyen d’une fin de non-recevoir.",
+          "Elle est subordonnée à l’épuisement de toutes les voies de recours."
+        ],
+        "answer": [
+          "Elle s’attache au dispositif de la décision.",
+          "Elle peut être opposée au moyen d’une fin de non-recevoir."
+        ],
+        "explanation": "L’autorité de la chose jugée porte sur ce qui est tranché dans le dispositif ; elle ne se confond pas avec la force de chose jugée."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelles conditions de triple identité sont requises pour opposer l’autorité de la chose jugée ?",
+        "options": [
+          "Une identité de parties agissant en la même qualité.",
+          "Une identité d’objet.",
+          "Une identité de cause, appréciée notamment au regard des faits et moyens invoqués.",
+          "La seule identité de juridiction saisie."
+        ],
+        "answer": [
+          "Une identité de parties agissant en la même qualité.",
+          "Une identité d’objet.",
+          "Une identité de cause, appréciée notamment au regard des faits et moyens invoqués."
+        ],
+        "explanation": "La triple identité est prévue par l’article 1355 du Code civil. Une identité de chambre ou de juridiction n’est pas une condition."
+      },
+      {
+        "question": "Annale 2025-2026 — Quelle règle l’arrêt Cesareo impose-t-il au demandeur ?",
+        "options": [
+          "Concentrer, dès la première instance, les moyens juridiques susceptibles de soutenir une même prétention.",
+          "Présenter nécessairement toutes les demandes qu’il pourrait former à l’avenir.",
+          "Renoncer à toute demande fondée sur un événement postérieur au premier jugement.",
+          "La concentration des moyens s’impose également au défendeur qui formule ses propres prétentions."
+        ],
+        "answer": [
+          "Concentrer, dès la première instance, les moyens juridiques susceptibles de soutenir une même prétention."
+        ],
+        "explanation": "L’arrêt Cesareo (Ass. plén., 7 juillet 2006) impose la concentration des moyens, et non une obligation générale de concentrer toutes les demandes futures."
+      }
+    ],
+    "Tribunal judiciaire et juridictions spécialisées": [
+      {
+        "question": "Annale 2023-2024 — Quels pouvoirs le juge de la mise en état peut-il exercer devant le tribunal judiciaire ?",
+        "options": [
+          "Fixer un calendrier de procédure après avis des avocats.",
+          "Convoquer les parties à une audience de règlement amiable dans les conditions prévues.",
+          "Statuer sur les fins de non-recevoir relevant de sa compétence, y compris lorsqu’une question de fond doit être tranchée au préalable.",
+          "Ordonner une saisie conservatoire à titre de mesure provisoire."
+        ],
+        "answer": [
+          "Fixer un calendrier de procédure après avis des avocats.",
+          "Convoquer les parties à une audience de règlement amiable dans les conditions prévues.",
+          "Statuer sur les fins de non-recevoir relevant de sa compétence, y compris lorsqu’une question de fond doit être tranchée au préalable."
+        ],
+        "explanation": "Le JME dispose de pouvoirs juridictionnels et de mise en état. Il ne peut pas ordonner une saisie conservatoire comme mesure provisoire."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quelle évolution introduit le décret du 18 juillet 2025 pour l’instruction civile ?",
+        "options": [
+          "L’instruction conventionnelle devient le principe, sous réserve des conditions prévues par le CPC.",
+          "Le juge de la mise en état disparaît de toutes les procédures écrites.",
+          "À défaut d’instruction conventionnelle, le juge peut diriger la mise en état et statuer sur les incidents relevant de sa compétence.",
+          "Les parties peuvent écarter par convention toutes les règles impératives de procédure."
+        ],
+        "answer": [
+          "L’instruction conventionnelle devient le principe, sous réserve des conditions prévues par le CPC.",
+          "À défaut d’instruction conventionnelle, le juge peut diriger la mise en état et statuer sur les incidents relevant de sa compétence."
+        ],
+        "explanation": "Le décret du 18 juillet 2025 renforce l’instruction conventionnelle ; il ne supprime pas le rôle subsidiaire du juge ni les règles impératives."
+      },
+      {
+        "question": "Annale 2019-2020 — Quel effet produit l’ordonnance de clôture de l’instruction ?",
+        "options": [
+          "Elle clôt l’échange des conclusions et pièces, sous réserve des exceptions prévues.",
+          "Elle entraîne le renvoi de l’affaire à l’audience de jugement.",
+          "Elle peut être révoquée pour cause grave.",
+          "Elle constitue un jugement au fond susceptible d’appel."
+        ],
+        "answer": [
+          "Elle clôt l’échange des conclusions et pièces, sous réserve des exceptions prévues.",
+          "Elle entraîne le renvoi de l’affaire à l’audience de jugement.",
+          "Elle peut être révoquée pour cause grave."
+        ],
+        "explanation": "L’ordonnance de clôture est une mesure de procédure, non un jugement au fond ; les productions ultérieures sont en principe irrecevables."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelle(s) caractéristique(s) concerne(nt) la procédure devant le tribunal de commerce ?",
+        "options": [
+          "La procédure est en principe orale.",
+          "La représentation par avocat est en principe obligatoire, sauf exceptions.",
+          "L’assignation doit toujours être placée huit jours avant l’audience, quelle que soit la procédure.",
+          "Le juge chargé d’instruire peut présenter un rapport avant les plaidoiries."
+        ],
+        "answer": [
+          "La procédure est en principe orale.",
+          "La représentation par avocat est en principe obligatoire, sauf exceptions.",
+          "Le juge chargé d’instruire peut présenter un rapport avant les plaidoiries."
+        ],
+        "explanation": "Le délai de placement de l’assignation dépend des textes et de la procédure applicable ; le délai de huit jours n’est pas une règle universelle."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelle(s) proposition(s) concerne(nt) la procédure prud’homale ?",
+        "options": [
+          "La représentation par un défenseur syndical est possible.",
+          "Le principe d’unicité de l’instance est toujours applicable.",
+          "Le bureau de conciliation et d’orientation peut, dans les cas prévus, orienter l’affaire vers une formation de jugement.",
+          "La formation de départage comprend des conseillers salariés et employeurs et est présidée par un magistrat professionnel."
+        ],
+        "answer": [
+          "La représentation par un défenseur syndical est possible.",
+          "Le bureau de conciliation et d’orientation peut, dans les cas prévus, orienter l’affaire vers une formation de jugement.",
+          "La formation de départage comprend des conseillers salariés et employeurs et est présidée par un magistrat professionnel."
+        ],
+        "explanation": "Le principe d’unicité de l’instance prud’homale a été supprimé. Les parties peuvent notamment être assistées ou représentées par un défenseur syndical."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Dans la procédure orale ordinaire devant le tribunal judiciaire, quelle(s) proposition(s) est/sont exacte(s) ?",
+        "options": [
+          "Les parties sont en principe dispensées de constituer avocat.",
+          "Des écrits peuvent être pris en compte selon les règles de procédure orale.",
+          "Une audience est toujours obligatoire, sans aucune possibilité d’aménagement.",
+          "Une tentative de conciliation peut être déléguée dans les conditions prévues par le CPC."
+        ],
+        "answer": [
+          "Les parties sont en principe dispensées de constituer avocat.",
+          "Des écrits peuvent être pris en compte selon les règles de procédure orale.",
+          "Une tentative de conciliation peut être déléguée dans les conditions prévues par le CPC."
+        ],
+        "explanation": "La procédure orale n’exclut ni les écritures ni les aménagements de comparution ou d’audience prévus par les textes."
+      },
+      {
+        "question": "Annale 2019-2020 — Quelle(s) affirmation(s) concerne(nt) l’introduction de l’instance devant le conseil de prud’hommes ?",
+        "options": [
+          "La demande est en principe formée par requête.",
+          "La présentation volontaire des parties peut être admise dans les cas prévus.",
+          "L’instance est nécessairement introduite par assignation.",
+          "La procédure prud’homale applique encore le principe d’unicité de l’instance."
+        ],
+        "answer": [
+          "La demande est en principe formée par requête.",
+          "La présentation volontaire des parties peut être admise dans les cas prévus."
+        ],
+        "explanation": "Le mode d’introduction est prévu par le Code du travail ; l’unicité de l’instance a été supprimée en 2016."
+      }
+    ],
+    "Cour d’appel et voies de recours": [
+      {
+        "question": "Annale 2023-2024 — Quelle(s) règle(s) concerne(nt) la déclaration d’appel ?",
+        "options": [
+          "Elle doit préciser les chefs du jugement expressément critiqués, sauf exceptions légales.",
+          "Elle saisit toujours la cour de l’intégralité du jugement, même si elle limite les chefs critiqués.",
+          "Les premières conclusions doivent présenter les prétentions et moyens dans les limites de l’appel.",
+          "L’appelant dispose de trois mois à compter de la déclaration d’appel dans toutes les procédures d’appel."
+        ],
+        "answer": [
+          "Elle doit préciser les chefs du jugement expressément critiqués, sauf exceptions légales.",
+          "Les premières conclusions doivent présenter les prétentions et moyens dans les limites de l’appel."
+        ],
+        "explanation": "L’effet dévolutif est en principe limité aux chefs critiqués. Les délais de conclusions varient selon le circuit d’appel applicable."
+      },
+      {
+        "question": "Annale 2023-2024 — Dans la procédure ordinaire d’appel, quelle(s) affirmation(s) relative(s) au conseiller de la mise en état est/sont exacte(s) ?",
+        "options": [
+          "Il peut connaître de la caducité de la déclaration d’appel dans les conditions prévues.",
+          "Il a exactement les mêmes pouvoirs que le juge de la mise en état du tribunal judiciaire.",
+          "Il peut être saisi par des conclusions qui lui sont spécialement adressées.",
+          "Toutes ses décisions peuvent être déférées à la cour dans un délai de quinze jours."
+        ],
+        "answer": [
+          "Il peut connaître de la caducité de la déclaration d’appel dans les conditions prévues.",
+          "Il peut être saisi par des conclusions qui lui sont spécialement adressées."
+        ],
+        "explanation": "Les pouvoirs et les voies de recours du conseiller de la mise en état sont définis par les textes et ne se confondent pas entièrement avec ceux du JME."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quels délais s’appliquent en principe à la procédure d’appel à bref délai ?",
+        "options": [
+          "L’appelant dispose en principe de deux mois à compter de l’avis de fixation pour conclure.",
+          "L’intimé dispose en principe de deux mois à compter de la notification des conclusions de l’appelant.",
+          "Les délais sont toujours de trois mois comme en procédure ordinaire.",
+          "Le non-respect des délais peut entraîner caducité ou irrecevabilité."
+        ],
+        "answer": [
+          "L’appelant dispose en principe de deux mois à compter de l’avis de fixation pour conclure.",
+          "L’intimé dispose en principe de deux mois à compter de la notification des conclusions de l’appelant.",
+          "Le non-respect des délais peut entraîner caducité ou irrecevabilité."
+        ],
+        "explanation": "Les délais abrégés résultent notamment des articles 906-1 et 906-2 CPC ; ils diffèrent du circuit ordinaire."
+      },
+      {
+        "question": "Annale 2019-2020 — Quel effet l’arrêt Cesareo attache-t-il à la concentration des moyens ?",
+        "options": [
+          "Le demandeur doit invoquer dès la première instance les moyens juridiques susceptibles de fonder la même prétention.",
+          "Toute demande nouvelle est interdite dès la première instance, même si elle repose sur un fait nouveau.",
+          "La concentration des moyens se confond avec la concentration obligatoire de toutes les demandes.",
+          "L’arrêt a été rendu par l’Assemblée plénière le 7 juillet 2006."
+        ],
+        "answer": [
+          "Le demandeur doit invoquer dès la première instance les moyens juridiques susceptibles de fonder la même prétention.",
+          "L’arrêt a été rendu par l’Assemblée plénière le 7 juillet 2006."
+        ],
+        "explanation": "Cesareo impose une concentration des moyens, et non une concentration générale de toutes les prétentions susceptibles d’être formées."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelle(s) décision(s) du conseiller de la mise en état peut(peuvent) faire l’objet d’un déféré ?",
+        "options": [
+          "Certaines décisions statuant sur la caducité de l’appel ou l’irrecevabilité.",
+          "Toutes ses décisions, sans distinction, dans un délai de quinze jours.",
+          "Les décisions pour lesquelles le CPC ouvre expressément cette voie de recours.",
+          "Aucune décision du conseiller de la mise en état."
+        ],
+        "answer": [
+          "Certaines décisions statuant sur la caducité de l’appel ou l’irrecevabilité.",
+          "Les décisions pour lesquelles le CPC ouvre expressément cette voie de recours."
+        ],
+        "explanation": "Le déféré n’est ouvert que dans les cas et délais fixés par le CPC ; il ne concerne pas toutes les ordonnances."
+      }
+    ],
+    "Référé, requête et procédures accélérées": [
+      {
+        "question": "Annale 2023-2024 — Quelle(s) affirmation(s) décrit(vent) le juge des référés ?",
+        "options": [
+          "Sa compétence s’inscrit dans celle de la juridiction dont il est l’émanation.",
+          "Il peut accorder une provision si l’obligation n’est pas sérieusement contestable.",
+          "Il peut prescrire des mesures pour faire cesser un trouble manifestement illicite même en présence d’une contestation sérieuse.",
+          "Il tranche définitivement le fond du litige par principe."
+        ],
+        "answer": [
+          "Sa compétence s’inscrit dans celle de la juridiction dont il est l’émanation.",
+          "Il peut accorder une provision si l’obligation n’est pas sérieusement contestable."
+        ],
+        "explanation": "Le juge des référés peut aussi prescrire les mesures conservatoires ou de remise en état nécessaires pour prévenir un dommage imminent ou faire cesser un trouble manifestement illicite, sans que la contestation sérieuse soit à elle seule un obstacle."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelle(s) caractéristique(s) concerne(nt) la procédure de référé ?",
+        "options": [
+          "Elle est en principe contradictoire.",
+          "Elle est toujours écrite.",
+          "Elle peut être introduite même lorsqu’un préalable amiable légal est applicable, sous réserve des textes.",
+          "Elle aboutit à une décision ayant autorité de la chose jugée au principal."
+        ],
+        "answer": [
+          "Elle est en principe contradictoire.",
+          "Elle peut être introduite même lorsqu’un préalable amiable légal est applicable, sous réserve des textes."
+        ],
+        "explanation": "L’ordonnance de référé est provisoire et n’a pas, au principal, autorité de la chose jugée."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Quelle(s) affirmation(s) relative(s) à l’ordonnance de référé est/sont exacte(s) ?",
+        "options": [
+          "Elle a un caractère provisoire.",
+          "Elle est en principe exécutoire à titre provisoire.",
+          "Elle a autorité de la chose jugée au principal.",
+          "Elle peut être modifiée ou rapportée en cas de circonstances nouvelles."
+        ],
+        "answer": [
+          "Elle a un caractère provisoire.",
+          "Elle est en principe exécutoire à titre provisoire.",
+          "Elle peut être modifiée ou rapportée en cas de circonstances nouvelles."
+        ],
+        "explanation": "L’ordonnance de référé n’a pas autorité de la chose jugée au principal, mais elle peut être réexaminée si des circonstances nouvelles le justifient."
+      },
+      {
+        "question": "Annale 2019-2020 — Quand le juge peut-il rendre une ordonnance sur requête ?",
+        "options": [
+          "Lorsque la loi le permet ou lorsque la nécessité commande de ne pas appeler l’adversaire.",
+          "Chaque fois que le demandeur préfère une procédure non contradictoire.",
+          "La requête est toujours contradictoire dès son introduction.",
+          "L’ordonnance sur requête peut faire l’objet d’une demande de rétractation par tout intéressé."
+        ],
+        "answer": [
+          "Lorsque la loi le permet ou lorsque la nécessité commande de ne pas appeler l’adversaire.",
+          "L’ordonnance sur requête peut faire l’objet d’une demande de rétractation par tout intéressé."
+        ],
+        "explanation": "La procédure sur requête est non contradictoire par dérogation justifiée au principe du contradictoire ; l’ordonnance peut être rétractée."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelle(s) proposition(s) concerne(nt) la procédure à jour fixe devant le tribunal judiciaire ?",
+        "options": [
+          "Elle suppose que l’urgence soit caractérisée.",
+          "Le demandeur doit obtenir l’autorisation d’assigner à jour fixe.",
+          "Elle aboutit nécessairement à une décision provisoire.",
+          "En l’absence de conclusions du défendeur comparant, l’affaire peut être plaidée sur la base de simples conclusions verbales dans les conditions prévues."
+        ],
+        "answer": [
+          "Elle suppose que l’urgence soit caractérisée.",
+          "Le demandeur doit obtenir l’autorisation d’assigner à jour fixe.",
+          "En l’absence de conclusions du défendeur comparant, l’affaire peut être plaidée sur la base de simples conclusions verbales dans les conditions prévues."
+        ],
+        "explanation": "La procédure à jour fixe est une procédure au fond accélérée, et non une procédure provisoire."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelle différence distingue la procédure accélérée au fond du référé ?",
+        "options": [
+          "Elle emprunte certaines formes procédurales du référé.",
+          "Elle conduit à une décision rendue au fond.",
+          "La décision est dépourvue d’autorité de la chose jugée au principal.",
+          "Elle ne peut être utilisée que dans les cas prévus par un texte."
+        ],
+        "answer": [
+          "Elle emprunte certaines formes procédurales du référé.",
+          "Elle conduit à une décision rendue au fond.",
+          "Elle ne peut être utilisée que dans les cas prévus par un texte."
+        ],
+        "explanation": "La procédure accélérée au fond ne constitue pas un référé : le juge statue au principal dans les matières désignées par la loi."
+      }
+    ],
+    "Exécution des décisions": [
+      {
+        "question": "Annale 2023-2024 — Quelles conditions sont en principe requises pour l’exécution forcée d’un jugement ?",
+        "options": [
+          "Le jugement doit être exécutoire.",
+          "Une expédition revêtue de la formule exécutoire est en principe nécessaire.",
+          "La décision doit toujours avoir autorité de la chose jugée au principal.",
+          "La notification préalable est en principe requise, sauf exception."
+        ],
+        "answer": [
+          "Le jugement doit être exécutoire.",
+          "Une expédition revêtue de la formule exécutoire est en principe nécessaire.",
+          "La notification préalable est en principe requise, sauf exception."
+        ],
+        "explanation": "L’exécution forcée suppose un titre exécutoire et le respect des formalités applicables ; l’autorité de la chose jugée au principal n’est pas une condition générale."
+      },
+      {
+        "question": "Annale 2019-2020 — Quel est le principe actuel de l’exécution provisoire des décisions de première instance ?",
+        "options": [
+          "Elle est en principe de droit, sauf disposition ou décision contraire.",
+          "Elle doit toujours être spécialement ordonnée par le juge.",
+          "Elle peut être aménagée dans les conditions prévues par le CPC.",
+          "Elle supprime définitivement le droit d’interjeter appel."
+        ],
+        "answer": [
+          "Elle est en principe de droit, sauf disposition ou décision contraire.",
+          "Elle peut être aménagée dans les conditions prévues par le CPC."
+        ],
+        "explanation": "Depuis la réforme entrée en vigueur en 2020, l’exécution provisoire est le principe en première instance ; l’appel demeure possible."
+      },
+      {
+        "question": "Annale photographiée 2025-2026 — Dans quelles conditions le premier président peut-il arrêter l’exécution provisoire de droit ?",
+        "options": [
+          "Si un moyen sérieux d’annulation ou de réformation est invoqué.",
+          "Si l’exécution risque d’entraîner des conséquences manifestement excessives.",
+          "Dès que l’appelant en fait la demande, sans autre condition.",
+          "Uniquement en cas de violation manifeste du principe de la contradiction ou de l’article 12 CPC, avec risque de conséquences manifestement excessives."
+        ],
+        "answer": [
+          "Si un moyen sérieux d’annulation ou de réformation est invoqué.",
+          "Si l’exécution risque d’entraîner des conséquences manifestement excessives."
+        ],
+        "explanation": "Les conditions générales d’arrêt de l’exécution provisoire de droit sont celles de l’article 514-3 CPC ; le régime de l’exécution provisoire facultative comporte des conditions spécifiques."
+      },
+      {
+        "question": "Annale 2023-2024 — Quelle(s) affirmation(s) relative(s) à l’exécution provisoire est/sont exacte(s) ?",
+        "options": [
+          "Elle est de droit pour les décisions de première instance, sauf exception.",
+          "Elle peut être subordonnée à la constitution d’une garantie.",
+          "Elle peut être arrêtée uniquement parce qu’un appel a été formé.",
+          "Elle déroge en principe à l’effet suspensif de l’appel."
+        ],
+        "answer": [
+          "Elle est de droit pour les décisions de première instance, sauf exception.",
+          "Elle peut être subordonnée à la constitution d’une garantie.",
+          "Elle déroge en principe à l’effet suspensif de l’appel."
+        ],
+        "explanation": "L’exécution provisoire ne disparaît pas du seul fait de l’appel ; son arrêt est soumis aux conditions légales."
+      }
+    ]
   }
 }
+
+# WORD_ANNALS_EXHAUSTIVE_IMPORT: statically embedded source questions.
+_PROCEDURE_WORD_ANNALS = {'Initiative et création de l’instance': [{'question': 'Annales 2019-2020 - L’instance est introduite',
+                                           'options': ['Par les parties seulement',
+                                                       'Par le ministère public agissant comme partie '
+                                                       'principale',
+                                                       'Sur autorisation préalable de la formation '
+                                                       'collégiale du tribunal',
+                                                       'Par le tribunal d’office en matière de procédures '
+                                                       'collectives'],
+                                           'answer': ['Par le ministère public agissant comme partie '
+                                                      'principale'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Par le ministère '
+                                                          'public agissant comme partie principale".'},
+                                          {'question': 'Annales 2019-2020 - La décision du tribunal '
+                                                       'd’ordonner une mesure d’instruction',
+                                           'options': ['Prend la forme en principe d’une simple mention au '
+                                                       'dossier',
+                                                       'Peut faire l’objet immédiatement d’une voie de '
+                                                       'recours',
+                                                       'Ne peut être prise qu’incidemment à l’occasion du '
+                                                       'procès sur le fond',
+                                                       'Est exécutée sous le contrôle du juge chargé de '
+                                                       'l’instruction de l’affaire ou du juge chargé de '
+                                                       'l’expertise'],
+                                           'answer': ['Prend la forme en principe d’une simple mention au '
+                                                      'dossier',
+                                                      'Est exécutée sous le contrôle du juge chargé de '
+                                                      'l’instruction de l’affaire ou du juge chargé de '
+                                                      'l’expertise'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Prend la forme en '
+                                                          'principe d’une simple mention au dossier" ; "Est '
+                                                          'exécutée sous le contrôle du juge chargé de '
+                                                          'l’instruction de l’affaire ou du juge chargé de '
+                                                          'l’expertise".'},
+                                          {'question': 'Annales 2019-2020 - Au titre des mesures '
+                                                       'd’instruction, le juge',
+                                           'options': ['Peut prendre une connaissance personnelle des faits '
+                                                       'litigieux',
+                                                       'Peut interroger les parties l’une en présence de '
+                                                       'l’autre',
+                                                       'Peut recueillir les déclarations des tiers mais '
+                                                       'uniquement sous forme écrite',
+                                                       'Ne peut prier une personnalité de venir devant lui '
+                                                       'pour lui faire part de son opinion'],
+                                           'answer': ['Peut interroger les parties l’une en présence de '
+                                                      'l’autre',
+                                                      'Ne peut prier une personnalité de venir devant lui '
+                                                      'pour lui faire part de son opinion'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Peut interroger les '
+                                                          'parties l’une en présence de l’autre" ; "Ne peut '
+                                                          'prier une personnalité de venir devant lui pour '
+                                                          'lui faire part de son opinion".'},
+                                          {'question': 'Annales 2019-2020 - Les mesures d’instruction '
+                                                       'réalisées par un technicien',
+                                           'options': ['Lient le juge par leurs résultats',
+                                                       'Ne doivent être confiées qu’à un technicien '
+                                                       'indépendant',
+                                                       'Nécessitent de respecter le principe du '
+                                                       'contradictoire',
+                                                       'Prennent toujours la forme d’une expertise'],
+                                           'answer': ['Ne doivent être confiées qu’à un technicien '
+                                                      'indépendant',
+                                                      'Nécessitent de respecter le principe du '
+                                                      'contradictoire'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Ne doivent être '
+                                                          'confiées qu’à un technicien indépendant" ; '
+                                                          '"Nécessitent de respecter le principe du '
+                                                          'contradictoire".'},
+                                          {'question': 'Annales 2019-2020 - Au titre de son pouvoir de '
+                                                       'sanction, le juge',
+                                           'options': ['Procède à une vérification d’écriture quand '
+                                                       'l’écriture ou la signature d’un acte sous seing '
+                                                       'privé est contestée',
+                                                       'Est saisi de la contestation en justice des actes '
+                                                       'sous seing privé ou authentiques par une exception '
+                                                       'de procédure',
+                                                       'Prononce la nullité des actes de procédure pour '
+                                                       'irrégularité de fond sous la condition de preuve '
+                                                       'd’un grief',
+                                                       'Ecarte la nullité pour irrégularité de fond lorsque '
+                                                       'sa cause a disparu avant que le juge ne statue'],
+                                           'answer': ['Procède à une vérification d’écriture quand '
+                                                      'l’écriture ou la signature d’un acte sous seing privé '
+                                                      'est contestée',
+                                                      'Ecarte la nullité pour irrégularité de fond lorsque '
+                                                      'sa cause a disparu avant que le juge ne statue'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Procède à une '
+                                                          'vérification d’écriture quand l’écriture ou la '
+                                                          'signature d’un acte sous seing privé est '
+                                                          'contestée" ; "Ecarte la nullité pour irrégularité '
+                                                          'de fond lorsque sa cause a disparu avant que le '
+                                                          'juge ne statue".'},
+                                          {'question': 'Annales 2019-2020 - Le juge de la mise en état',
+                                           'options': ['Veille au bon déroulement de l’instance',
+                                                       'Statue sur les fins de non-recevoir',
+                                                       'A compétence exclusive pour statuer sur les '
+                                                       'exceptions de procédure',
+                                                       'Est saisi par les conclusions adressées au Tribunal '
+                                                       'de grande instance'],
+                                           'answer': ['Veille au bon déroulement de l’instance',
+                                                      'Statue sur les fins de non-recevoir',
+                                                      'A compétence exclusive pour statuer sur les '
+                                                      'exceptions de procédure'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Veille au bon '
+                                                          'déroulement de l’instance" ; "Statue sur les fins '
+                                                          'de non-recevoir" ; "A compétence exclusive pour '
+                                                          'statuer sur les exceptions de procédure". Le TGI '
+                                                          'a été remplacé par le tribunal judiciaire en '
+                                                          '2020; les éléments historiques sont conservés '
+                                                          'comme annale et ne décrivent pas nécessairement '
+                                                          'la règle actuelle. Depuis le décret du 18 juillet '
+                                                          "2025, l'instruction conventionnelle constitue le "
+                                                          "principe; à défaut d'accord, le JME organise "
+                                                          "l'instruction et tranche les incidents dans les "
+                                                          'limites de ses compétences.'},
+                                          {'question': 'Annales 2019-2020 - La clôture de l’instruction',
+                                           'options': ['Fait l’objet d’une ordonnance motivée',
+                                                       'Ne peut être révoquée d’office',
+                                                       'Rend irrecevable toute production de nouvelles '
+                                                       'pièces au débat',
+                                                       "Le juge se saisit d'office dans tout litige civil."],
+                                           'answer': ['Rend irrecevable toute production de nouvelles pièces '
+                                                      'au débat'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Rend irrecevable '
+                                                          'toute production de nouvelles pièces au débat". '
+                                                          "Réserve : l'énoncé ancien est conservé; "
+                                                          "lorsqu'une formulation ne permet pas de trancher "
+                                                          'une exception, appliquer la règle actuelle du CPC '
+                                                          "plutôt que généraliser la réponse d'annale."},
+                                          {'question': 'Annales 2019-2020 - L’arrêt Cesareo',
+                                           'options': ['A été rendu par la première chambre civile de la '
+                                                       'Cour de cassation le 7 juillet 2006',
+                                                       'Impose une obligation de concentration des moyens '
+                                                       'dès l’instance relative à la première demande',
+                                                       'Impose une obligation de concentration des demandes '
+                                                       'dès la première instance',
+                                                       'Impose une obligation qui s’applique aussi bien au '
+                                                       'demandeur qu’au défendeur'],
+                                           'answer': ['Impose une obligation de concentration des moyens dès '
+                                                      'l’instance relative à la première demande'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Impose une '
+                                                          'obligation de concentration des moyens dès '
+                                                          'l’instance relative à la première demande".'},
+                                          {'question': 'Annales 2023-2024 Session 1 - La constitution '
+                                                       'd’avocat du défendeur',
+                                           'options': ['Est concomitante à celle du demandeur',
+                                                       'Est le fait d’un avocat inscrit dans le barreau du '
+                                                       'tribunal judiciaire saisi',
+                                                       'Doit indiquer l’identité complète du défendeur',
+                                                       'Est nécessaire pour qu’un jugement sur le fond '
+                                                       'puisse intervenir'],
+                                           'answer': ['Est le fait d’un avocat inscrit dans le barreau du '
+                                                      'tribunal judiciaire saisi',
+                                                      'Doit indiquer l’identité complète du défendeur'],
+                                           'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                          '2023-2024 servent de corrigé de départ; elles '
+                                                          'sont rapprochées des fiches de cours actualisées. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Est le fait d’un '
+                                                          'avocat inscrit dans le barreau du tribunal '
+                                                          'judiciaire saisi" ; "Doit indiquer l’identité '
+                                                          'complète du défendeur".'},
+                                          {'question': 'Annales 2023-2024 Session 1 - La procédure accélérée '
+                                                       'au fond',
+                                           'options': ['A été prévue et réglementée dans le CPC dès 1975',
+                                                       'Emprunte ses formes procédurales au référé',
+                                                       'Emprunte sa nature procédurale au référé',
+                                                       'Aboutit à une décision sur le fond ayant autorité de '
+                                                       'chose jugée'],
+                                           'answer': ['Emprunte ses formes procédurales au référé',
+                                                      'Aboutit à une décision sur le fond ayant autorité de '
+                                                      'chose jugée'],
+                                           'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                          '2023-2024 servent de corrigé de départ; elles '
+                                                          'sont rapprochées des fiches de cours actualisées. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Emprunte ses formes '
+                                                          'procédurales au référé" ; "Aboutit à une décision '
+                                                          'sur le fond ayant autorité de chose jugée".'},
+                                          {'question': 'Annales 2023-2024 Session 1 - La décision du juge '
+                                                       'd’ordonner une mesure d’instruction en cours '
+                                                       'd’instance - propositions 1 a 4 (QCM 1/2)',
+                                           'options': ['N’est jamais obligatoire',
+                                                       'Peut être prise d’office',
+                                                       'Prend systématiquement la forme d’une ordonnance',
+                                                       'Peut faire l’objet immédiatement d’un appel'],
+                                           'answer': ['N’est jamais obligatoire', 'Peut être prise d’office'],
+                                           'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                          '2023-2024 servent de corrigé de départ; elles '
+                                                          'sont rapprochées des fiches de cours actualisées. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "N’est jamais '
+                                                          'obligatoire" ; "Peut être prise d’office".'},
+                                          {'question': 'Annales 2023-2024 Session 1 - La décision du juge '
+                                                       'd’ordonner une mesure d’instruction en cours '
+                                                       'd’instance - propositions 5 a 5 (QCM 2/2)',
+                                           'options': ['Est exécutée sous le contrôle du juge chargé de '
+                                                       'l’instruction de l’affaire ou du juge chargé de '
+                                                       'l’expertise (+1).',
+                                                       "Le juge se saisit d'office dans tout litige civil.",
+                                                       "La saisine resulte toujours d'une lettre recommandee "
+                                                       'avec accuse de reception.',
+                                                       "La delivrance de l'assignation suffit toujours a "
+                                                       'saisir le tribunal.'],
+                                           'answer': ['Est exécutée sous le contrôle du juge chargé de '
+                                                      'l’instruction de l’affaire ou du juge chargé de '
+                                                      'l’expertise (+1).'],
+                                           'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                          '2023-2024 servent de corrigé de départ; elles '
+                                                          'sont rapprochées des fiches de cours actualisées. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Est exécutée sous '
+                                                          'le contrôle du juge chargé de l’instruction de '
+                                                          'l’affaire ou du juge chargé de l’expertise '
+                                                          '(+1).".'},
+                                          {'question': 'Annales 2023-2024 Session 1 - Les mesures '
+                                                       'd’instruction in futurum de l’article 145 CPC - '
+                                                       'propositions 1 a 4 (QCM 1/2)',
+                                           'options': ['Sont ordonnées à titre principal',
+                                                       'Peuvent toujours être demandées par requête',
+                                                       'Supposent l’existence d’un litige potentiel',
+                                                       'Peuvent uniquement être ordonnées par le tribunal '
+                                                       'compétent au fond'],
+                                           'answer': ['Sont ordonnées à titre principal',
+                                                      'Supposent l’existence d’un litige potentiel'],
+                                           'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                          '2023-2024 servent de corrigé de départ; elles '
+                                                          'sont rapprochées des fiches de cours actualisées. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Sont ordonnées à '
+                                                          'titre principal" ; "Supposent l’existence d’un '
+                                                          'litige potentiel".'},
+                                          {'question': 'Annales 2023-2024 Session 1 - Les mesures '
+                                                       'd’instruction in futurum de l’article 145 CPC - '
+                                                       'propositions 5 a 5 (QCM 2/2)',
+                                           'options': ['Ne peuvent jamais être ordonnées lorsqu’elles '
+                                                       'heurtent un secret professionnel ou le secret des '
+                                                       'affaires',
+                                                       "Aucune proposition originale de ce groupe n'est "
+                                                       'exacte.',
+                                                       "Le juge se saisit d'office dans tout litige civil.",
+                                                       "La saisine resulte toujours d'une lettre recommandee "
+                                                       'avec accuse de reception.'],
+                                           'answer': ["Aucune proposition originale de ce groupe n'est "
+                                                      'exacte.'],
+                                           'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                          '2023-2024 servent de corrigé de départ; elles '
+                                                          'sont rapprochées des fiches de cours actualisées. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Aucune proposition '
+                                                          'originale de ce groupe n\'est exacte.".'},
+                                          {'question': 'Annales 2023-2024 Session 1 - Au titre des mesures '
+                                                       'd’instruction, le juge peut',
+                                           'options': ['Se transporter sur les lieux pour procéder aux '
+                                                       'constatations ou reconstitutions nécessaires sans '
+                                                       'avoir à convoquer les parties',
+                                                       'Tirer toutes les conséquences du refus d’une partie '
+                                                       'de comparaître personnellement devant lui',
+                                                       'Recueillir les déclarations des tiers interrogés '
+                                                       'devant lui par les avocats des parties',
+                                                       'Prier une personnalité de venir devant lui pour lui '
+                                                       'faire part de son opinion'],
+                                           'answer': ['Tirer toutes les conséquences du refus d’une partie '
+                                                      'de comparaître personnellement devant lui',
+                                                      'Prier une personnalité de venir devant lui pour lui '
+                                                      'faire part de son opinion'],
+                                           'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                          '2023-2024 servent de corrigé de départ; elles '
+                                                          'sont rapprochées des fiches de cours actualisées. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Tirer toutes les '
+                                                          'conséquences du refus d’une partie de comparaître '
+                                                          'personnellement devant lui" ; "Prier une '
+                                                          'personnalité de venir devant lui pour lui faire '
+                                                          'part de son opinion".'},
+                                          {'question': 'Annales 2023-2024 Session 1 - Les mesures '
+                                                       'd’instruction réalisées par un technicien - '
+                                                       'propositions 1 a 4 (QCM 1/2)',
+                                           'options': ['Lient le juge par leurs résultats',
+                                                       'Ne doivent être confiées qu’à un technicien '
+                                                       'indépendant',
+                                                       'Supposent le versement préalable par les parties '
+                                                       'd’une provision',
+                                                       'Nécessitent de respecter le principe du '
+                                                       'contradictoire'],
+                                           'answer': ['Ne doivent être confiées qu’à un technicien '
+                                                      'indépendant',
+                                                      'Supposent le versement préalable par les parties '
+                                                      'd’une provision',
+                                                      'Nécessitent de respecter le principe du '
+                                                      'contradictoire'],
+                                           'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                          '2023-2024 servent de corrigé de départ; elles '
+                                                          'sont rapprochées des fiches de cours actualisées. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Ne doivent être '
+                                                          'confiées qu’à un technicien indépendant" ; '
+                                                          '"Supposent le versement préalable par les parties '
+                                                          'd’une provision" ; "Nécessitent de respecter le '
+                                                          'principe du contradictoire".'},
+                                          {'question': 'Annales 2023-2024 Session 1 - Les mesures '
+                                                       'd’instruction réalisées par un technicien - '
+                                                       'propositions 5 a 5 (QCM 2/2)',
+                                           'options': ['Prennent toujours la forme d’une expertise',
+                                                       "Aucune proposition originale de ce groupe n'est "
+                                                       'exacte.',
+                                                       "Le juge se saisit d'office dans tout litige civil.",
+                                                       "La saisine resulte toujours d'une lettre recommandee "
+                                                       'avec accuse de reception.'],
+                                           'answer': ["Aucune proposition originale de ce groupe n'est "
+                                                      'exacte.'],
+                                           'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                          '2023-2024 servent de corrigé de départ; elles '
+                                                          'sont rapprochées des fiches de cours actualisées. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Aucune proposition '
+                                                          'originale de ce groupe n\'est exacte.".'},
+                                          {'question': 'Annales 2023-2024 Session 1 - L’arrêt Cesareo',
+                                           'options': ['A été rendu par une chambre mixte de la Cour de '
+                                                       'cassation le 21 décembre 2007',
+                                                       'Interdit au demandeur de changer le fondement de sa '
+                                                       'demande en appel',
+                                                       'Impose une obligation de concentration des moyens '
+                                                       'dès l’instance relative à la première demande',
+                                                       'N’oblige pas à concentrer ses demandes dès la '
+                                                       'première instance'],
+                                           'answer': ['Impose une obligation de concentration des moyens dès '
+                                                      'l’instance relative à la première demande',
+                                                      'N’oblige pas à concentrer ses demandes dès la '
+                                                      'première instance'],
+                                           'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                          '2023-2024 servent de corrigé de départ; elles '
+                                                          'sont rapprochées des fiches de cours actualisées. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Impose une '
+                                                          'obligation de concentration des moyens dès '
+                                                          'l’instance relative à la première demande" ; '
+                                                          '"N’oblige pas à concentrer ses demandes dès la '
+                                                          'première instance".'},
+                                          {'question': 'Annales de synthèse - L’instance est introduite '
+                                                       '- propositions 1 a 4 (QCM 1/3)',
+                                           'options': ['Par les parties seulement',
+                                                       'Par les parties',
+                                                       'Par le ministère public agissant comme partie '
+                                                       'principale',
+                                                       'Sur autorisation préalable de la formation '
+                                                       'collégiale du tribunal'],
+                                           'answer': ['Par les parties',
+                                                      'Par le ministère public agissant comme partie '
+                                                      'principale'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Par les parties" ; '
+                                                          '"Par le ministère public agissant comme partie '
+                                                          'principale".'},
+                                          {'question': 'Annales de synthèse - L’instance est introduite '
+                                                       '- propositions 5 a 8 (QCM 2/3)',
+                                           'options': ['Par le tribunal d’office en matière de procédures '
+                                                       'collectives',
+                                                       'Par assignation',
+                                                       'Par requête',
+                                                       'Par la présentation volontaire des parties'],
+                                           'answer': ['Par assignation',
+                                                      'Par requête',
+                                                      'Par la présentation volontaire des parties'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Par assignation" ; '
+                                                          '"Par requête" ; "Par la présentation volontaire '
+                                                          'des parties".'},
+                                          {'question': 'Annales de synthèse - L’instance est introduite '
+                                                       '- propositions 9 a 10 (QCM 3/3)',
+                                           'options': ['Par lettre recommandée avec AR',
+                                                       'Par le juge en cas d’atteinte à l’ordre public',
+                                                       "Aucune proposition originale de ce groupe n'est "
+                                                       'exacte.',
+                                                       "Le juge se saisit d'office dans tout litige civil."],
+                                           'answer': ["Aucune proposition originale de ce groupe n'est "
+                                                      'exacte.'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Aucune proposition '
+                                                          'originale de ce groupe n\'est exacte.".'},
+                                          {'question': 'Annales de synthèse - L’introduction de '
+                                                       'l’instance en matière contentieuse peut se faire '
+                                                       'devant toutes les juridictions par',
+                                           'options': ['Assignation',
+                                                       'Lettre recommandée avec AR',
+                                                       'Requête conjointe',
+                                                       'Déclaration de créance'],
+                                           'answer': ['Assignation', 'Requête conjointe'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Assignation" ; '
+                                                          '"Requête conjointe".'},
+                                          {'question': 'Annales de synthèse - Le juge de la mise en '
+                                                       'état - propositions 1 a 4 (QCM 1/2)',
+                                           'options': ['Veille au bon déroulement de l’instance',
+                                                       'Statue sur les fins de non-recevoir',
+                                                       'A compétence exclusive pour statuer sur les '
+                                                       'exceptions de procédure',
+                                                       'Est saisi par les conclusions adressées au Tribunal '
+                                                       'de grande instance'],
+                                           'answer': ['Veille au bon déroulement de l’instance',
+                                                      'Statue sur les fins de non-recevoir',
+                                                      'A compétence exclusive pour statuer sur les '
+                                                      'exceptions de procédure'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Veille au bon '
+                                                          'déroulement de l’instance" ; "Statue sur les fins '
+                                                          'de non-recevoir" ; "A compétence exclusive pour '
+                                                          'statuer sur les exceptions de procédure". Le TGI '
+                                                          'a été remplacé par le tribunal judiciaire en '
+                                                          '2020; les éléments historiques sont conservés '
+                                                          'comme annale et ne décrivent pas nécessairement '
+                                                          'la règle actuelle. Depuis le décret du 18 juillet '
+                                                          "2025, l'instruction conventionnelle constitue le "
+                                                          "principe; à défaut d'accord, le JME organise "
+                                                          "l'instruction et tranche les incidents dans les "
+                                                          'limites de ses compétences.'},
+                                          {'question': 'Annales de synthèse - Le juge de la mise en '
+                                                       'état - propositions 5 a 5 (QCM 2/2)',
+                                           'options': ['Fixe le calendrier de la procédure après avis des '
+                                                       'avocats',
+                                                       "Le juge se saisit d'office dans tout litige civil.",
+                                                       "La saisine resulte toujours d'une lettre recommandee "
+                                                       'avec accuse de reception.',
+                                                       "La delivrance de l'assignation suffit toujours a "
+                                                       'saisir le tribunal.'],
+                                           'answer': ['Fixe le calendrier de la procédure après avis des '
+                                                      'avocats'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Fixe le calendrier '
+                                                          'de la procédure après avis des avocats". Le TGI a '
+                                                          'été remplacé par le tribunal judiciaire en 2020; '
+                                                          'les éléments historiques sont conservés comme '
+                                                          'annale et ne décrivent pas nécessairement la '
+                                                          'règle actuelle. Depuis le décret du 18 juillet '
+                                                          "2025, l'instruction conventionnelle constitue le "
+                                                          "principe; à défaut d'accord, le JME organise "
+                                                          "l'instruction et tranche les incidents dans les "
+                                                          'limites de ses compétences.'},
+                                          {'question': 'Annales de synthèse - Les ordonnances du juge '
+                                                       'de la mise en état',
+                                           'options': ['Ont toujours autorité de la chose jugée au principal',
+                                                       'Peuvent faire l’objet d’une opposition ou d’un '
+                                                       'contredit',
+                                                       'Peuvent immédiatement faire l’objet d’un appel quand '
+                                                       'elles statuent sur un incident mettant fin à '
+                                                       'l’instance',
+                                                       "Le juge se saisit d'office dans tout litige civil."],
+                                           'answer': ['Peuvent immédiatement faire l’objet d’un appel quand '
+                                                      'elles statuent sur un incident mettant fin à '
+                                                      'l’instance'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Peuvent '
+                                                          'immédiatement faire l’objet d’un appel quand '
+                                                          'elles statuent sur un incident mettant fin à '
+                                                          'l’instance". Depuis le décret du 18 juillet 2025, '
+                                                          "l'instruction conventionnelle constitue le "
+                                                          "principe; à défaut d'accord, le JME organise "
+                                                          "l'instruction et tranche les incidents dans les "
+                                                          'limites de ses compétences.'},
+                                          {'question': 'Annales de synthèse - L’office du juge comporte '
+                                                       'le pouvoir de',
+                                           'options': ['Refuser le report d’une audience',
+                                                       'Fixer un calendrier de procédure',
+                                                       'Poursuivre l’instance sur l’action civile en dépit '
+                                                       'de l’existence d’une instance pénale parallèle '
+                                                       'relative à l’infraction',
+                                                       'Refuser de constater la conciliation des parties'],
+                                           'answer': ['Refuser le report d’une audience',
+                                                      'Fixer un calendrier de procédure'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Refuser le report '
+                                                          'd’une audience" ; "Fixer un calendrier de '
+                                                          'procédure".'},
+                                          {'question': 'Annales de synthèse - La décision du juge '
+                                                       'd’ordonner une mesure d’instruction - propositions 1 '
+                                                       'a 4 (QCM 1/2)',
+                                           'options': ['Peut être prise d’office',
+                                                       'Fait en principe l’objet d’une mention au dossier ou '
+                                                       'au registre d’audience',
+                                                       'Peut toujours faire immédiatement l’objet d’un appel',
+                                                       'Est exécutée sous le contrôle du juge chargé de '
+                                                       'l’instruction de l’affaire ou du juge chargé de '
+                                                       'l’expertise'],
+                                           'answer': ['Peut être prise d’office',
+                                                      'Fait en principe l’objet d’une mention au dossier ou '
+                                                      'au registre d’audience',
+                                                      'Est exécutée sous le contrôle du juge chargé de '
+                                                      'l’instruction de l’affaire ou du juge chargé de '
+                                                      'l’expertise'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Peut être prise '
+                                                          'd’office" ; "Fait en principe l’objet d’une '
+                                                          'mention au dossier ou au registre d’audience" ; '
+                                                          '"Est exécutée sous le contrôle du juge chargé de '
+                                                          'l’instruction de l’affaire ou du juge chargé de '
+                                                          'l’expertise". Depuis le décret du 18 juillet '
+                                                          "2025, l'instruction conventionnelle constitue le "
+                                                          "principe; à défaut d'accord, le JME organise "
+                                                          "l'instruction et tranche les incidents dans les "
+                                                          'limites de ses compétences.'},
+                                          {'question': 'Annales de synthèse - La décision du juge '
+                                                       'd’ordonner une mesure d’instruction - propositions 5 '
+                                                       'a 8 (QCM 2/2)',
+                                           'options': ['Peut faire l’objet immédiatement d’une voie de '
+                                                       'recours',
+                                                       'Ne peut être prise qu’incidemment à l’occasion du '
+                                                       'procès sur le fond',
+                                                       'Ne peuvent être ordonnées qu’à l’occasion du procès '
+                                                       'sur le fond',
+                                                       'Sont contrôlées dans leur exécution par le juge de '
+                                                       'la mise en état ou le juge chargé de l’expertise'],
+                                           'answer': ['Sont contrôlées dans leur exécution par le juge de la '
+                                                      'mise en état ou le juge chargé de l’expertise'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Sont contrôlées '
+                                                          'dans leur exécution par le juge de la mise en '
+                                                          'état ou le juge chargé de l’expertise". Depuis le '
+                                                          "décret du 18 juillet 2025, l'instruction "
+                                                          'conventionnelle constitue le principe; à défaut '
+                                                          "d'accord, le JME organise l'instruction et "
+                                                          'tranche les incidents dans les limites de ses '
+                                                          'compétences.'},
+                                          {'question': 'Annales de synthèse - Les mesures d’instruction '
+                                                       'in futurum de l’article 145 CPC - propositions 1 a 4 '
+                                                       '(QCM 1/3)',
+                                           'options': ['Ont une finalité probatoire en vue du procès sur le '
+                                                       'fond',
+                                                       'Supposent toujours que soit caractérisée la '
+                                                       'condition d’urgence',
+                                                       'Donnent lieu à une ordonnance susceptible d’appel '
+                                                       'immédiat',
+                                                       'Sont ordonnées à titre incident'],
+                                           'answer': ['Ont une finalité probatoire en vue du procès sur le '
+                                                      'fond'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Ont une finalité '
+                                                          'probatoire en vue du procès sur le fond".'},
+                                          {'question': 'Annales de synthèse - Les mesures d’instruction '
+                                                       'in futurum de l’article 145 CPC - propositions 5 a 8 '
+                                                       '(QCM 2/3)',
+                                           'options': ['Doivent être demandées avant tout procès',
+                                                       'Peuvent être demandées au cours du procès sur le '
+                                                       'fond',
+                                                       'Ont pour finalité de conserver ou d’établir avant '
+                                                       'tout procès la preuve de faits',
+                                                       'Doivent être légalement admissibles'],
+                                           'answer': ['Doivent être demandées avant tout procès',
+                                                      'Ont pour finalité de conserver ou d’établir avant '
+                                                      'tout procès la preuve de faits',
+                                                      'Doivent être légalement admissibles'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Doivent être '
+                                                          'demandées avant tout procès" ; "Ont pour finalité '
+                                                          'de conserver ou d’établir avant tout procès la '
+                                                          'preuve de faits" ; "Doivent être légalement '
+                                                          'admissibles".'},
+                                          {'question': 'Annales de synthèse - Les mesures d’instruction '
+                                                       'in futurum de l’article 145 CPC - propositions 9 a '
+                                                       '11 (QCM 3/3)',
+                                           'options': ['Peuvent être demandées par requête',
+                                                       'Peuvent être demandées en référé',
+                                                       'Obéissent aux conditions habituelles du référé et '
+                                                       'notamment à l’urgence',
+                                                       "Le juge se saisit d'office dans tout litige civil."],
+                                           'answer': ['Peuvent être demandées par requête',
+                                                      'Peuvent être demandées en référé'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Peuvent être '
+                                                          'demandées par requête" ; "Peuvent être demandées '
+                                                          'en référé".'},
+                                          {'question': 'Annales de synthèse - Le régime général des '
+                                                       'mesures d’instruction prévoit que',
+                                           'options': ['La décision ordonnant la mesure peut toujours faire '
+                                                       'immédiatement l’objet d’un appel',
+                                                       'L’exécution de la mesure est contrôlée par le juge '
+                                                       'de la mise en état ou le juge chargé de l’expertise',
+                                                       'Les parties peuvent se faire assister ou représenter '
+                                                       'lors de l’exécution de la mesure',
+                                                       'La nullité des décisions et actes d’exécution des '
+                                                       'mesures d’instruction n’est pas soumise aux '
+                                                       'dispositions qui régissent la nullité des actes de '
+                                                       'procédure'],
+                                           'answer': ['L’exécution de la mesure est contrôlée par le juge de '
+                                                      'la mise en état ou le juge chargé de l’expertise',
+                                                      'Les parties peuvent se faire assister ou représenter '
+                                                      'lors de l’exécution de la mesure'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "L’exécution de la '
+                                                          'mesure est contrôlée par le juge de la mise en '
+                                                          'état ou le juge chargé de l’expertise" ; "Les '
+                                                          'parties peuvent se faire assister ou représenter '
+                                                          'lors de l’exécution de la mesure". Depuis le '
+                                                          "décret du 18 juillet 2025, l'instruction "
+                                                          'conventionnelle constitue le principe; à défaut '
+                                                          "d'accord, le JME organise l'instruction et "
+                                                          'tranche les incidents dans les limites de ses '
+                                                          'compétences.'},
+                                          {'question': 'Annales de synthèse - Le juge, dans le cadre '
+                                                       'des mesures d’instruction - propositions 1 a 4 (QCM '
+                                                       '1/3)',
+                                           'options': ['Peut rendre une connaissance personnelle des faits '
+                                                       'litigieux',
+                                                       'Peut interroger les parties l’une en présence de '
+                                                       'l’autre',
+                                                       'Peut interroger les parties l’une en présence de '
+                                                       'l’autre (repeated in source)',
+                                                       'Peut recueillir oralement le témoignage de tiers par '
+                                                       'la voie d’une attestation'],
+                                           'answer': ['Peut interroger les parties l’une en présence de '
+                                                      'l’autre',
+                                                      'Peut interroger les parties l’une en présence de '
+                                                      'l’autre (repeated in source)'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Peut interroger les '
+                                                          'parties l’une en présence de l’autre" ; "Peut '
+                                                          'interroger les parties l’une en présence de '
+                                                          'l’autre (repeated in source)". Réserve : '
+                                                          "l'énoncé ancien est conservé; lorsqu'une "
+                                                          'formulation ne permet pas de trancher une '
+                                                          'exception, appliquer la règle actuelle du CPC '
+                                                          "plutôt que généraliser la réponse d'annale."},
+                                          {'question': 'Annales de synthèse - Le juge, dans le cadre '
+                                                       'des mesures d’instruction - propositions 5 a 8 (QCM '
+                                                       '2/3)',
+                                           'options': ['Peut déléguer l’exécution de la mesure à un huissier '
+                                                       'ou technicien dont les constatations ou l’avis vont '
+                                                       'le lier',
+                                                       'Peut réduire la rémunération de l’expert en fonction '
+                                                       'de ses diligences et de la qualité du travail fourni',
+                                                       'Peut recueillir les déclarations des tiers mais '
+                                                       'uniquement sous forme écrite',
+                                                       'Ne peut prier une personnalité de venir devant lui '
+                                                       'pour lui faire part de son opinion'],
+                                           'answer': ['Peut réduire la rémunération de l’expert en fonction '
+                                                      'de ses diligences et de la qualité du travail fourni'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Peut réduire la '
+                                                          'rémunération de l’expert en fonction de ses '
+                                                          'diligences et de la qualité du travail fourni". '
+                                                          "Réserve : l'énoncé ancien est conservé; "
+                                                          "lorsqu'une formulation ne permet pas de trancher "
+                                                          'une exception, appliquer la règle actuelle du CPC '
+                                                          "plutôt que généraliser la réponse d'annale."},
+                                          {'question': 'Annales de synthèse - Le juge, dans le cadre '
+                                                       'des mesures d’instruction - propositions 9 a 11 (QCM '
+                                                       '3/3)',
+                                           'options': ['Peut se transporter sur les lieux pour procéder aux '
+                                                       'constatations ou reconstitutions nécessaires',
+                                                       'Doit écarter des débats les attestations de témoins '
+                                                       'irrégulières',
+                                                       'Est lié par les constatations de l’huissier ou les '
+                                                       'conclusions de l’expert',
+                                                       "Le juge se saisit d'office dans tout litige civil."],
+                                           'answer': ['Peut se transporter sur les lieux pour procéder aux '
+                                                      'constatations ou reconstitutions nécessaires'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Peut se transporter '
+                                                          'sur les lieux pour procéder aux constatations ou '
+                                                          'reconstitutions nécessaires". Réserve : l\'énoncé '
+                                                          "ancien est conservé; lorsqu'une formulation ne "
+                                                          'permet pas de trancher une exception, appliquer '
+                                                          'la règle actuelle du CPC plutôt que généraliser '
+                                                          "la réponse d'annale."},
+                                          {'question': 'Annales de synthèse - Les mesures d’instruction '
+                                                       'réalisées par un technicien - propositions 1 a 4 '
+                                                       '(QCM 1/2)',
+                                           'options': ['Sont confiées à un technicien choisi d’un commun '
+                                                       'accord par les parties',
+                                                       'Nécessitent la collaboration des parties et de leurs '
+                                                       'avocats',
+                                                       'Prennent toujours la forme d’une expertise',
+                                                       'Ne lient pas le juge par leurs résultats'],
+                                           'answer': ['Nécessitent la collaboration des parties et de leurs '
+                                                      'avocats',
+                                                      'Ne lient pas le juge par leurs résultats'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Nécessitent la '
+                                                          'collaboration des parties et de leurs avocats" ; '
+                                                          '"Ne lient pas le juge par leurs résultats".'},
+                                          {'question': 'Annales de synthèse - Les mesures d’instruction '
+                                                       'réalisées par un technicien - propositions 5 a 6 '
+                                                       '(QCM 2/2)',
+                                           'options': ['Ne doivent être confiées qu’à un technicien '
+                                                       'indépendant',
+                                                       'Nécessitent de respecter le principe du '
+                                                       'contradictoire',
+                                                       "Le juge se saisit d'office dans tout litige civil.",
+                                                       "La saisine resulte toujours d'une lettre recommandee "
+                                                       'avec accuse de reception.'],
+                                           'answer': ['Ne doivent être confiées qu’à un technicien '
+                                                      'indépendant',
+                                                      'Nécessitent de respecter le principe du '
+                                                      'contradictoire'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Ne doivent être '
+                                                          'confiées qu’à un technicien indépendant" ; '
+                                                          '"Nécessitent de respecter le principe du '
+                                                          'contradictoire".'},
+                                          {'question': 'Annales de synthèse - Les mesures probatoires '
+                                                       'ordonnées par le juge',
+                                           'options': ['Ne doivent jamais porter atteinte à un secret '
+                                                       'professionnel ou au respect de la vie privée',
+                                                       'Font l’objet d’un encadrement particulier s’agissant '
+                                                       'du secret des affaires',
+                                                       'Doivent être indispensables à l’exercice du droit à '
+                                                       'la preuve de celui qui les demande et proportionnée '
+                                                       'aux intérêts antinomiques en présence',
+                                                       'Doivent dans tous les cas et sans limitation être '
+                                                       'exécutées par le juge français lorsqu’elles '
+                                                       'résultent d’une commission rogatoire internationale'],
+                                           'answer': ['Font l’objet d’un encadrement particulier s’agissant '
+                                                      'du secret des affaires',
+                                                      'Doivent être indispensables à l’exercice du droit à '
+                                                      'la preuve de celui qui les demande et proportionnée '
+                                                      'aux intérêts antinomiques en présence'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Font l’objet d’un '
+                                                          'encadrement particulier s’agissant du secret des '
+                                                          'affaires" ; "Doivent être indispensables à '
+                                                          'l’exercice du droit à la preuve de celui qui les '
+                                                          'demande et proportionnée aux intérêts '
+                                                          'antinomiques en présence".'},
+                                          {'question': 'Annales de synthèse - La régularité de la '
+                                                       'procédure suppose',
+                                           'options': ['Qu’un délai minimum de comparution est octroyé à '
+                                                       'l’adversaire pour organiser sa défense',
+                                                       'Que chacune des parties a été appelée à l’instance '
+                                                       'et a pu être effectivement entendue',
+                                                       'Que les circonstances justifient qu’il soit dérogé '
+                                                       'au principe du contradictoire parce que le requérant '
+                                                       'est fondé à ne pas appeler de partie adverse',
+                                                       "Le juge se saisit d'office dans tout litige civil."],
+                                           'answer': ['Qu’un délai minimum de comparution est octroyé à '
+                                                      'l’adversaire pour organiser sa défense',
+                                                      'Que chacune des parties a été appelée à l’instance et '
+                                                      'a pu être effectivement entendue',
+                                                      'Que les circonstances justifient qu’il soit dérogé au '
+                                                      'principe du contradictoire parce que le requérant est '
+                                                      'fondé à ne pas appeler de partie adverse'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Qu’un délai minimum '
+                                                          'de comparution est octroyé à l’adversaire pour '
+                                                          'organiser sa défense" ; "Que chacune des parties '
+                                                          'a été appelée à l’instance et a pu être '
+                                                          'effectivement entendue" ; "Que les circonstances '
+                                                          'justifient qu’il soit dérogé au principe du '
+                                                          'contradictoire parce que le requérant est fondé à '
+                                                          'ne pas appeler de partie adverse". Les délais et '
+                                                          'règles anciennes sont à lire à la lumière du CPC '
+                                                          "en vigueur; notamment, l'exécution provisoire de "
+                                                          'droit est devenue le principe pour les décisions '
+                                                          'de première instance à compter de 2020.'},
+                                          {'question': 'Annales de synthèse - La nullité des actes de '
+                                                       'procédure - propositions 1 a 4 (QCM 1/2)',
+                                           'options': ['Est soulevée par une exception de procédure',
+                                                       'Peut donner lieu à régularisation',
+                                                       'Exige systématiquement de démontrer un grief',
+                                                       'Impose de distinguer selon que l’acte est affecté '
+                                                       'd’un vice de forme ou d’une irrégularité de fond'],
+                                           'answer': ['Est soulevée par une exception de procédure',
+                                                      'Peut donner lieu à régularisation',
+                                                      'Impose de distinguer selon que l’acte est affecté '
+                                                      'd’un vice de forme ou d’une irrégularité de fond'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Est soulevée par '
+                                                          'une exception de procédure" ; "Peut donner lieu à '
+                                                          'régularisation" ; "Impose de distinguer selon que '
+                                                          'l’acte est affecté d’un vice de forme ou d’une '
+                                                          'irrégularité de fond".'},
+                                          {'question': 'Annales de synthèse - La nullité des actes de '
+                                                       'procédure - propositions 5 a 5 (QCM 2/2)',
+                                           'options': ['N’est pas transposable à la nullité des mesures '
+                                                       'd’instruction',
+                                                       "Aucune proposition originale de ce groupe n'est "
+                                                       'exacte.',
+                                                       "Le juge se saisit d'office dans tout litige civil.",
+                                                       "La saisine resulte toujours d'une lettre recommandee "
+                                                       'avec accuse de reception.'],
+                                           'answer': ["Aucune proposition originale de ce groupe n'est "
+                                                      'exacte.'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Aucune proposition '
+                                                          'originale de ce groupe n\'est exacte.".'},
+                                          {'question': 'Annales de synthèse - Les mesures '
+                                                       'd’administration judiciaire',
+                                           'options': ['Sont des actes juridictionnels',
+                                                       'Incluent les actes relatifs à la distribution des '
+                                                       'affaires et à la fixation des dates d’audience',
+                                                       'Incluent les décisions relatives à la désignation '
+                                                       'd’un expert',
+                                                       'Peuvent faire l’objet d’un recours pour excès de '
+                                                       'pouvoir'],
+                                           'answer': ['Incluent les actes relatifs à la distribution des '
+                                                      'affaires et à la fixation des dates d’audience'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Incluent les actes '
+                                                          'relatifs à la distribution des affaires et à la '
+                                                          'fixation des dates d’audience".'},
+                                          {'question': 'Annales de synthèse - La règle de la triple '
+                                                       'identité n’empêche pas de recommencer le procès '
+                                                       'lorsque la nouvelle demande - propositions 1 a 4 '
+                                                       '(QCM 1/2)',
+                                           'options': ['Est formée par ou contre la même personne en qualité '
+                                                       'de dirigeant alors qu’elle l’avait d’abord été en '
+                                                       'qualité de caution',
+                                                       'Porte sur des impayés de loyers relatifs au même '
+                                                       'immeuble et pour la même période du bail',
+                                                       'Est formée par ou contre l’ayant cause universel ou '
+                                                       'à titre universel de la partie initiale',
+                                                       'A pour objet l’exécution forcée du contrat alors que '
+                                                       'la demande initiale portait sur des dommages et '
+                                                       'intérêts pour responsabilité précontractuelle'],
+                                           'answer': ['Est formée par ou contre la même personne en qualité '
+                                                      'de dirigeant alors qu’elle l’avait d’abord été en '
+                                                      'qualité de caution',
+                                                      'A pour objet l’exécution forcée du contrat alors que '
+                                                      'la demande initiale portait sur des dommages et '
+                                                      'intérêts pour responsabilité précontractuelle'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Est formée par ou '
+                                                          'contre la même personne en qualité de dirigeant '
+                                                          'alors qu’elle l’avait d’abord été en qualité de '
+                                                          'caution" ; "A pour objet l’exécution forcée du '
+                                                          'contrat alors que la demande initiale portait sur '
+                                                          'des dommages et intérêts pour responsabilité '
+                                                          'précontractuelle".'},
+                                          {'question': 'Annales de synthèse - La règle de la triple '
+                                                       'identité n’empêche pas de recommencer le procès '
+                                                       'lorsque la nouvelle demande - propositions 5 a 6 '
+                                                       '(QCM 2/2)',
+                                           'options': ['A pour objet l’annulation du contrat alors que la '
+                                                       'demande initiale portait sur l’inopposabilité de '
+                                                       'l’acte',
+                                                       'A pour objet le paiement de dommages et intérêts nés '
+                                                       'de l’infraction qui n’ont pas été réclamés devant le '
+                                                       'juge pénal',
+                                                       "Le juge se saisit d'office dans tout litige civil.",
+                                                       "La saisine resulte toujours d'une lettre recommandee "
+                                                       'avec accuse de reception.'],
+                                           'answer': ['A pour objet l’annulation du contrat alors que la '
+                                                      'demande initiale portait sur l’inopposabilité de '
+                                                      'l’acte',
+                                                      'A pour objet le paiement de dommages et intérêts nés '
+                                                      'de l’infraction qui n’ont pas été réclamés devant le '
+                                                      'juge pénal'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "A pour objet '
+                                                          'l’annulation du contrat alors que la demande '
+                                                          'initiale portait sur l’inopposabilité de l’acte" '
+                                                          '; "A pour objet le paiement de dommages et '
+                                                          'intérêts nés de l’infraction qui n’ont pas été '
+                                                          'réclamés devant le juge pénal".'},
+                                          {'question': 'Annales de synthèse - Depuis l’arrêt Cesareo, '
+                                                       'l’identité de cause',
+                                           'options': ['Suppose une identité de faits litigieux',
+                                                       'Suppose une identité de fondement textuel',
+                                                       'Est caractérisée lorsque deux demandes ont le même '
+                                                       'objet',
+                                                       'Est écartée lorsque des événements postérieurs sont '
+                                                       'venus modifier la situation reconnue en justice'],
+                                           'answer': ['Suppose une identité de faits litigieux',
+                                                      'Est écartée lorsque des événements postérieurs sont '
+                                                      'venus modifier la situation reconnue en justice'],
+                                           'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                          'reconstitué à partir des deux supports de cours '
+                                                          'de procédure civile; les formulations incertaines '
+                                                          'ne sont pas présentées comme règle générale. '
+                                                          "L'instance est introduite selon les modes de "
+                                                          'saisine prévus par le CPC; assignation, requête '
+                                                          'et comparution volontaire ont des champs '
+                                                          'distincts. Réponse retenue : "Suppose une '
+                                                          'identité de faits litigieux" ; "Est écartée '
+                                                          'lorsque des événements postérieurs sont venus '
+                                                          'modifier la situation reconnue en justice".'}],
+ 'Déroulement, suspension et extinction de l’instance': [{'question': 'Annales 2019-2020 - L’acquiescement '
+                                                                      'au jugement',
+                                                          'options': ['Requiert l’acceptation de '
+                                                                      'l’adversaire',
+                                                                      'Peut être total ou partiel',
+                                                                      'Peut être implicite',
+                                                                      'Emporte renonciation à l’appel non au '
+                                                                      'pourvoi en cassation'],
+                                                          'answer': ['Peut être total ou partiel',
+                                                                     'Peut être implicite'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         'l\'action. Réponse retenue : "Peut '
+                                                                         'être total ou partiel" ; "Peut '
+                                                                         'être implicite".'},
+                                                         {'question': 'Annales 2019-2020 - Le désistement '
+                                                                      'd’instance',
+                                                          'options': ['Ne peut jamais être implicite',
+                                                                      'Est un acte unilatéral qui n’a pas '
+                                                                      'besoin d’acceptation',
+                                                                      'Emporte l’obligation de payer les '
+                                                                      'frais de l’instance',
+                                                                      'Vaut acquiescement au jugement '
+                                                                      'lorsqu’il intervient en appel'],
+                                                          'answer': ['Emporte l’obligation de payer les '
+                                                                     'frais de l’instance',
+                                                                     'Vaut acquiescement au jugement '
+                                                                     'lorsqu’il intervient en appel'],
+                                                          'explanation': 'Les annotations positives (+1/+2) '
+                                                                         'du sujet 2023-2024 servent de '
+                                                                         'corrigé de départ; elles sont '
+                                                                         'rapprochées des fiches de cours '
+                                                                         'actualisées. Les incidents '
+                                                                         "d'instance suspendent ou éteignent "
+                                                                         "l'instance dans les conditions "
+                                                                         'légales, sans se confondre avec '
+                                                                         "l'extinction de l'action. Réponse "
+                                                                         'retenue : "Emporte l’obligation de '
+                                                                         'payer les frais de l’instance" ; '
+                                                                         '"Vaut acquiescement au jugement '
+                                                                         'lorsqu’il intervient en appel".'},
+                                                         {'question': 'Annales 2019-2020 - La péremption '
+                                                                      'd’instance',
+                                                          'options': ['Intervient quand aucune des parties '
+                                                                      'n’accomplit de diligences pendant '
+                                                                      'trois ans',
+                                                                      'Ne peut jamais être relevée d’office '
+                                                                      'par le juge',
+                                                                      'La péremption éteint l’instance mais '
+                                                                      'pas l’action',
+                                                                      'Toute suspension eteint immediatement '
+                                                                      "l'action."],
+                                                          'answer': ['La péremption éteint l’instance mais '
+                                                                     'pas l’action'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         'l\'action. Réponse retenue : "La '
+                                                                         'péremption éteint l’instance mais '
+                                                                         'pas l’action".'},
+                                                         {'question': 'Annales 2019-2020 - La jonction '
+                                                                      'd’instance',
+                                                          'options': ['Est décidée par une ordonnance du '
+                                                                      'juge',
+                                                                      'Suppose qu’il soit de l’intérêt d’une '
+                                                                      'bonne justice d’instruire et de juger '
+                                                                      'ensemble deux affaires pendantes '
+                                                                      'devant deux juridictions différentes',
+                                                                      'Ne crée pas automatiquement une '
+                                                                      'instance unique',
+                                                                      'Toute suspension eteint immediatement '
+                                                                      "l'action."],
+                                                          'answer': ['Est décidée par une ordonnance du juge',
+                                                                     'Ne crée pas automatiquement une '
+                                                                     'instance unique'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         'l\'action. Réponse retenue : "Est '
+                                                                         'décidée par une ordonnance du '
+                                                                         'juge" ; "Ne crée pas '
+                                                                         'automatiquement une instance '
+                                                                         'unique".'},
+                                                         {'question': 'Annales 2019-2020 - Le sursis à '
+                                                                      'statuer',
+                                                          'options': ['Suspend le cours de l’instance '
+                                                                      'jusqu’à l’écoulement du délai ou la '
+                                                                      'survenance d’un évènement qu’il '
+                                                                      'détermine',
+                                                                      'Ne peut être accordé que s’il est '
+                                                                      'prévu par un texte',
+                                                                      'Peut toujours donner lieu à '
+                                                                      'l’exercice d’une voie de recours',
+                                                                      'Toute suspension eteint immediatement '
+                                                                      "l'action."],
+                                                          'answer': ['Suspend le cours de l’instance jusqu’à '
+                                                                     'l’écoulement du délai ou la survenance '
+                                                                     'd’un évènement qu’il détermine'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         "l'action. Réponse retenue : "
+                                                                         '"Suspend le cours de l’instance '
+                                                                         'jusqu’à l’écoulement du délai ou '
+                                                                         'la survenance d’un évènement qu’il '
+                                                                         'détermine". Les délais et règles '
+                                                                         'anciennes sont à lire à la lumière '
+                                                                         'du CPC en vigueur; notamment, '
+                                                                         "l'exécution provisoire de droit "
+                                                                         'est devenue le principe pour les '
+                                                                         'décisions de première instance à '
+                                                                         'compter de 2020. Réserve : '
+                                                                         "l'énoncé ancien est conservé; "
+                                                                         "lorsqu'une formulation ne permet "
+                                                                         'pas de trancher une exception, '
+                                                                         'appliquer la règle actuelle du CPC '
+                                                                         'plutôt que généraliser la réponse '
+                                                                         "d'annale."},
+                                                         {'question': 'Annales 2023-2024 Session 1 - '
+                                                                      'L’interruption de l’instance - '
+                                                                      'propositions 1 a 4 (QCM 1/2)',
+                                                          'options': ['Découle automatiquement de la '
+                                                                      'cessation de fonctions de l’avocat '
+                                                                      'lorsque la représentation est '
+                                                                      'obligatoire',
+                                                                      'Découle automatiquement de la mise '
+                                                                      'sous tutelle d’un majeur',
+                                                                      'Découle automatiquement de la '
+                                                                      'convocation des parties à une '
+                                                                      'audience de règlement amiable',
+                                                                      'Intervient en cas de décès d’une '
+                                                                      'partie lorsque l’action est '
+                                                                      'intransmissible'],
+                                                          'answer': ['Découle automatiquement de la '
+                                                                     'cessation de fonctions de l’avocat '
+                                                                     'lorsque la représentation est '
+                                                                     'obligatoire',
+                                                                     'Découle automatiquement de la '
+                                                                     'convocation des parties à une audience '
+                                                                     'de règlement amiable'],
+                                                          'explanation': 'Les annotations positives (+1/+2) '
+                                                                         'du sujet 2023-2024 servent de '
+                                                                         'corrigé de départ; elles sont '
+                                                                         'rapprochées des fiches de cours '
+                                                                         'actualisées. Les incidents '
+                                                                         "d'instance suspendent ou éteignent "
+                                                                         "l'instance dans les conditions "
+                                                                         'légales, sans se confondre avec '
+                                                                         "l'extinction de l'action. Réponse "
+                                                                         'retenue : "Découle automatiquement '
+                                                                         'de la cessation de fonctions de '
+                                                                         'l’avocat lorsque la représentation '
+                                                                         'est obligatoire" ; "Découle '
+                                                                         'automatiquement de la convocation '
+                                                                         'des parties à une audience de '
+                                                                         'règlement amiable".'},
+                                                         {'question': 'Annales 2023-2024 Session 1 - '
+                                                                      'L’interruption de l’instance - '
+                                                                      'propositions 5 a 5 (QCM 2/2)',
+                                                          'options': ['Ne dessaisit pas le juge',
+                                                                      'Toute suspension eteint immediatement '
+                                                                      "l'action.",
+                                                                      'Le delai de peremption est toujours '
+                                                                      'de trois ans.',
+                                                                      'Le desistement est toujours un acte '
+                                                                      'unilateral sans acceptation.'],
+                                                          'answer': ['Ne dessaisit pas le juge'],
+                                                          'explanation': 'Les annotations positives (+1/+2) '
+                                                                         'du sujet 2023-2024 servent de '
+                                                                         'corrigé de départ; elles sont '
+                                                                         'rapprochées des fiches de cours '
+                                                                         'actualisées. Les incidents '
+                                                                         "d'instance suspendent ou éteignent "
+                                                                         "l'instance dans les conditions "
+                                                                         'légales, sans se confondre avec '
+                                                                         "l'extinction de l'action. Réponse "
+                                                                         'retenue : "Ne dessaisit pas le '
+                                                                         'juge".'},
+                                                         {'question': 'Annales 2023-2024 Session 1 - Le '
+                                                                      'sursis à statuer',
+                                                          'options': ['Le peut être accordé que s’il est '
+                                                                      'prévu par un texte',
+                                                                      'Est invoqué par le biais d’une fin de '
+                                                                      'non-recevoir',
+                                                                      'Suspend le cours de l’instance '
+                                                                      'jusqu’à l’écoulement du délai ou la '
+                                                                      'survenance d’un évènement qu’il '
+                                                                      'détermine',
+                                                                      'Toute suspension eteint immediatement '
+                                                                      "l'action."],
+                                                          'answer': ['Suspend le cours de l’instance jusqu’à '
+                                                                     'l’écoulement du délai ou la survenance '
+                                                                     'd’un évènement qu’il détermine'],
+                                                          'explanation': 'Les annotations positives (+1/+2) '
+                                                                         'du sujet 2023-2024 servent de '
+                                                                         'corrigé de départ; elles sont '
+                                                                         'rapprochées des fiches de cours '
+                                                                         'actualisées. Les incidents '
+                                                                         "d'instance suspendent ou éteignent "
+                                                                         "l'instance dans les conditions "
+                                                                         'légales, sans se confondre avec '
+                                                                         "l'extinction de l'action. Réponse "
+                                                                         'retenue : "Suspend le cours de '
+                                                                         'l’instance jusqu’à l’écoulement du '
+                                                                         'délai ou la survenance d’un '
+                                                                         'évènement qu’il détermine". Les '
+                                                                         'délais et règles anciennes sont à '
+                                                                         'lire à la lumière du CPC en '
+                                                                         "vigueur; notamment, l'exécution "
+                                                                         'provisoire de droit est devenue le '
+                                                                         'principe pour les décisions de '
+                                                                         'première instance à compter de '
+                                                                         '2020.'},
+                                                         {'question': 'Annales 2023-2024 Session 1 - '
+                                                                      'L’acquiescement au jugement',
+                                                          'options': ['Peut être total ou partiel',
+                                                                      'Peut être implicite',
+                                                                      'Ne peut porter que sur les droits '
+                                                                      'dont la partie a la libre disposition',
+                                                                      'Emporte renonciation à l’appel non au '
+                                                                      'pourvoi en cassation'],
+                                                          'answer': ['Peut être total ou partiel',
+                                                                     'Peut être implicite'],
+                                                          'explanation': 'Les annotations positives (+1/+2) '
+                                                                         'du sujet 2023-2024 servent de '
+                                                                         'corrigé de départ; elles sont '
+                                                                         'rapprochées des fiches de cours '
+                                                                         'actualisées. Les incidents '
+                                                                         "d'instance suspendent ou éteignent "
+                                                                         "l'instance dans les conditions "
+                                                                         'légales, sans se confondre avec '
+                                                                         "l'extinction de l'action. Réponse "
+                                                                         'retenue : "Peut être total ou '
+                                                                         'partiel" ; "Peut être implicite".'},
+                                                         {'question': 'Annales 2023-2024 Session 1 - La '
+                                                                      'péremption d’instance',
+                                                          'options': ['Suppose qu’aucune des parties '
+                                                                      'n’accomplisse de diligences pendant 3 '
+                                                                      'ans',
+                                                                      'Ne peut jamais être relevée d’office '
+                                                                      'par le juge',
+                                                                      'Est de droit',
+                                                                      'Eteint l’instance mais pas l’action'],
+                                                          'answer': ['Est de droit',
+                                                                     'Eteint l’instance mais pas l’action'],
+                                                          'explanation': 'Les annotations positives (+1/+2) '
+                                                                         'du sujet 2023-2024 servent de '
+                                                                         'corrigé de départ; elles sont '
+                                                                         'rapprochées des fiches de cours '
+                                                                         'actualisées. Les incidents '
+                                                                         "d'instance suspendent ou éteignent "
+                                                                         "l'instance dans les conditions "
+                                                                         'légales, sans se confondre avec '
+                                                                         "l'extinction de l'action. Réponse "
+                                                                         'retenue : "Est de droit" ; "Eteint '
+                                                                         'l’instance mais pas l’action".'},
+                                                         {'question': 'Annales de synthèse - La '
+                                                                      'jonction d’instance',
+                                                          'options': ['Peut être ordonnée d’office',
+                                                                      'Suppose qu’il soit de l’intérêt d’une '
+                                                                      'bonne justice d’instruire et de juger '
+                                                                      'deux affaires pendantes devant une '
+                                                                      'seule juridiction',
+                                                                      'Ne crée pas automatiquement une '
+                                                                      'instance unique',
+                                                                      'Ne peut faire l’objet d’un appel en '
+                                                                      'cas de contestation'],
+                                                          'answer': ['Peut être ordonnée d’office',
+                                                                     'Suppose qu’il soit de l’intérêt d’une '
+                                                                     'bonne justice d’instruire et de juger '
+                                                                     'deux affaires pendantes devant une '
+                                                                     'seule juridiction',
+                                                                     'Ne crée pas automatiquement une '
+                                                                     'instance unique',
+                                                                     'Ne peut faire l’objet d’un appel en '
+                                                                     'cas de contestation'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         'l\'action. Réponse retenue : "Peut '
+                                                                         'être ordonnée d’office" ; "Suppose '
+                                                                         'qu’il soit de l’intérêt d’une '
+                                                                         'bonne justice d’instruire et de '
+                                                                         'juger deux affaires pendantes '
+                                                                         'devant une seule juridiction" ; '
+                                                                         '"Ne crée pas automatiquement une '
+                                                                         'instance unique" ; "Ne peut faire '
+                                                                         'l’objet d’un appel en cas de '
+                                                                         'contestation".'},
+                                                         {'question': 'Annales de synthèse - '
+                                                                      'L’interruption de l’instance - '
+                                                                      'propositions 1 a 4 (QCM 1/3)',
+                                                          'options': ['Suppose que sa cause survienne ou '
+                                                                      'soit notifiée avant l’ouverture des '
+                                                                      'débats',
+                                                                      'Ne peut plus intervenir après '
+                                                                      'l’ouverture des débats',
+                                                                      'Résulte de la maladie de l’avocat '
+                                                                      'lorsque la représentation est '
+                                                                      'obligatoire',
+                                                                      'Résulte de la cessation de fonctions '
+                                                                      'de l’avocat lorsque la représentation '
+                                                                      'est obligatoire'],
+                                                          'answer': ['Suppose que sa cause survienne ou soit '
+                                                                     'notifiée avant l’ouverture des débats',
+                                                                     'Résulte de la cessation de fonctions '
+                                                                     'de l’avocat lorsque la représentation '
+                                                                     'est obligatoire'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         "l'action. Réponse retenue : "
+                                                                         '"Suppose que sa cause survienne ou '
+                                                                         'soit notifiée avant l’ouverture '
+                                                                         'des débats" ; "Résulte de la '
+                                                                         'cessation de fonctions de l’avocat '
+                                                                         'lorsque la représentation est '
+                                                                         'obligatoire".'},
+                                                         {'question': 'Annales de synthèse - '
+                                                                      'L’interruption de l’instance - '
+                                                                      'propositions 5 a 8 (QCM 2/3)',
+                                                          'options': ['Découle de la dissolution d’une '
+                                                                      'personne morale assimilable à un '
+                                                                      'décès',
+                                                                      'Ne prend fin qu’avec '
+                                                                      'l’accomplissement d’une formalité '
+                                                                      'particulière',
+                                                                      'Découle automatiquement du décès de '
+                                                                      'l’une des parties',
+                                                                      'Dessaisit le juge'],
+                                                          'answer': ['Découle automatiquement du décès de '
+                                                                     'l’une des parties'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         "l'action. Réponse retenue : "
+                                                                         '"Découle automatiquement du décès '
+                                                                         'de l’une des parties".'},
+                                                         {'question': 'Annales de synthèse - '
+                                                                      'L’interruption de l’instance - '
+                                                                      'propositions 9 a 9 (QCM 3/3)',
+                                                          'options': ['Ne dispense pas les parties '
+                                                                      'd’accomplir les actes de la procédure',
+                                                                      'Aucune proposition originale de ce '
+                                                                      "groupe n'est exacte.",
+                                                                      'Toute suspension eteint immediatement '
+                                                                      "l'action.",
+                                                                      'Le delai de peremption est toujours '
+                                                                      'de trois ans.'],
+                                                          'answer': ['Aucune proposition originale de ce '
+                                                                     "groupe n'est exacte."],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         "l'action. Réponse retenue : "
+                                                                         '"Aucune proposition originale de '
+                                                                         'ce groupe n\'est exacte.".'},
+                                                         {'question': 'Annales de synthèse - La '
+                                                                      'suspension de l’instance - '
+                                                                      'propositions 1 a 4 (QCM 1/3)',
+                                                          'options': ['Intervient en cas de radiation '
+                                                                      'sanctionnant la négligence des '
+                                                                      'parties',
+                                                                      'La radiation est la sanction de la '
+                                                                      'négligence des parties qui emporte '
+                                                                      'suppression de l’affaire du rang des '
+                                                                      'affaires en cours',
+                                                                      'Peut résulter d’un retrait du rôle '
+                                                                      'demandé par l’une des parties',
+                                                                      'Le retrait du rôle peut être demandé '
+                                                                      'par l’une des parties'],
+                                                          'answer': ['Intervient en cas de radiation '
+                                                                     'sanctionnant la négligence des parties',
+                                                                     'La radiation est la sanction de la '
+                                                                     'négligence des parties qui emporte '
+                                                                     'suppression de l’affaire du rang des '
+                                                                     'affaires en cours',
+                                                                     'Peut résulter d’un retrait du rôle '
+                                                                     'demandé par l’une des parties',
+                                                                     'Le retrait du rôle peut être demandé '
+                                                                     'par l’une des parties'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         "l'action. Réponse retenue : "
+                                                                         '"Intervient en cas de radiation '
+                                                                         'sanctionnant la négligence des '
+                                                                         'parties" ; "La radiation est la '
+                                                                         'sanction de la négligence des '
+                                                                         'parties qui emporte suppression de '
+                                                                         'l’affaire du rang des affaires en '
+                                                                         'cours" ; "Peut résulter d’un '
+                                                                         'retrait du rôle demandé par l’une '
+                                                                         'des parties" ; "Le retrait du rôle '
+                                                                         'peut être demandé par l’une des '
+                                                                         'parties". Les délais et règles '
+                                                                         'anciennes sont à lire à la lumière '
+                                                                         'du CPC en vigueur; notamment, '
+                                                                         "l'exécution provisoire de droit "
+                                                                         'est devenue le principe pour les '
+                                                                         'décisions de première instance à '
+                                                                         'compter de 2020.'},
+                                                         {'question': 'Annales de synthèse - La '
+                                                                      'suspension de l’instance - '
+                                                                      'propositions 5 a 8 (QCM 2/3)',
+                                                          'options': ['Peut résulter d’un sursis à statuer '
+                                                                      'que le juge ordonne pour une bonne '
+                                                                      'administration de la justice',
+                                                                      'Le juge peut ordonner un sursis à '
+                                                                      'statuer sans avoir à motiver sa '
+                                                                      'décision',
+                                                                      'Ne peut être accordée que si elle est '
+                                                                      'prévue par un texte',
+                                                                      'Peut être imposée au juge d’un commun '
+                                                                      'accord par les parties'],
+                                                          'answer': ['Peut résulter d’un sursis à statuer '
+                                                                     'que le juge ordonne pour une bonne '
+                                                                     'administration de la justice',
+                                                                     'Peut être imposée au juge d’un commun '
+                                                                     'accord par les parties'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         'l\'action. Réponse retenue : "Peut '
+                                                                         'résulter d’un sursis à statuer que '
+                                                                         'le juge ordonne pour une bonne '
+                                                                         'administration de la justice" ; '
+                                                                         '"Peut être imposée au juge d’un '
+                                                                         'commun accord par les parties". '
+                                                                         'Les délais et règles anciennes '
+                                                                         'sont à lire à la lumière du CPC en '
+                                                                         "vigueur; notamment, l'exécution "
+                                                                         'provisoire de droit est devenue le '
+                                                                         'principe pour les décisions de '
+                                                                         'première instance à compter de '
+                                                                         '2020.'},
+                                                         {'question': 'Annales de synthèse - La '
+                                                                      'suspension de l’instance - '
+                                                                      'propositions 9 a 9 (QCM 3/3)',
+                                                          'options': ['La radiation et le retrait du rôle '
+                                                                      'suspendent le délai de péremption',
+                                                                      'Aucune proposition originale de ce '
+                                                                      "groupe n'est exacte.",
+                                                                      'Toute suspension eteint immediatement '
+                                                                      "l'action.",
+                                                                      'Le delai de peremption est toujours '
+                                                                      'de trois ans.'],
+                                                          'answer': ['Aucune proposition originale de ce '
+                                                                     "groupe n'est exacte."],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         "l'action. Réponse retenue : "
+                                                                         '"Aucune proposition originale de '
+                                                                         'ce groupe n\'est exacte.". Les '
+                                                                         'délais et règles anciennes sont à '
+                                                                         'lire à la lumière du CPC en '
+                                                                         "vigueur; notamment, l'exécution "
+                                                                         'provisoire de droit est devenue le '
+                                                                         'principe pour les décisions de '
+                                                                         'première instance à compter de '
+                                                                         '2020.'},
+                                                         {'question': 'Annales de synthèse - '
+                                                                      'L’extinction de l’instance - '
+                                                                      'propositions 1 a 4 (QCM 1/3)',
+                                                          'options': ['Intervient à titre accessoire en cas '
+                                                                      'de désistement d’action',
+                                                                      'Résulte à titre principal de la '
+                                                                      'caducité de la citation',
+                                                                      'Résulte de l’acquiescement qui doit '
+                                                                      'être exprès',
+                                                                      'Résulte d’un acquiescement à la '
+                                                                      'demande sous condition d’acceptation '
+                                                                      'par la partie adverse'],
+                                                          'answer': ['Intervient à titre accessoire en cas '
+                                                                     'de désistement d’action',
+                                                                     'Résulte à titre principal de la '
+                                                                     'caducité de la citation'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         "l'action. Réponse retenue : "
+                                                                         '"Intervient à titre accessoire en '
+                                                                         'cas de désistement d’action" ; '
+                                                                         '"Résulte à titre principal de la '
+                                                                         'caducité de la citation".'},
+                                                         {'question': 'Annales de synthèse - '
+                                                                      'L’extinction de l’instance - '
+                                                                      'propositions 5 a 8 (QCM 2/3)',
+                                                          'options': ['Résulte du désistement unilatéral du '
+                                                                      'demandeur',
+                                                                      'Résulte d’un désistement rendu '
+                                                                      'parfait par l’acceptation du '
+                                                                      'défendeur',
+                                                                      'Résulte du désistement d’appel qui '
+                                                                      'vaut acquiescement au jugement',
+                                                                      'Résulte de la péremption d’instance '
+                                                                      'qui interdit définitivement '
+                                                                      'd’introduire une nouvelle instance'],
+                                                          'answer': ['Résulte d’un désistement rendu parfait '
+                                                                     'par l’acceptation du défendeur',
+                                                                     'Résulte du désistement d’appel qui '
+                                                                     'vaut acquiescement au jugement'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         "l'action. Réponse retenue : "
+                                                                         '"Résulte d’un désistement rendu '
+                                                                         'parfait par l’acceptation du '
+                                                                         'défendeur" ; "Résulte du '
+                                                                         'désistement d’appel qui vaut '
+                                                                         'acquiescement au jugement".'},
+                                                         {'question': 'Annales de synthèse - '
+                                                                      'L’extinction de l’instance - '
+                                                                      'propositions 9 a 10 (QCM 3/3)',
+                                                          'options': ['Résulte de la péremption d’instance '
+                                                                      'que le juge n’a pas le pouvoir de '
+                                                                      'constater d’office',
+                                                                      'Résulte de l’exécution sans réserve '
+                                                                      'd’un jugement non exécutoire',
+                                                                      'Toute suspension eteint immediatement '
+                                                                      "l'action.",
+                                                                      'Le delai de peremption est toujours '
+                                                                      'de trois ans.'],
+                                                          'answer': ['Résulte de l’exécution sans réserve '
+                                                                     'd’un jugement non exécutoire'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         "l'action. Réponse retenue : "
+                                                                         '"Résulte de l’exécution sans '
+                                                                         'réserve d’un jugement non '
+                                                                         'exécutoire".'},
+                                                         {'question': 'Annales de synthèse - Au titre '
+                                                                      'des incidents entraînant l’extinction '
+                                                                      'volontaire de l’instance',
+                                                          'options': ['L’acquiescement doit être exprès',
+                                                                      'L’exécution assortie de réserves d’un '
+                                                                      'jugement non exécutoire ne vaut '
+                                                                      'acquiescement',
+                                                                      'Le désistement d’instance n’est en '
+                                                                      'principe parfait que par '
+                                                                      'l’acceptation du défendeur',
+                                                                      'Le désistement d’appel vaut '
+                                                                      'acquiescement au jugement'],
+                                                          'answer': ['L’exécution assortie de réserves d’un '
+                                                                     'jugement non exécutoire ne vaut '
+                                                                     'acquiescement',
+                                                                     'Le désistement d’instance n’est en '
+                                                                     'principe parfait que par l’acceptation '
+                                                                     'du défendeur',
+                                                                     'Le désistement d’appel vaut '
+                                                                     'acquiescement au jugement'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         "l'action. Réponse retenue : "
+                                                                         '"L’exécution assortie de réserves '
+                                                                         'd’un jugement non exécutoire ne '
+                                                                         'vaut acquiescement" ; "Le '
+                                                                         'désistement d’instance n’est en '
+                                                                         'principe parfait que par '
+                                                                         'l’acceptation du défendeur" ; "Le '
+                                                                         'désistement d’appel vaut '
+                                                                         'acquiescement au jugement".'},
+                                                         {'question': 'Annales de synthèse - La '
+                                                                      'péremption d’instance',
+                                                          'options': ['Est prononcée lorsqu’aucune des '
+                                                                      'parties n’accomplit de diligences '
+                                                                      'pendant trois ans',
+                                                                      'Voit son délai interrompu par toute '
+                                                                      'diligence faisant partie de '
+                                                                      'l’instance qui démontre une impulsion '
+                                                                      'processuelle',
+                                                                      'Ne peut jamais être relevée d’office '
+                                                                      'par le juge',
+                                                                      'La péremption éteint l’instance mais '
+                                                                      'pas l’action'],
+                                                          'answer': ['Voit son délai interrompu par toute '
+                                                                     'diligence faisant partie de l’instance '
+                                                                     'qui démontre une impulsion '
+                                                                     'processuelle',
+                                                                     'La péremption éteint l’instance mais '
+                                                                     'pas l’action'],
+                                                          'explanation': "Le bloc source n'est pas annoté : "
+                                                                         'le corrigé est reconstitué à '
+                                                                         'partir des deux supports de cours '
+                                                                         'de procédure civile; les '
+                                                                         'formulations incertaines ne sont '
+                                                                         'pas présentées comme règle '
+                                                                         "générale. Les incidents d'instance "
+                                                                         "suspendent ou éteignent l'instance "
+                                                                         'dans les conditions légales, sans '
+                                                                         "se confondre avec l'extinction de "
+                                                                         'l\'action. Réponse retenue : "Voit '
+                                                                         'son délai interrompu par toute '
+                                                                         'diligence faisant partie de '
+                                                                         'l’instance qui démontre une '
+                                                                         'impulsion processuelle" ; "La '
+                                                                         'péremption éteint l’instance mais '
+                                                                         'pas l’action". Les délais et '
+                                                                         'règles anciennes sont à lire à la '
+                                                                         'lumière du CPC en vigueur; '
+                                                                         "notamment, l'exécution provisoire "
+                                                                         'de droit est devenue le principe '
+                                                                         'pour les décisions de première '
+                                                                         'instance à compter de 2020.'}],
+ 'Contradiction, représentation et communication': [{'question': 'Annales 2019-2020 - En cas de défaut de '
+                                                                 'comparution du défendeur',
+                                                     'options': ['Le jugement rendu est toujours qualifié de '
+                                                                 'jugement par défaut',
+                                                                 'Le juge ne fait droit à la demande que '
+                                                                 's’il l’estime régulière, recevable et bien '
+                                                                 'fondée',
+                                                                 'Le juge peut déclarer la demande caduque',
+                                                                 'La representation par avocat est '
+                                                                 'obligatoire dans toutes les procedures.'],
+                                                     'answer': ['Le juge ne fait droit à la demande que s’il '
+                                                                'l’estime régulière, recevable et bien '
+                                                                'fondée'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Le juge ne fait '
+                                                                    'droit à la demande que s’il l’estime '
+                                                                    'régulière, recevable et bien fondée".'},
+                                                    {'question': 'Annales 2019-2020 - La représentation des '
+                                                                 'parties à l’instance (ad litem)',
+                                                     'options': ['Est interdite devant certaines '
+                                                                 'juridictions d’exception',
+                                                                 'Est systématiquement assurée par un avocat',
+                                                                 'Peut être confiée à n’importe quel avocat',
+                                                                 'Ne peut être confiée à plusieurs avocats'],
+                                                     'answer': ['Est interdite devant certaines juridictions '
+                                                                'd’exception',
+                                                                'Ne peut être confiée à plusieurs avocats'],
+                                                     'explanation': 'Les annotations positives (+1/+2) du '
+                                                                    'sujet 2023-2024 servent de corrigé de '
+                                                                    'départ; elles sont rapprochées des '
+                                                                    'fiches de cours actualisées. Les formes '
+                                                                    'écrites ou orales ne dispensent pas du '
+                                                                    'respect du contradictoire; la '
+                                                                    'communication doit permettre à chaque '
+                                                                    'partie de discuter utilement les '
+                                                                    'éléments invoqués. Réponse retenue : '
+                                                                    '"Est interdite devant certaines '
+                                                                    'juridictions d’exception" ; "Ne peut '
+                                                                    'être confiée à plusieurs avocats".'},
+                                                    {'question': 'Annales 2019-2020 - La procédure écrite',
+                                                     'options': ['Concerne les juridictions de droit '
+                                                                 'commun\xa0: Tribunal de grande instance, '
+                                                                 'Cour  d’appel, Cour de cassation',
+                                                                 'Se caractérise par l’absence de débats '
+                                                                 'oraux',
+                                                                 'Peut faire l’objet d’une dématérialisation',
+                                                                 'La representation par avocat est '
+                                                                 'obligatoire dans toutes les procedures.'],
+                                                     'answer': ['Concerne les juridictions de droit '
+                                                                'commun\xa0: Tribunal de grande instance, '
+                                                                'Cour  d’appel, Cour de cassation',
+                                                                'Peut faire l’objet d’une dématérialisation'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Concerne les '
+                                                                    'juridictions de droit commun\xa0: '
+                                                                    'Tribunal de grande instance, Cour  '
+                                                                    'd’appel, Cour de cassation" ; "Peut '
+                                                                    'faire l’objet d’une dématérialisation". '
+                                                                    'Le TGI a été remplacé par le tribunal '
+                                                                    'judiciaire en 2020; les éléments '
+                                                                    'historiques sont conservés comme annale '
+                                                                    'et ne décrivent pas nécessairement la '
+                                                                    'règle actuelle.'},
+                                                    {'question': 'Annales 2019-2020 - La procédure orale est',
+                                                     'options': ['Une procédure où aucun écrit n’est jamais '
+                                                                 'rédigé',
+                                                                 'Une procédure où les parties doivent '
+                                                                 'classiquement comparaître à l’audience ou '
+                                                                 'être représentées',
+                                                                 'Une procédure où depuis 2010,\xa0'
+                                                                 'lorsqu’une disposition particulière le '
+                                                                 'prévoit, les parties peuvent être '
+                                                                 'autorisées à formuler les prétentions et '
+                                                                 'leurs moyens par écrit sans se présenter à '
+                                                                 'l’audience',
+                                                                 'Une procédure où les déclarations des '
+                                                                 'parties font l’objet d’un enregistrement '
+                                                                 'sonore'],
+                                                     'answer': ['Une procédure où les parties doivent '
+                                                                'classiquement comparaître à l’audience ou '
+                                                                'être représentées',
+                                                                'Une procédure où depuis 2010,\xa0lorsqu’une '
+                                                                'disposition particulière le prévoit, les '
+                                                                'parties peuvent être autorisées à formuler '
+                                                                'les prétentions et leurs moyens par écrit '
+                                                                'sans se présenter à l’audience'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Une procédure où les '
+                                                                    'parties doivent classiquement '
+                                                                    'comparaître à l’audience ou être '
+                                                                    'représentées" ; "Une procédure où '
+                                                                    'depuis 2010,\xa0lorsqu’une disposition '
+                                                                    'particulière le prévoit, les parties '
+                                                                    'peuvent être autorisées à formuler les '
+                                                                    'prétentions et leurs moyens par écrit '
+                                                                    'sans se présenter à l’audience".'},
+                                                    {'question': 'Annales 2019-2020 - La communication des '
+                                                                 'pièces entre les parties',
+                                                     'options': ['Doit être spontanée',
+                                                                 'Est irrecevable lorsqu’elle est tardive',
+                                                                 'Ne peut être imposée par le juge',
+                                                                 'Est toujours présumée'],
+                                                     'answer': ['Doit être spontanée',
+                                                                'Est irrecevable lorsqu’elle est tardive'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Doit être spontanée" '
+                                                                    '; "Est irrecevable lorsqu’elle est '
+                                                                    'tardive".'},
+                                                    {'question': 'Annales 2019-2020 - Les débats devant les '
+                                                                 'juridictions civiles',
+                                                     'options': ['Ont systématiquement lieu en français',
+                                                                 'Ne sont pas obligatoires devant toutes les '
+                                                                 'juridictions',
+                                                                 'Sont nécessairement publics',
+                                                                 'Se déroulent sous le contrôle du président '
+                                                                 'de la formation qui assure la police de '
+                                                                 'l’audience'],
+                                                     'answer': ['Ne sont pas obligatoires devant toutes les '
+                                                                'juridictions',
+                                                                'Se déroulent sous le contrôle du président '
+                                                                'de la formation qui assure la police de '
+                                                                'l’audience'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Ne sont pas '
+                                                                    'obligatoires devant toutes les '
+                                                                    'juridictions" ; "Se déroulent sous le '
+                                                                    'contrôle du président de la formation '
+                                                                    'qui assure la police de l’audience". Le '
+                                                                    'français est la langue générale des '
+                                                                    'débats civils, avec notamment une '
+                                                                    'exception devant la chambre commerciale '
+                                                                    "internationale de Paris, où l'anglais "
+                                                                    'peut être utilisé.'},
+                                                    {'question': 'Annales 2019-2020 - Les débats devant le '
+                                                                 'tribunal de grande instance',
+                                                     'options': ['Interviennent à une date fixée par le '
+                                                                 'président ou le juge de la mise en état',
+                                                                 'Ne peuvent jamais faire l’objet d’un '
+                                                                 'renvoi à une audience ultérieure',
+                                                                 'Sont précédés d’un rapport oral',
+                                                                 'Peuvent être remplacés par un simple dépôt '
+                                                                 'du dossier de plaidoirie'],
+                                                     'answer': ['Interviennent à une date fixée par le '
+                                                                'président ou le juge de la mise en état',
+                                                                'Sont précédés d’un rapport oral',
+                                                                'Peuvent être remplacés par un simple dépôt '
+                                                                'du dossier de plaidoirie'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Interviennent à une '
+                                                                    'date fixée par le président ou le juge '
+                                                                    'de la mise en état" ; "Sont précédés '
+                                                                    'd’un rapport oral" ; "Peuvent être '
+                                                                    'remplacés par un simple dépôt du '
+                                                                    'dossier de plaidoirie". Le TGI a été '
+                                                                    'remplacé par le tribunal judiciaire en '
+                                                                    '2020; les éléments historiques sont '
+                                                                    'conservés comme annale et ne décrivent '
+                                                                    'pas nécessairement la règle actuelle. '
+                                                                    'Depuis le décret du 18 juillet 2025, '
+                                                                    "l'instruction conventionnelle constitue "
+                                                                    "le principe; à défaut d'accord, le JME "
+                                                                    "organise l'instruction et tranche les "
+                                                                    'incidents dans les limites de ses '
+                                                                    'compétences.'},
+                                                    {'question': 'Annales 2023-2024 Session 1 - Dans la '
+                                                                 'procédure écrite devant le tribunal '
+                                                                 'judiciaire, le juge de la mise en état - '
+                                                                 'propositions 1 a 4 (QCM 1/2)',
+                                                     'options': ['Peut fixer un calendrier de procédure '
+                                                                 'déterminant les délais de l’instruction '
+                                                                 'après avis donné aux avocats',
+                                                                 'Peut décider que les parties seront '
+                                                                 'convoquées à une audience de règlement '
+                                                                 'amiable',
+                                                                 'N’a jamais le pouvoir de statuer sur une '
+                                                                 'fin de non-recevoir lorsque celle-ci '
+                                                                 'nécessite que soit tranchée au préalable '
+                                                                 'une question de fond',
+                                                                 'Peut prononcer une ordonnance de clôture '
+                                                                 'partielle aux fins de jugement partiel'],
+                                                     'answer': ['Peut fixer un calendrier de procédure '
+                                                                'déterminant les délais de l’instruction '
+                                                                'après avis donné aux avocats',
+                                                                'Peut décider que les parties seront '
+                                                                'convoquées à une audience de règlement '
+                                                                'amiable',
+                                                                'Peut prononcer une ordonnance de clôture '
+                                                                'partielle aux fins de jugement partiel'],
+                                                     'explanation': 'Les annotations positives (+1/+2) du '
+                                                                    'sujet 2023-2024 servent de corrigé de '
+                                                                    'départ; elles sont rapprochées des '
+                                                                    'fiches de cours actualisées. Les formes '
+                                                                    'écrites ou orales ne dispensent pas du '
+                                                                    'respect du contradictoire; la '
+                                                                    'communication doit permettre à chaque '
+                                                                    'partie de discuter utilement les '
+                                                                    'éléments invoqués. Réponse retenue : '
+                                                                    '"Peut fixer un calendrier de procédure '
+                                                                    'déterminant les délais de l’instruction '
+                                                                    'après avis donné aux avocats" ; "Peut '
+                                                                    'décider que les parties seront '
+                                                                    'convoquées à une audience de règlement '
+                                                                    'amiable" ; "Peut prononcer une '
+                                                                    'ordonnance de clôture partielle aux '
+                                                                    'fins de jugement partiel". Les délais '
+                                                                    'et règles anciennes sont à lire à la '
+                                                                    'lumière du CPC en vigueur; notamment, '
+                                                                    "l'exécution provisoire de droit est "
+                                                                    'devenue le principe pour les décisions '
+                                                                    'de première instance à compter de 2020. '
+                                                                    'Depuis le décret du 18 juillet 2025, '
+                                                                    "l'instruction conventionnelle constitue "
+                                                                    "le principe; à défaut d'accord, le JME "
+                                                                    "organise l'instruction et tranche les "
+                                                                    'incidents dans les limites de ses '
+                                                                    'compétences.'},
+                                                    {'question': 'Annales 2023-2024 Session 1 - Dans la '
+                                                                 'procédure écrite devant le tribunal '
+                                                                 'judiciaire, le juge de la mise en état - '
+                                                                 'propositions 5 a 5 (QCM 2/2)',
+                                                     'options': ['Prend toujours des décisions par voie '
+                                                                 'd’ordonnance revêtues de l’autorité de la '
+                                                                 'chose jugée',
+                                                                 'Aucune proposition originale de ce groupe '
+                                                                 "n'est exacte.",
+                                                                 'La representation par avocat est '
+                                                                 'obligatoire dans toutes les procedures.',
+                                                                 'Toute communication tardive est '
+                                                                 'automatiquement recevable.'],
+                                                     'answer': ['Aucune proposition originale de ce groupe '
+                                                                "n'est exacte."],
+                                                     'explanation': 'Les annotations positives (+1/+2) du '
+                                                                    'sujet 2023-2024 servent de corrigé de '
+                                                                    'départ; elles sont rapprochées des '
+                                                                    'fiches de cours actualisées. Les formes '
+                                                                    'écrites ou orales ne dispensent pas du '
+                                                                    'respect du contradictoire; la '
+                                                                    'communication doit permettre à chaque '
+                                                                    'partie de discuter utilement les '
+                                                                    'éléments invoqués. Réponse retenue : '
+                                                                    '"Aucune proposition originale de ce '
+                                                                    'groupe n\'est exacte.". Les délais et '
+                                                                    'règles anciennes sont à lire à la '
+                                                                    'lumière du CPC en vigueur; notamment, '
+                                                                    "l'exécution provisoire de droit est "
+                                                                    'devenue le principe pour les décisions '
+                                                                    'de première instance à compter de 2020. '
+                                                                    'Depuis le décret du 18 juillet 2025, '
+                                                                    "l'instruction conventionnelle constitue "
+                                                                    "le principe; à défaut d'accord, le JME "
+                                                                    "organise l'instruction et tranche les "
+                                                                    'incidents dans les limites de ses '
+                                                                    'compétences.'},
+                                                    {'question': 'Annales 2023-2024 Session 1 - Dans la '
+                                                                 'procédure orale devant le tribunal '
+                                                                 'judiciaire',
+                                                     'options': ['Les parties sont dispensées de constituer '
+                                                                 'avocat',
+                                                                 'La tentative préalable de conciliation '
+                                                                 'peut être déléguée à un conciliateur de '
+                                                                 'justice à moins que les parties ne s’y '
+                                                                 'opposent',
+                                                                 'Lorsqu’une disposition particulière le '
+                                                                 'prévoit, les parties peuvent être '
+                                                                 'autorisées à formuler leurs prétentions et '
+                                                                 'leurs moyens par écrit sans se présenter à '
+                                                                 'l’audience',
+                                                                 'La procédure impose systématiquement une '
+                                                                 'audience'],
+                                                     'answer': ['Les parties sont dispensées de constituer '
+                                                                'avocat',
+                                                                'Lorsqu’une disposition particulière le '
+                                                                'prévoit, les parties peuvent être '
+                                                                'autorisées à formuler leurs prétentions et '
+                                                                'leurs moyens par écrit sans se présenter à '
+                                                                'l’audience'],
+                                                     'explanation': 'Les annotations positives (+1/+2) du '
+                                                                    'sujet 2023-2024 servent de corrigé de '
+                                                                    'départ; elles sont rapprochées des '
+                                                                    'fiches de cours actualisées. Les formes '
+                                                                    'écrites ou orales ne dispensent pas du '
+                                                                    'respect du contradictoire; la '
+                                                                    'communication doit permettre à chaque '
+                                                                    'partie de discuter utilement les '
+                                                                    'éléments invoqués. Réponse retenue : '
+                                                                    '"Les parties sont dispensées de '
+                                                                    'constituer avocat" ; "Lorsqu’une '
+                                                                    'disposition particulière le prévoit, '
+                                                                    'les parties peuvent être autorisées à '
+                                                                    'formuler leurs prétentions et leurs '
+                                                                    'moyens par écrit sans se présenter à '
+                                                                    'l’audience".'},
+                                                    {'question': 'Annales 2023-2024 Session 1 - En cas de '
+                                                                 'défaut de comparution',
+                                                     'options': ['Le juge qui statue au fond ne fait droit à '
+                                                                 'la demande que s’il l’estime régulière, '
+                                                                 'recevable et bien fondée',
+                                                                 'Le juge peut déclarer la citation caduque '
+                                                                 'si c’est le demandeur qui est défaillant',
+                                                                 'Le jugement est systématiquement qualifié '
+                                                                 'de jugement par défaut même si l’appel est '
+                                                                 'ouvert',
+                                                                 'Le jugement réputé contradictoire peut '
+                                                                 'donner lieu à opposition'],
+                                                     'answer': ['Le juge qui statue au fond ne fait droit à '
+                                                                'la demande que s’il l’estime régulière, '
+                                                                'recevable et bien fondée',
+                                                                'Le juge peut déclarer la citation caduque '
+                                                                'si c’est le demandeur qui est défaillant'],
+                                                     'explanation': 'Les annotations positives (+1/+2) du '
+                                                                    'sujet 2023-2024 servent de corrigé de '
+                                                                    'départ; elles sont rapprochées des '
+                                                                    'fiches de cours actualisées. Les formes '
+                                                                    'écrites ou orales ne dispensent pas du '
+                                                                    'respect du contradictoire; la '
+                                                                    'communication doit permettre à chaque '
+                                                                    'partie de discuter utilement les '
+                                                                    'éléments invoqués. Réponse retenue : '
+                                                                    '"Le juge qui statue au fond ne fait '
+                                                                    'droit à la demande que s’il l’estime '
+                                                                    'régulière, recevable et bien fondée" ; '
+                                                                    '"Le juge peut déclarer la citation '
+                                                                    'caduque si c’est le demandeur qui est '
+                                                                    'défaillant".'},
+                                                    {'question': 'Annales 2023-2024 Session 1 - La '
+                                                                 'communication des pièces entre les parties '
+                                                                 '- propositions 1 a 4 (QCM 1/2)',
+                                                     'options': ['Doit être spontanée',
+                                                                 'Ne peut être imposée par le juge',
+                                                                 'Est irrecevable lorsqu’elle est tardive',
+                                                                 'Est nécessaire en appel alors même que la '
+                                                                 'pièce été versée aux débats de première '
+                                                                 'instance'],
+                                                     'answer': ['Doit être spontanée',
+                                                                'Est irrecevable lorsqu’elle est tardive',
+                                                                'Est nécessaire en appel alors même que la '
+                                                                'pièce été versée aux débats de première '
+                                                                'instance'],
+                                                     'explanation': 'Les annotations positives (+1/+2) du '
+                                                                    'sujet 2023-2024 servent de corrigé de '
+                                                                    'départ; elles sont rapprochées des '
+                                                                    'fiches de cours actualisées. Les formes '
+                                                                    'écrites ou orales ne dispensent pas du '
+                                                                    'respect du contradictoire; la '
+                                                                    'communication doit permettre à chaque '
+                                                                    'partie de discuter utilement les '
+                                                                    'éléments invoqués. Réponse retenue : '
+                                                                    '"Doit être spontanée" ; "Est '
+                                                                    'irrecevable lorsqu’elle est tardive" ; '
+                                                                    '"Est nécessaire en appel alors même que '
+                                                                    'la pièce été versée aux débats de '
+                                                                    'première instance".'},
+                                                    {'question': 'Annales 2023-2024 Session 1 - La '
+                                                                 'communication des pièces entre les parties '
+                                                                 '- propositions 5 a 5 (QCM 2/2)',
+                                                     'options': ['Est toujours présumée',
+                                                                 'Aucune proposition originale de ce groupe '
+                                                                 "n'est exacte.",
+                                                                 'La representation par avocat est '
+                                                                 'obligatoire dans toutes les procedures.',
+                                                                 'Toute communication tardive est '
+                                                                 'automatiquement recevable.'],
+                                                     'answer': ['Aucune proposition originale de ce groupe '
+                                                                "n'est exacte."],
+                                                     'explanation': 'Les annotations positives (+1/+2) du '
+                                                                    'sujet 2023-2024 servent de corrigé de '
+                                                                    'départ; elles sont rapprochées des '
+                                                                    'fiches de cours actualisées. Les formes '
+                                                                    'écrites ou orales ne dispensent pas du '
+                                                                    'respect du contradictoire; la '
+                                                                    'communication doit permettre à chaque '
+                                                                    'partie de discuter utilement les '
+                                                                    'éléments invoqués. Réponse retenue : '
+                                                                    '"Aucune proposition originale de ce '
+                                                                    'groupe n\'est exacte.".'},
+                                                    {'question': 'Annales de synthèse - Dans la '
+                                                                 'procédure écrite devant le tribunal '
+                                                                 'judiciaire - propositions 1 a 4 (QCM 1/2)',
+                                                     'options': ['Une convention de procédure participative '
+                                                                 'peut être signée',
+                                                                 'Un juge de la mise en état est toujours '
+                                                                 'désigné',
+                                                                 'Le juge de la mise en état doit faire '
+                                                                 'respecter le calendrier de la procédure '
+                                                                 'prévu dans le code',
+                                                                 'Le juge de la mise en état peut allouer '
+                                                                 'une provision et prendre toute mesure '
+                                                                 'provisoire ou conservatoire à l’exception '
+                                                                 'des saisies conservatoires'],
+                                                     'answer': ['Une convention de procédure participative '
+                                                                'peut être signée',
+                                                                'Le juge de la mise en état peut allouer une '
+                                                                'provision et prendre toute mesure '
+                                                                'provisoire ou conservatoire à l’exception '
+                                                                'des saisies conservatoires'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Une convention de '
+                                                                    'procédure participative peut être '
+                                                                    'signée" ; "Le juge de la mise en état '
+                                                                    'peut allouer une provision et prendre '
+                                                                    'toute mesure provisoire ou '
+                                                                    'conservatoire à l’exception des saisies '
+                                                                    'conservatoires". Depuis le décret du 18 '
+                                                                    "juillet 2025, l'instruction "
+                                                                    'conventionnelle constitue le principe; '
+                                                                    "à défaut d'accord, le JME organise "
+                                                                    "l'instruction et tranche les incidents "
+                                                                    'dans les limites de ses compétences.'},
+                                                    {'question': 'Annales de synthèse - Dans la '
+                                                                 'procédure écrite devant le tribunal '
+                                                                 'judiciaire - propositions 5 a 6 (QCM 2/2)',
+                                                     'options': ['Le juge de la mise en état n’a pas '
+                                                                 'compétence pour statuer sur les fins de '
+                                                                 'non-recevoir',
+                                                                 'Le juge de la mise en état statue par voie '
+                                                                 'd’ordonnance susceptibles d’appel en '
+                                                                 'matière d’exception de procédure et '
+                                                                 'd’incidents mettant fin à l’instance',
+                                                                 'La representation par avocat est '
+                                                                 'obligatoire dans toutes les procedures.',
+                                                                 'Toute communication tardive est '
+                                                                 'automatiquement recevable.'],
+                                                     'answer': ['Le juge de la mise en état statue par voie '
+                                                                'd’ordonnance susceptibles d’appel en '
+                                                                'matière d’exception de procédure et '
+                                                                'd’incidents mettant fin à l’instance'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Le juge de la mise '
+                                                                    'en état statue par voie d’ordonnance '
+                                                                    'susceptibles d’appel en matière '
+                                                                    'd’exception de procédure et d’incidents '
+                                                                    'mettant fin à l’instance". Depuis le '
+                                                                    'décret du 18 juillet 2025, '
+                                                                    "l'instruction conventionnelle constitue "
+                                                                    "le principe; à défaut d'accord, le JME "
+                                                                    "organise l'instruction et tranche les "
+                                                                    'incidents dans les limites de ses '
+                                                                    'compétences.'},
+                                                    {'question': 'Annales de synthèse - Dans la '
+                                                                 'procédure écrite, l’ordonnance de clôture '
+                                                                 '/ clôture de l’instruction - propositions '
+                                                                 '1 a 4 (QCM 1/3)',
+                                                     'options': ['Est motivée et susceptible d’appel',
+                                                                 'Entraîne le renvoi de l’affaire à '
+                                                                 'l’audience',
+                                                                 'Peut être révoquée en cas d’accord entre '
+                                                                 'les parties',
+                                                                 'Ne peut être révoquée d’office'],
+                                                     'answer': ['Entraîne le renvoi de l’affaire à '
+                                                                'l’audience'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Entraîne le renvoi '
+                                                                    'de l’affaire à l’audience".'},
+                                                    {'question': 'Annales de synthèse - Dans la '
+                                                                 'procédure écrite, l’ordonnance de clôture '
+                                                                 '/ clôture de l’instruction - propositions '
+                                                                 '5 a 8 (QCM 2/3)',
+                                                     'options': ['Peut être révoquée pour une cause grave',
+                                                                 'Rend irrecevable toute production de '
+                                                                 'nouvelles pièces ou conclusions au débat',
+                                                                 'N’interdit pas aux parties de produire de '
+                                                                 'nouvelles pièces au débat',
+                                                                 'Interdit de prendre des conclusions '
+                                                                 'tendant au rejet des pièces tardives'],
+                                                     'answer': ['Peut être révoquée pour une cause grave',
+                                                                'Rend irrecevable toute production de '
+                                                                'nouvelles pièces ou conclusions au débat'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Peut être révoquée '
+                                                                    'pour une cause grave" ; "Rend '
+                                                                    'irrecevable toute production de '
+                                                                    'nouvelles pièces ou conclusions au '
+                                                                    'débat".'},
+                                                    {'question': 'Annales de synthèse - Dans la '
+                                                                 'procédure écrite, l’ordonnance de clôture '
+                                                                 '/ clôture de l’instruction - propositions '
+                                                                 '9 a 9 (QCM 3/3)',
+                                                     'options': ['Prend la forme d’un jugement sur le fond',
+                                                                 'Aucune proposition originale de ce groupe '
+                                                                 "n'est exacte.",
+                                                                 'La representation par avocat est '
+                                                                 'obligatoire dans toutes les procedures.',
+                                                                 'Toute communication tardive est '
+                                                                 'automatiquement recevable.'],
+                                                     'answer': ['Aucune proposition originale de ce groupe '
+                                                                "n'est exacte."],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Aucune proposition '
+                                                                    "originale de ce groupe n'est "
+                                                                    'exacte.".'},
+                                                    {'question': 'Annales de synthèse - Les débats '
+                                                                 'devant le tribunal judiciaire - '
+                                                                 'propositions 1 a 4 (QCM 1/3)',
+                                                     'options': ['Interviennent à une date fixée par le '
+                                                                 'président ou le juge de la mise en état',
+                                                                 'Ne peuvent jamais faire l’objet d’un '
+                                                                 'renvoi à une audience ultérieure',
+                                                                 'Le renvoi à une audience ultérieure est de '
+                                                                 'droit',
+                                                                 'Donne lieu à des plaidoiries où la parole '
+                                                                 'est d’abord donnée à l’avocat du '
+                                                                 'défendeur'],
+                                                     'answer': ['Interviennent à une date fixée par le '
+                                                                'président ou le juge de la mise en état'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Interviennent à une '
+                                                                    'date fixée par le président ou le juge '
+                                                                    'de la mise en état". Depuis le décret '
+                                                                    "du 18 juillet 2025, l'instruction "
+                                                                    'conventionnelle constitue le principe; '
+                                                                    "à défaut d'accord, le JME organise "
+                                                                    "l'instruction et tranche les incidents "
+                                                                    'dans les limites de ses compétences. '
+                                                                    "Réserve : l'énoncé ancien est conservé; "
+                                                                    "lorsqu'une formulation ne permet pas de "
+                                                                    'trancher une exception, appliquer la '
+                                                                    'règle actuelle du CPC plutôt que '
+                                                                    "généraliser la réponse d'annale."},
+                                                    {'question': 'Annales de synthèse - Les débats '
+                                                                 'devant le tribunal judiciaire - '
+                                                                 'propositions 5 a 8 (QCM 2/3)',
+                                                     'options': ['Sont précédés d’un rapport oral',
+                                                                 'Peuvent être remplacés par un simple dépôt '
+                                                                 'du dossier de plaidoirie',
+                                                                 'La composition de la juridiction ne peut '
+                                                                 'plus être modifiée',
+                                                                 'Un rapport est présenté par le juge de la '
+                                                                 'mise en état'],
+                                                     'answer': ['Sont précédés d’un rapport oral',
+                                                                'Peuvent être remplacés par un simple dépôt '
+                                                                'du dossier de plaidoirie',
+                                                                'La composition de la juridiction ne peut '
+                                                                'plus être modifiée',
+                                                                'Un rapport est présenté par le juge de la '
+                                                                'mise en état'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Sont précédés d’un '
+                                                                    'rapport oral" ; "Peuvent être remplacés '
+                                                                    'par un simple dépôt du dossier de '
+                                                                    'plaidoirie" ; "La composition de la '
+                                                                    'juridiction ne peut plus être modifiée" '
+                                                                    '; "Un rapport est présenté par le juge '
+                                                                    'de la mise en état". Depuis le décret '
+                                                                    "du 18 juillet 2025, l'instruction "
+                                                                    'conventionnelle constitue le principe; '
+                                                                    "à défaut d'accord, le JME organise "
+                                                                    "l'instruction et tranche les incidents "
+                                                                    'dans les limites de ses compétences. '
+                                                                    "Réserve : l'énoncé ancien est conservé; "
+                                                                    "lorsqu'une formulation ne permet pas de "
+                                                                    'trancher une exception, appliquer la '
+                                                                    'règle actuelle du CPC plutôt que '
+                                                                    "généraliser la réponse d'annale."},
+                                                    {'question': 'Annales de synthèse - Les débats '
+                                                                 'devant le tribunal judiciaire - '
+                                                                 'propositions 9 a 11 (QCM 3/3)',
+                                                     'options': ['Délibéré donne obligatoirement lieu à un '
+                                                                 'rapport écrit de l’affaire présenté au '
+                                                                 'tribunal',
+                                                                 'Délibéré peut être tenue devant le seul '
+                                                                 'juge de la mise en état ou le magistrat '
+                                                                 'chargé du rapport',
+                                                                 'Délibéré peut faire l’objet d’une '
+                                                                 'réouverture après sa clôture',
+                                                                 'La representation par avocat est '
+                                                                 'obligatoire dans toutes les procedures.'],
+                                                     'answer': ['Délibéré peut faire l’objet d’une '
+                                                                'réouverture après sa clôture'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Délibéré peut faire '
+                                                                    'l’objet d’une réouverture après sa '
+                                                                    'clôture". Depuis le décret du 18 '
+                                                                    "juillet 2025, l'instruction "
+                                                                    'conventionnelle constitue le principe; '
+                                                                    "à défaut d'accord, le JME organise "
+                                                                    "l'instruction et tranche les incidents "
+                                                                    'dans les limites de ses compétences. '
+                                                                    "Réserve : l'énoncé ancien est conservé; "
+                                                                    "lorsqu'une formulation ne permet pas de "
+                                                                    'trancher une exception, appliquer la '
+                                                                    'règle actuelle du CPC plutôt que '
+                                                                    "généraliser la réponse d'annale."},
+                                                    {'question': 'Annales de synthèse - La procédure '
+                                                                 'orale est - propositions 1 a 4 (QCM 1/2)',
+                                                     'options': ['Une procédure où aucun écrit n’est jamais '
+                                                                 'rédigé',
+                                                                 'Les parties doivent obligatoirement '
+                                                                 'rédiger des écritures qui les engagent',
+                                                                 'Une procédure où les parties doivent '
+                                                                 'classiquement comparaître à l’audience ou '
+                                                                 'être représentées',
+                                                                 'Une procédure où depuis 2010, lorsqu’une '
+                                                                 'disposition particulière le prévoit, les '
+                                                                 'parties peuvent être autorisées à formuler '
+                                                                 'les prétentions et leurs moyens par écrit '
+                                                                 'sans se présenter à l’audience'],
+                                                     'answer': ['Une procédure où les parties doivent '
+                                                                'classiquement comparaître à l’audience ou '
+                                                                'être représentées',
+                                                                'Une procédure où depuis 2010, lorsqu’une '
+                                                                'disposition particulière le prévoit, les '
+                                                                'parties peuvent être autorisées à formuler '
+                                                                'les prétentions et leurs moyens par écrit '
+                                                                'sans se présenter à l’audience'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Une procédure où les '
+                                                                    'parties doivent classiquement '
+                                                                    'comparaître à l’audience ou être '
+                                                                    'représentées" ; "Une procédure où '
+                                                                    'depuis 2010, lorsqu’une disposition '
+                                                                    'particulière le prévoit, les parties '
+                                                                    'peuvent être autorisées à formuler les '
+                                                                    'prétentions et leurs moyens par écrit '
+                                                                    'sans se présenter à l’audience".'},
+                                                    {'question': 'Annales de synthèse - La procédure '
+                                                                 'orale est - propositions 5 a 7 (QCM 2/2)',
+                                                     'options': ['Une procédure où les déclarations des '
+                                                                 'parties font l’objet d’un enregistrement '
+                                                                 'sonore',
+                                                                 'La représentation par avocat est exigée',
+                                                                 'La date des prétentions et des moyens '
+                                                                 'présentés par écrit est celle de leur '
+                                                                 'communication entre parties',
+                                                                 'La representation par avocat est '
+                                                                 'obligatoire dans toutes les procedures.'],
+                                                     'answer': ['La date des prétentions et des moyens '
+                                                                'présentés par écrit est celle de leur '
+                                                                'communication entre parties'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "La date des '
+                                                                    'prétentions et des moyens présentés par '
+                                                                    'écrit est celle de leur communication '
+                                                                    'entre parties".'},
+                                                    {'question': 'Annales de synthèse - Dans la '
+                                                                 'procédure orale devant le tribunal '
+                                                                 'judiciaire',
+                                                     'options': ['La tentative préalable de conciliation '
+                                                                 'peut être déléguée à un conciliateur de '
+                                                                 'justice sans que les parties puissent s’y '
+                                                                 'opposer',
+                                                                 'Les écrits des parties ne jouent aucun '
+                                                                 'rôle',
+                                                                 'La procédure impose systématiquement une '
+                                                                 'audience',
+                                                                 'Aucune proposition originale de ce groupe '
+                                                                 "n'est exacte."],
+                                                     'answer': ['Aucune proposition originale de ce groupe '
+                                                                "n'est exacte."],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Aucune proposition '
+                                                                    "originale de ce groupe n'est "
+                                                                    'exacte.".'},
+                                                    {'question': 'Annales de synthèse - Les débats '
+                                                                 'devant les juridictions civiles - '
+                                                                 'propositions 1 a 4 (QCM 1/2)',
+                                                     'options': ['Ont systématiquement lieu en français',
+                                                                 'Ne sont pas obligatoires devant toutes les '
+                                                                 'juridictions',
+                                                                 'Sont nécessairement publics',
+                                                                 'Se déroulent sous le contrôle du président '
+                                                                 'de la formation qui assure la police de '
+                                                                 'l’audience'],
+                                                     'answer': ['Ont systématiquement lieu en français',
+                                                                'Ne sont pas obligatoires devant toutes les '
+                                                                'juridictions',
+                                                                'Se déroulent sous le contrôle du président '
+                                                                'de la formation qui assure la police de '
+                                                                'l’audience'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Ont systématiquement '
+                                                                    'lieu en français" ; "Ne sont pas '
+                                                                    'obligatoires devant toutes les '
+                                                                    'juridictions" ; "Se déroulent sous le '
+                                                                    'contrôle du président de la formation '
+                                                                    'qui assure la police de l’audience". Le '
+                                                                    'français est la langue générale des '
+                                                                    'débats civils, avec notamment une '
+                                                                    'exception devant la chambre commerciale '
+                                                                    "internationale de Paris, où l'anglais "
+                                                                    'peut être utilisé.'},
+                                                    {'question': 'Annales de synthèse - Les débats '
+                                                                 'devant les juridictions civiles - '
+                                                                 'propositions 5 a 8 (QCM 2/2)',
+                                                     'options': ['Ne peuvent jamais faire l’objet d’une '
+                                                                 'renonciation',
+                                                                 'Sont couverts par une immunité',
+                                                                 'Permettent le cas échéant aux parties de '
+                                                                 'se défendre elles-mêmes',
+                                                                 'Donnent lieu à intervention du ministère '
+                                                                 'public lorsque l’affaire est communicable'],
+                                                     'answer': ['Sont couverts par une immunité',
+                                                                'Permettent le cas échéant aux parties de se '
+                                                                'défendre elles-mêmes',
+                                                                'Donnent lieu à intervention du ministère '
+                                                                'public lorsque l’affaire est communicable'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Sont couverts par '
+                                                                    'une immunité" ; "Permettent le cas '
+                                                                    'échéant aux parties de se défendre '
+                                                                    'elles-mêmes" ; "Donnent lieu à '
+                                                                    'intervention du ministère public '
+                                                                    'lorsque l’affaire est communicable". Le '
+                                                                    'français est la langue générale des '
+                                                                    'débats civils, avec notamment une '
+                                                                    'exception devant la chambre commerciale '
+                                                                    "internationale de Paris, où l'anglais "
+                                                                    'peut être utilisé.'},
+                                                    {'question': 'Annales de synthèse - La comparution '
+                                                                 'des parties',
+                                                     'options': ['Nécessite de constituer avocat devant les '
+                                                                 'juridictions d’exception',
+                                                                 'Peut faire l’objet d’une dispense devant '
+                                                                 'les juridictions où la procédure est orale',
+                                                                 'Peut se faire par représentant devant les '
+                                                                 'juridictions où la procédure est orale à '
+                                                                 'l’exception du tribunal paritaire des baux '
+                                                                 'ruraux',
+                                                                 'La representation par avocat est '
+                                                                 'obligatoire dans toutes les procedures.'],
+                                                     'answer': ['Peut faire l’objet d’une dispense devant '
+                                                                'les juridictions où la procédure est orale'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Peut faire l’objet '
+                                                                    'd’une dispense devant les juridictions '
+                                                                    'où la procédure est orale".'},
+                                                    {'question': 'Annales de synthèse - En cas de '
+                                                                 'défaut de comparution - propositions 1 a 4 '
+                                                                 '(QCM 1/3)',
+                                                     'options': ['Du demandeur, le défendeur peut requérir '
+                                                                 'un jugement sur le fond qui sera '
+                                                                 'contradictoire ou le juge peut déclarer la '
+                                                                 'citation caduque',
+                                                                 'Du demandeur, le juge peut déclarer la '
+                                                                 'citation caduque',
+                                                                 'Du défendeur, le jugement est qualifié de '
+                                                                 'jugement par défaut dès lors que '
+                                                                 'l’assignation lui a été délivrée à '
+                                                                 'personne',
+                                                                 'Du défendeur, le jugement rendu est '
+                                                                 'toujours qualifié de jugement par défaut'],
+                                                     'answer': ['Du demandeur, le défendeur peut requérir un '
+                                                                'jugement sur le fond qui sera '
+                                                                'contradictoire ou le juge peut déclarer la '
+                                                                'citation caduque',
+                                                                'Du demandeur, le juge peut déclarer la '
+                                                                'citation caduque'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Du demandeur, le '
+                                                                    'défendeur peut requérir un jugement sur '
+                                                                    'le fond qui sera contradictoire ou le '
+                                                                    'juge peut déclarer la citation caduque" '
+                                                                    '; "Du demandeur, le juge peut déclarer '
+                                                                    'la citation caduque".'},
+                                                    {'question': 'Annales de synthèse - En cas de '
+                                                                 'défaut de comparution - propositions 5 a 8 '
+                                                                 '(QCM 2/3)',
+                                                     'options': ['Du défendeur, le jugement ouvre '
+                                                                 'systématiquement droit à la voie de '
+                                                                 'l’opposition',
+                                                                 'Du défendeur cité à personne, le jugement '
+                                                                 'est dit par défaut et susceptible '
+                                                                 'd’opposition',
+                                                                 'Du défendeur, sa réassignation est '
+                                                                 'possible',
+                                                                 'Du défendeur, il est statué sur le fond en '
+                                                                 'faveur du demandeur car ce défaut équivaut '
+                                                                 'à un aveu'],
+                                                     'answer': ['Du défendeur, sa réassignation est '
+                                                                'possible'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Du défendeur, sa '
+                                                                    'réassignation est possible".'},
+                                                    {'question': 'Annales de synthèse - En cas de '
+                                                                 'défaut de comparution - propositions 9 a '
+                                                                 '11 (QCM 3/3)',
+                                                     'options': ['Du défendeur, le juge ne fait droit à la '
+                                                                 'demande que s’il l’estime régulière, '
+                                                                 'recevable et bien fondée',
+                                                                 'Du défendeur, le juge peut déclarer la '
+                                                                 'demande caduque',
+                                                                 'Le jugement est systématiquement qualifié '
+                                                                 'de jugement par défaut',
+                                                                 'La representation par avocat est '
+                                                                 'obligatoire dans toutes les procedures.'],
+                                                     'answer': ['Du défendeur, le juge ne fait droit à la '
+                                                                'demande que s’il l’estime régulière, '
+                                                                'recevable et bien fondée'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Du défendeur, le '
+                                                                    'juge ne fait droit à la demande que '
+                                                                    's’il l’estime régulière, recevable et '
+                                                                    'bien fondée".'},
+                                                    {'question': 'Annales de synthèse - La '
+                                                                 'communication des pièces',
+                                                     'options': ['Peut être imposée par le juge à la demande '
+                                                                 'd’une partie qui le saisit sans forme',
+                                                                 'Est valable dès lors que les pièces sont à '
+                                                                 'la disposition de l’adversaire de sorte '
+                                                                 'qu’il lui appartient de les obtenir '
+                                                                 'matériellement',
+                                                                 'Suppose une autorisation du tribunal pour '
+                                                                 'intervenir par voie électronique',
+                                                                 'Est nécessaire en appel alors même que la '
+                                                                 'pièce été versée aux débats de première '
+                                                                 'instance'],
+                                                     'answer': ['Peut être imposée par le juge à la demande '
+                                                                'd’une partie qui le saisit sans forme',
+                                                                'Est nécessaire en appel alors même que la '
+                                                                'pièce été versée aux débats de première '
+                                                                'instance'],
+                                                     'explanation': "Le bloc source n'est pas annoté : le "
+                                                                    'corrigé est reconstitué à partir des '
+                                                                    'deux supports de cours de procédure '
+                                                                    'civile; les formulations incertaines ne '
+                                                                    'sont pas présentées comme règle '
+                                                                    'générale. Les formes écrites ou orales '
+                                                                    'ne dispensent pas du respect du '
+                                                                    'contradictoire; la communication doit '
+                                                                    'permettre à chaque partie de discuter '
+                                                                    'utilement les éléments invoqués. '
+                                                                    'Réponse retenue : "Peut être imposée '
+                                                                    'par le juge à la demande d’une partie '
+                                                                    'qui le saisit sans forme" ; "Est '
+                                                                    'nécessaire en appel alors même que la '
+                                                                    'pièce été versée aux débats de première '
+                                                                    'instance".'}],
+ 'Preuve et mesures d’instruction': [{'question': 'Annales 2019-2020 - La production forcée des pièces',
+                                      'options': ['Suppose une demande de l’une des parties',
+                                                  'Peut être ordonnée sous astreinte par le juge',
+                                                  'Ne peut jamais être refusée par l’une des parties au '
+                                                  'litige',
+                                                  'Ne peut jamais être imposée à un tiers'],
+                                      'answer': ['Suppose une demande de l’une des parties',
+                                                 'Peut être ordonnée sous astreinte par le juge'],
+                                      'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                     'reconstitué à partir des deux supports de cours de '
+                                                     'procédure civile; les formulations incertaines ne sont '
+                                                     'pas présentées comme règle générale. Le juge peut '
+                                                     'ordonner les mesures utiles et en contrôler '
+                                                     "l'exécution; l'avis d'un technicien ne le lie pas et "
+                                                     'la mesure doit respecter la proportionnalité et le '
+                                                     'contradictoire. Réponse retenue : "Suppose une demande '
+                                                     'de l’une des parties" ; "Peut être ordonnée sous '
+                                                     'astreinte par le juge".'},
+                                     {'question': 'Annales 2019-2020 - L’expertise ordonnée par le juge',
+                                      'options': ['Doit obligatoirement être demandée par l’une des parties',
+                                                  'Nécessite la collaboration des parties et de leurs '
+                                                  'avocats',
+                                                  'Est rémunérée, en cours d’opération, par le versement '
+                                                  'd’une somme sous forme de provision',
+                                                  'Donne lieu à un rapport qui est directement lu en '
+                                                  'audience'],
+                                      'answer': ['Nécessite la collaboration des parties et de leurs avocats',
+                                                 'Est rémunérée, en cours d’opération, par le versement '
+                                                 'd’une somme sous forme de provision'],
+                                      'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                     'reconstitué à partir des deux supports de cours de '
+                                                     'procédure civile; les formulations incertaines ne sont '
+                                                     'pas présentées comme règle générale. Le juge peut '
+                                                     'ordonner les mesures utiles et en contrôler '
+                                                     "l'exécution; l'avis d'un technicien ne le lie pas et "
+                                                     'la mesure doit respecter la proportionnalité et le '
+                                                     'contradictoire. Réponse retenue : "Nécessite la '
+                                                     'collaboration des parties et de leurs avocats" ; "Est '
+                                                     'rémunérée, en cours d’opération, par le versement '
+                                                     'd’une somme sous forme de provision".'},
+                                     {'question': 'Annales 2023-2024 Session 1 - La production forcée des '
+                                                  'pièces - propositions 1 a 4 (QCM 1/2)',
+                                      'options': ['Peut être prononcée d’office',
+                                                  'Peut être discrétionnairement refusée par le juge',
+                                                  'Peut être ordonnée sous astreinte par le juge',
+                                                  'Ne peut jamais être refusée par l’une des parties au '
+                                                  'litige'],
+                                      'answer': ['Peut être discrétionnairement refusée par le juge',
+                                                 'Peut être ordonnée sous astreinte par le juge'],
+                                      'explanation': 'Les annotations positives (+1/+2) du sujet 2023-2024 '
+                                                     'servent de corrigé de départ; elles sont rapprochées '
+                                                     'des fiches de cours actualisées. Le juge peut ordonner '
+                                                     "les mesures utiles et en contrôler l'exécution; l'avis "
+                                                     "d'un technicien ne le lie pas et la mesure doit "
+                                                     'respecter la proportionnalité et le contradictoire. '
+                                                     'Réponse retenue : "Peut être discrétionnairement '
+                                                     'refusée par le juge" ; "Peut être ordonnée sous '
+                                                     'astreinte par le juge".'},
+                                     {'question': 'Annales 2023-2024 Session 1 - La production forcée des '
+                                                  'pièces - propositions 5 a 5 (QCM 2/2)',
+                                      'options': ['Peut être imposée à un tiers',
+                                                  "Le juge est toujours lie par l'avis du technicien.",
+                                                  "Une mesure d'instruction ne peut jamais etre ordonnee "
+                                                  "d'office.",
+                                                  'Une piece ne peut jamais etre produite par un tiers.'],
+                                      'answer': ['Peut être imposée à un tiers'],
+                                      'explanation': 'Les annotations positives (+1/+2) du sujet 2023-2024 '
+                                                     'servent de corrigé de départ; elles sont rapprochées '
+                                                     'des fiches de cours actualisées. Le juge peut ordonner '
+                                                     "les mesures utiles et en contrôler l'exécution; l'avis "
+                                                     "d'un technicien ne le lie pas et la mesure doit "
+                                                     'respecter la proportionnalité et le contradictoire. '
+                                                     'Réponse retenue : "Peut être imposée à un tiers".'},
+                                     {'question': 'Annales 2023-2024 Session 1 - La contestation en justice '
+                                                  'des actes sous seing privé ou authentiques - propositions '
+                                                  '1 a 4 (QCM 1/2)',
+                                      'options': ['Intervient toujours à titre principal',
+                                                  'Peut conduire le juge à recueillir des échantillons '
+                                                  'd’écriture sous sa dictée',
+                                                  'Prend la forme de la procédure de faux lorsque le contenu '
+                                                  'd’un acte sous seing privé est contesté',
+                                                  'Débute par un acte d’inscription de faux lorsque la '
+                                                  'contestation porte sur un acte authentique'],
+                                      'answer': ['Peut conduire le juge à recueillir des échantillons '
+                                                 'd’écriture sous sa dictée',
+                                                 'Prend la forme de la procédure de faux lorsque le contenu '
+                                                 'd’un acte sous seing privé est contesté',
+                                                 'Débute par un acte d’inscription de faux lorsque la '
+                                                 'contestation porte sur un acte authentique'],
+                                      'explanation': 'Les annotations positives (+1/+2) du sujet 2023-2024 '
+                                                     'servent de corrigé de départ; elles sont rapprochées '
+                                                     'des fiches de cours actualisées. Le juge peut ordonner '
+                                                     "les mesures utiles et en contrôler l'exécution; l'avis "
+                                                     "d'un technicien ne le lie pas et la mesure doit "
+                                                     'respecter la proportionnalité et le contradictoire. '
+                                                     'Réponse retenue : "Peut conduire le juge à recueillir '
+                                                     'des échantillons d’écriture sous sa dictée" ; "Prend '
+                                                     'la forme de la procédure de faux lorsque le contenu '
+                                                     'd’un acte sous seing privé est contesté" ; "Débute par '
+                                                     'un acte d’inscription de faux lorsque la contestation '
+                                                     'porte sur un acte authentique".'},
+                                     {'question': 'Annales 2023-2024 Session 1 - La contestation en justice '
+                                                  'des actes sous seing privé ou authentiques - propositions '
+                                                  '5 a 5 (QCM 2/2)',
+                                      'options': ['Donne toujours lieu à communication au ministère public',
+                                                  "Aucune proposition originale de ce groupe n'est exacte.",
+                                                  "Le juge est toujours lie par l'avis du technicien.",
+                                                  "Une mesure d'instruction ne peut jamais etre ordonnee "
+                                                  "d'office."],
+                                      'answer': ["Aucune proposition originale de ce groupe n'est exacte."],
+                                      'explanation': 'Les annotations positives (+1/+2) du sujet 2023-2024 '
+                                                     'servent de corrigé de départ; elles sont rapprochées '
+                                                     'des fiches de cours actualisées. Le juge peut ordonner '
+                                                     "les mesures utiles et en contrôler l'exécution; l'avis "
+                                                     "d'un technicien ne le lie pas et la mesure doit "
+                                                     'respecter la proportionnalité et le contradictoire. '
+                                                     'Réponse retenue : "Aucune proposition originale de ce '
+                                                     'groupe n\'est exacte.".'},
+                                     {'question': 'Annales de synthèse - La production forcée des '
+                                                  'pièces - propositions 1 a 4 (QCM 1/2)',
+                                      'options': ['Suppose une demande de l’une des parties',
+                                                  'Peut être ordonnée sous astreinte par le juge',
+                                                  'Ne peut jamais être refusée par l’une des parties au '
+                                                  'litige',
+                                                  'Relève du pouvoir discrétionnaire du juge'],
+                                      'answer': ['Suppose une demande de l’une des parties',
+                                                 'Peut être ordonnée sous astreinte par le juge',
+                                                 'Relève du pouvoir discrétionnaire du juge'],
+                                      'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                     'reconstitué à partir des deux supports de cours de '
+                                                     'procédure civile; les formulations incertaines ne sont '
+                                                     'pas présentées comme règle générale. Le juge peut '
+                                                     'ordonner les mesures utiles et en contrôler '
+                                                     "l'exécution; l'avis d'un technicien ne le lie pas et "
+                                                     'la mesure doit respecter la proportionnalité et le '
+                                                     'contradictoire. Réponse retenue : "Suppose une demande '
+                                                     'de l’une des parties" ; "Peut être ordonnée sous '
+                                                     'astreinte par le juge" ; "Relève du pouvoir '
+                                                     'discrétionnaire du juge".'},
+                                     {'question': 'Annales de synthèse - La production forcée des '
+                                                  'pièces - propositions 5 a 6 (QCM 2/2)',
+                                      'options': ['Peut être imposée à un tiers',
+                                                  'Peut être prononcée d’office',
+                                                  "Le juge est toujours lie par l'avis du technicien.",
+                                                  "Une mesure d'instruction ne peut jamais etre ordonnee "
+                                                  "d'office."],
+                                      'answer': ['Peut être imposée à un tiers'],
+                                      'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                     'reconstitué à partir des deux supports de cours de '
+                                                     'procédure civile; les formulations incertaines ne sont '
+                                                     'pas présentées comme règle générale. Le juge peut '
+                                                     'ordonner les mesures utiles et en contrôler '
+                                                     "l'exécution; l'avis d'un technicien ne le lie pas et "
+                                                     'la mesure doit respecter la proportionnalité et le '
+                                                     'contradictoire. Réponse retenue : "Peut être imposée à '
+                                                     'un tiers".'},
+                                     {'question': 'Annales de synthèse - La production forcée des '
+                                                  'pièces par une partie',
+                                      'options': ['Etait déjà possible avant l’adoption du Code de procédure '
+                                                  'civile de 1975',
+                                                  'Relève de l’obligation de chacun d’apporter son concours '
+                                                  'à la justice en vue de la manifestation de la vérité',
+                                                  'Peut être décidée d’office par le juge',
+                                                  'Peut à certaines conditions être refusée lorsque le '
+                                                  'défendeur est tenu par le secret professionnel'],
+                                      'answer': ['Relève de l’obligation de chacun d’apporter son concours à '
+                                                 'la justice en vue de la manifestation de la vérité',
+                                                 'Peut à certaines conditions être refusée lorsque le '
+                                                 'défendeur est tenu par le secret professionnel'],
+                                      'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                     'reconstitué à partir des deux supports de cours de '
+                                                     'procédure civile; les formulations incertaines ne sont '
+                                                     'pas présentées comme règle générale. Le juge peut '
+                                                     'ordonner les mesures utiles et en contrôler '
+                                                     "l'exécution; l'avis d'un technicien ne le lie pas et "
+                                                     'la mesure doit respecter la proportionnalité et le '
+                                                     'contradictoire. Réponse retenue : "Relève de '
+                                                     'l’obligation de chacun d’apporter son concours à la '
+                                                     'justice en vue de la manifestation de la vérité" ; '
+                                                     '"Peut à certaines conditions être refusée lorsque le '
+                                                     'défendeur est tenu par le secret professionnel".'},
+                                     {'question': 'Annales de synthèse - La contestation en justice des '
+                                                  'actes sous seing privé ou authentiques',
+                                      'options': ['Ne peut intervenir qu’à titre incident',
+                                                  'Prend la forme d’une vérification d’écriture quand '
+                                                  'l’écriture ou la signature d’un acte sous seing privé est '
+                                                  'contestée',
+                                                  'Prend la forme de la procédure d’inscription de faux '
+                                                  's’agissant d’un acte authentique',
+                                                  'Est soulevée par une exception de procédure'],
+                                      'answer': ['Prend la forme d’une vérification d’écriture quand '
+                                                 'l’écriture ou la signature d’un acte sous seing privé est '
+                                                 'contestée',
+                                                 'Prend la forme de la procédure d’inscription de faux '
+                                                 's’agissant d’un acte authentique'],
+                                      'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                     'reconstitué à partir des deux supports de cours de '
+                                                     'procédure civile; les formulations incertaines ne sont '
+                                                     'pas présentées comme règle générale. Le juge peut '
+                                                     'ordonner les mesures utiles et en contrôler '
+                                                     "l'exécution; l'avis d'un technicien ne le lie pas et "
+                                                     'la mesure doit respecter la proportionnalité et le '
+                                                     'contradictoire. Réponse retenue : "Prend la forme '
+                                                     'd’une vérification d’écriture quand l’écriture ou la '
+                                                     'signature d’un acte sous seing privé est contestée" ; '
+                                                     '"Prend la forme de la procédure d’inscription de faux '
+                                                     's’agissant d’un acte authentique".'},
+                                     {'question': 'Annales de synthèse - En matière de contestation des '
+                                                  'actes sous seing privé',
+                                      'options': ['La vérification d’écriture consiste à dénier une écriture '
+                                                  'ou une signature',
+                                                  'Le juge peut recueillir des échantillons d’écriture sous '
+                                                  'sa dictée',
+                                                  'La procédure de faux ne peut être formée qu’à titre '
+                                                  'incident',
+                                                  'L’incident de faux obéit au régime des exceptions de '
+                                                  'procédure'],
+                                      'answer': ['La vérification d’écriture consiste à dénier une écriture '
+                                                 'ou une signature',
+                                                 'Le juge peut recueillir des échantillons d’écriture sous '
+                                                 'sa dictée',
+                                                 'L’incident de faux obéit au régime des exceptions de '
+                                                 'procédure'],
+                                      'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                     'reconstitué à partir des deux supports de cours de '
+                                                     'procédure civile; les formulations incertaines ne sont '
+                                                     'pas présentées comme règle générale. Le juge peut '
+                                                     'ordonner les mesures utiles et en contrôler '
+                                                     "l'exécution; l'avis d'un technicien ne le lie pas et "
+                                                     'la mesure doit respecter la proportionnalité et le '
+                                                     'contradictoire. Réponse retenue : "La vérification '
+                                                     'd’écriture consiste à dénier une écriture ou une '
+                                                     'signature" ; "Le juge peut recueillir des échantillons '
+                                                     'd’écriture sous sa dictée" ; "L’incident de faux obéit '
+                                                     'au régime des exceptions de procédure".'}],
+ 'Juge, actes juridictionnels et jugement': [{'question': 'Annales 2019-2020 - Le jugement est',
+                                              'options': ['Contentieux ou gracieux',
+                                                          'Oral ou écrit',
+                                                          'Avant dire droit, mixte ou définitif',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.'],
+                                              'answer': ['Contentieux ou gracieux',
+                                                         'Avant dire droit, mixte ou définitif'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Contentieux ou gracieux" ; '
+                                                             '"Avant dire droit, mixte ou définitif".'},
+                                             {'question': 'Annales 2019-2020 - L’élaboration du jugement',
+                                              'options': ['Commence par la phase du délibéré',
+                                                          'Suppose un vote des juges à l’unanimité',
+                                                          'Doit faire apparaître une motivation suffisante',
+                                                          'Est constatée sur un document officiel appelé le '
+                                                          'journal'],
+                                              'answer': ['Doit faire apparaître une motivation suffisante'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Doit faire apparaître une '
+                                                             'motivation suffisante".'},
+                                             {'question': 'Annales 2019-2020 - Le prononcé du jugement',
+                                              'options': ['Entraîne le dessaisissement du juge',
+                                                          'Rend le jugement de plein droit exécutoire',
+                                                          'N’empêche pas de saisir le tribunal qui a statué '
+                                                          'pour lui demander d’interpréter sa décision',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.'],
+                                              'answer': ['Entraîne le dessaisissement du juge',
+                                                         'N’empêche pas de saisir le tribunal qui a statué '
+                                                         'pour lui demander d’interpréter sa décision'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Entraîne le dessaisissement '
+                                                             'du juge" ; "N’empêche pas de saisir le '
+                                                             'tribunal qui a statué pour lui demander '
+                                                             'd’interpréter sa décision".'},
+                                             {'question': 'Annales 2019-2020 - La notification du jugement - '
+                                                          'propositions 1 a 4 (QCM 1/2)',
+                                              'options': ['Conditionne sa mise à exécution',
+                                                          'Fait courir les délais d’exercice des voies de '
+                                                          'recours',
+                                                          'Doit intervenir dans les 2 ans après son prononcé '
+                                                          'sauf à ce que le jugement soit non avenu',
+                                                          'Se fait en principe sous la forme ordinaire'],
+                                              'answer': ['Conditionne sa mise à exécution',
+                                                         'Fait courir les délais d’exercice des voies de '
+                                                         'recours'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Conditionne sa mise à '
+                                                             'exécution" ; "Fait courir les délais '
+                                                             'd’exercice des voies de recours". Les délais '
+                                                             'et règles anciennes sont à lire à la lumière '
+                                                             "du CPC en vigueur; notamment, l'exécution "
+                                                             'provisoire de droit est devenue le principe '
+                                                             'pour les décisions de première instance à '
+                                                             'compter de 2020.'},
+                                             {'question': 'Annales 2019-2020 - La notification du jugement - '
+                                                          'propositions 5 a 5 (QCM 2/2)',
+                                              'options': ['Doit préalablement être faite à l’avocat dans les '
+                                                          'procédures avec représentation obligatoire',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.',
+                                                          'Les motifs decisifs ont toujours autorite de '
+                                                          'chose jugee.',
+                                                          'Toute decision gracieuse tranche necessairement '
+                                                          'un litige.'],
+                                              'answer': ['Doit préalablement être faite à l’avocat dans les '
+                                                         'procédures avec représentation obligatoire'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Doit préalablement être '
+                                                             'faite à l’avocat dans les procédures avec '
+                                                             'représentation obligatoire". Les délais et '
+                                                             'règles anciennes sont à lire à la lumière du '
+                                                             "CPC en vigueur; notamment, l'exécution "
+                                                             'provisoire de droit est devenue le principe '
+                                                             'pour les décisions de première instance à '
+                                                             'compter de 2020.'},
+                                             {'question': 'Annales 2019-2020 - L’autorité de la chose jugée',
+                                              'options': ['Est attribuée aux mesures d’administration '
+                                                          'judiciaire',
+                                                          'Est attribuée à la décision gracieuse',
+                                                          'Est attribuée au jugement d’expédient',
+                                                          'N’est pas attribuée au jugement avant dire droit'],
+                                              'answer': ['N’est pas attribuée au jugement avant dire droit'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "N’est pas attribuée au '
+                                                             'jugement avant dire droit".'},
+                                             {'question': 'Annales 2019-2020 - L’attribution de l’autorité '
+                                                          'de la chose jugée',
+                                              'options': ['N’est pas subordonnée à la régularité du jugement',
+                                                          'S’étend aux motifs décisifs du jugement',
+                                                          'S’étend à ce qui est implicitement compris dans '
+                                                          'le dispositif',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.'],
+                                              'answer': ['N’est pas subordonnée à la régularité du jugement',
+                                                         'S’étend à ce qui est implicitement compris dans le '
+                                                         'dispositif'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "N’est pas subordonnée à la '
+                                                             'régularité du jugement" ; "S’étend à ce qui '
+                                                             'est implicitement compris dans le '
+                                                             'dispositif".'},
+                                             {'question': 'Annales 2019-2020 - L’autorité de la chose jugée '
+                                                          'empêche de recommencer le procès lorsque la '
+                                                          'nouvelle demande',
+                                              'options': ['Est formée entre les mêmes parties quelle que '
+                                                          'soit leur qualité',
+                                                          'Repose sur la même situation juridique de fait',
+                                                          'Tend à obtenir un résultat juridique différent de '
+                                                          'celui antérieurement réclamé',
+                                                          'S’appuie sur un fondement juridique qui aurait pu '
+                                                          'être invoqué lors de la première instance'],
+                                              'answer': ['Repose sur la même situation juridique de fait',
+                                                         'S’appuie sur un fondement juridique qui aurait pu '
+                                                         'être invoqué lors de la première instance'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Repose sur la même '
+                                                             'situation juridique de fait" ; "S’appuie sur '
+                                                             'un fondement juridique qui aurait pu être '
+                                                             'invoqué lors de la première instance".'},
+                                             {'question': 'Annales 2023-2024 Session 1 - Parmi les actes du '
+                                                          'juge',
+                                              'options': ['Les mesures d’administration judiciaire obéissent '
+                                                          'au même régime que les jugements',
+                                                          'Le jugement d’expédient correspond à un '
+                                                          'contentieux simulé',
+                                                          'Les contrats judiciaires peuvent être attaqués '
+                                                          'par les voies de recours ouvertes contre les '
+                                                          'jugements',
+                                                          'Les décisions gracieuses sont des actes '
+                                                          'juridictionnels'],
+                                              'answer': ['Le jugement d’expédient correspond à un '
+                                                         'contentieux simulé',
+                                                         'Les décisions gracieuses sont des actes '
+                                                         'juridictionnels'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Le jugement d’expédient '
+                                                             'correspond à un contentieux simulé" ; "Les '
+                                                             'décisions gracieuses sont des actes '
+                                                             'juridictionnels".'},
+                                             {'question': 'Annales 2023-2024 Session 1 - Parmi les '
+                                                          'différentes catégories de jugements',
+                                              'options': ['La décision gracieuse a autorité de la chose '
+                                                          'jugée',
+                                                          'Le jugement avant dire droit n’a pas autorité de '
+                                                          'la chose jugée au principal',
+                                                          'Le jugement mixte a autorité de la chose jugée '
+                                                          'sur la partie de contestation qu’il tranche',
+                                                          'L’ordonnance de référé a au principal autorité de '
+                                                          'la chose jugée'],
+                                              'answer': ['Le jugement avant dire droit n’a pas autorité de '
+                                                         'la chose jugée au principal',
+                                                         'Le jugement mixte a autorité de la chose jugée sur '
+                                                         'la partie de contestation qu’il tranche'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Le jugement avant dire '
+                                                             'droit n’a pas autorité de la chose jugée au '
+                                                             'principal" ; "Le jugement mixte a autorité de '
+                                                             'la chose jugée sur la partie de contestation '
+                                                             'qu’il tranche".'},
+                                             {'question': 'Annales 2023-2024 Session 1 - L’élaboration du '
+                                                          'jugement',
+                                              'options': ['Commence par la phase du délibéré',
+                                                          'Suppose un vote des juges à l’unanimité',
+                                                          'Est constatée sur un document officiel appelé le '
+                                                          'procès-verbal',
+                                                          'Enonce la décision sous forme de dispositif'],
+                                              'answer': ['Commence par la phase du délibéré',
+                                                         'Enonce la décision sous forme de dispositif'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Commence par la phase du '
+                                                             'délibéré" ; "Enonce la décision sous forme de '
+                                                             'dispositif".'},
+                                             {'question': 'Annales 2023-2024 Session 1 - Le prononcé du '
+                                                          'jugement - propositions 1 a 4 (QCM 1/2)',
+                                              'options': ['Entraîne le dessaisissement du juge',
+                                                          'Rend le jugement de plein droit exécutoire',
+                                                          'Interdit au tribunal de rectifier sa décision en '
+                                                          'cas d’erreur matérielle',
+                                                          'Peut se réaliser par mise à disposition au '
+                                                          'greffe'],
+                                              'answer': ['Entraîne le dessaisissement du juge',
+                                                         'Peut se réaliser par mise à disposition au greffe'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Entraîne le dessaisissement '
+                                                             'du juge" ; "Peut se réaliser par mise à '
+                                                             'disposition au greffe".'},
+                                             {'question': 'Annales 2023-2024 Session 1 - Le prononcé du '
+                                                          'jugement - propositions 5 a 5 (QCM 2/2)',
+                                              'options': ['Empêche d’invoquer certaines nullités',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.',
+                                                          'Les motifs decisifs ont toujours autorite de '
+                                                          'chose jugee.',
+                                                          'Toute decision gracieuse tranche necessairement '
+                                                          'un litige.'],
+                                              'answer': ['Empêche d’invoquer certaines nullités'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Empêche d’invoquer '
+                                                             'certaines nullités".'},
+                                             {'question': 'Annales 2023-2024 Session 1 - L’autorité de la '
+                                                          'chose jugée - propositions 1 a 4 (QCM 1/2)',
+                                              'options': ['Est attribuée aux mesures d’administration '
+                                                          'judiciaire',
+                                                          'N’est pas attribuée au principal à l’ordonnance '
+                                                          'de référé',
+                                                          'N’est pas attribuée au jugement avant dire droit',
+                                                          'N’est pas subordonnée à la régularité du '
+                                                          'jugement'],
+                                              'answer': ['N’est pas attribuée au principal à l’ordonnance de '
+                                                         'référé',
+                                                         'N’est pas attribuée au jugement avant dire droit',
+                                                         'N’est pas subordonnée à la régularité du jugement'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "N’est pas attribuée au '
+                                                             'principal à l’ordonnance de référé" ; "N’est '
+                                                             'pas attribuée au jugement avant dire droit" ; '
+                                                             '"N’est pas subordonnée à la régularité du '
+                                                             'jugement".'},
+                                             {'question': 'Annales 2023-2024 Session 1 - L’autorité de la '
+                                                          'chose jugée - propositions 5 a 5 (QCM 2/2)',
+                                              'options': ['Est invoquée par le jeu d’une exception '
+                                                          'procédurale de chose jugée',
+                                                          "Aucune proposition originale de ce groupe n'est "
+                                                          'exacte.',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.',
+                                                          'Les motifs decisifs ont toujours autorite de '
+                                                          'chose jugee.'],
+                                              'answer': ["Aucune proposition originale de ce groupe n'est "
+                                                         'exacte.'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Aucune proposition '
+                                                             'originale de ce groupe n\'est exacte.".'},
+                                             {'question': 'Annales 2023-2024 Session 1 - L’attribution de '
+                                                          'l’autorité de la chose jugée',
+                                              'options': ['S’étend aux motifs décisifs',
+                                                          'S’étend aux motifs décisoires',
+                                                          'Recouvre le dispositif du jugement',
+                                                          'Ne s’étend pas au préalable logique ou à la suite '
+                                                          'nécessaire du dispositif'],
+                                              'answer': ['Recouvre le dispositif du jugement',
+                                                         'Ne s’étend pas au préalable logique ou à la suite '
+                                                         'nécessaire du dispositif'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Recouvre le dispositif du '
+                                                             'jugement" ; "Ne s’étend pas au préalable '
+                                                             'logique ou à la suite nécessaire du '
+                                                             'dispositif".'},
+                                             {'question': 'Annales 2023-2024 Session 1 - L’autorité de la '
+                                                          'chose jugée empêche de recommencer le procès '
+                                                          'lorsque la nouvelle demande - propositions 1 a 4 '
+                                                          '(QCM 1/2)',
+                                              'options': ['Est formée entre les mêmes parties quelle que '
+                                                          'soit leur qualité',
+                                                          'Porte sur le même droit relativement à la même '
+                                                          'chose',
+                                                          'Repose sur la même situation juridique de fait',
+                                                          'S’appuie sur une règle de droit qui aurait pu '
+                                                          'être invoquée dès la première instance'],
+                                              'answer': ['Porte sur le même droit relativement à la même '
+                                                         'chose',
+                                                         'Repose sur la même situation juridique de fait',
+                                                         'S’appuie sur une règle de droit qui aurait pu être '
+                                                         'invoquée dès la première instance'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Porte sur le même droit '
+                                                             'relativement à la même chose" ; "Repose sur la '
+                                                             'même situation juridique de fait" ; "S’appuie '
+                                                             'sur une règle de droit qui aurait pu être '
+                                                             'invoquée dès la première instance".'},
+                                             {'question': 'Annales 2023-2024 Session 1 - L’autorité de la '
+                                                          'chose jugée empêche de recommencer le procès '
+                                                          'lorsque la nouvelle demande - propositions 5 a 5 '
+                                                          '(QCM 2/2)',
+                                              'options': ['Est portée devant la même chambre du tribunal',
+                                                          "Aucune proposition originale de ce groupe n'est "
+                                                          'exacte.',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.',
+                                                          'Les motifs decisifs ont toujours autorite de '
+                                                          'chose jugee.'],
+                                              'answer': ["Aucune proposition originale de ce groupe n'est "
+                                                         'exacte.'],
+                                              'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                             '2023-2024 servent de corrigé de départ; elles '
+                                                             'sont rapprochées des fiches de cours '
+                                                             "actualisées. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Aucune proposition '
+                                                             'originale de ce groupe n\'est exacte.".'},
+                                             {'question': 'Annales de synthèse - Parmi les actes du '
+                                                          'juge',
+                                              'options': ['Les mesures d’administration judiciaire obéissent '
+                                                          'au même régime que les jugement',
+                                                          'Le jugement d’expédient correspond à un '
+                                                          'contentieux simulé',
+                                                          'Les contrats judiciaires peuvent être attaqués '
+                                                          'par les voies de recours ouvertes contre les '
+                                                          'jugements',
+                                                          'Les décisions gracieuses sont des actes '
+                                                          'juridictionnels'],
+                                              'answer': ['Le jugement d’expédient correspond à un '
+                                                         'contentieux simulé',
+                                                         'Les décisions gracieuses sont des actes '
+                                                         'juridictionnels'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Le jugement d’expédient '
+                                                             'correspond à un contentieux simulé" ; "Les '
+                                                             'décisions gracieuses sont des actes '
+                                                             'juridictionnels".'},
+                                             {'question': 'Annales de synthèse - Le jugement est - '
+                                                          'propositions 1 a 4 (QCM 1/2)',
+                                              'options': ['D’expédient si les parties simulent le '
+                                                          'contentieux pour que le juge statue dans le sens '
+                                                          'qu’elles ont convenu',
+                                                          'Gracieux lorsqu’en l’absence de litige le juge '
+                                                          'exerce un contrôle que la loi impose en raison de '
+                                                          'la nature de l’affaire ou de la qualité du '
+                                                          'requérant',
+                                                          'Toujours susceptible d’appel lorsqu’il est réputé '
+                                                          'contradictoire',
+                                                          'Doté de l’autorité de la chose jugée au principal '
+                                                          'lorsqu’il est avant dire droit'],
+                                              'answer': ['D’expédient si les parties simulent le contentieux '
+                                                         'pour que le juge statue dans le sens qu’elles ont '
+                                                         'convenu',
+                                                         'Gracieux lorsqu’en l’absence de litige le juge '
+                                                         'exerce un contrôle que la loi impose en raison de '
+                                                         'la nature de l’affaire ou de la qualité du '
+                                                         'requérant'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "D’expédient si les parties '
+                                                             'simulent le contentieux pour que le juge '
+                                                             'statue dans le sens qu’elles ont convenu" ; '
+                                                             '"Gracieux lorsqu’en l’absence de litige le '
+                                                             'juge exerce un contrôle que la loi impose en '
+                                                             'raison de la nature de l’affaire ou de la '
+                                                             'qualité du requérant". Les délais et règles '
+                                                             'anciennes sont à lire à la lumière du CPC en '
+                                                             "vigueur; notamment, l'exécution provisoire de "
+                                                             'droit est devenue le principe pour les '
+                                                             'décisions de première instance à compter de '
+                                                             '2020.'},
+                                             {'question': 'Annales de synthèse - Le jugement est - '
+                                                          'propositions 5 a 7 (QCM 2/2)',
+                                              'options': ['Dit contradictoire si l’une des parties '
+                                                          's’abstient d’accomplir les actes de la procédure '
+                                                          'dans les délais requis',
+                                                          'Définitif si dans son dispositif il statue sur '
+                                                          'une exception de procédure, une fin de '
+                                                          'non-recevoir ou tout autre incident',
+                                                          'Mixte si dans son dispositif il ordonne une '
+                                                          'expertise et le versement d’une provision',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.'],
+                                              'answer': ['Dit contradictoire si l’une des parties s’abstient '
+                                                         'd’accomplir les actes de la procédure dans les '
+                                                         'délais requis',
+                                                         'Définitif si dans son dispositif il statue sur une '
+                                                         'exception de procédure, une fin de non-recevoir ou '
+                                                         'tout autre incident'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Dit contradictoire si l’une '
+                                                             'des parties s’abstient d’accomplir les actes '
+                                                             'de la procédure dans les délais requis" ; '
+                                                             '"Définitif si dans son dispositif il statue '
+                                                             'sur une exception de procédure, une fin de '
+                                                             'non-recevoir ou tout autre incident". Les '
+                                                             'délais et règles anciennes sont à lire à la '
+                                                             'lumière du CPC en vigueur; notamment, '
+                                                             "l'exécution provisoire de droit est devenue le "
+                                                             'principe pour les décisions de première '
+                                                             'instance à compter de 2020.'},
+                                             {'question': 'Annales de synthèse - Le jugement définitif',
+                                              'options': ['Est celui qui tranche le fond, statue sur une '
+                                                          'exception de procédure, une fin de non-recevoir '
+                                                          'ou tout autre incident',
+                                                          'Ne peut jamais faire l’objet d’une voie de '
+                                                          'recours',
+                                                          'A autorité de la chose jugée dès son prononcé',
+                                                          'Peut ordonner une mesure provisoire ou une mesure '
+                                                          'd’instruction'],
+                                              'answer': ['Est celui qui tranche le fond, statue sur une '
+                                                         'exception de procédure, une fin de non-recevoir ou '
+                                                         'tout autre incident',
+                                                         'A autorité de la chose jugée dès son prononcé',
+                                                         'Peut ordonner une mesure provisoire ou une mesure '
+                                                         'd’instruction'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Est celui qui tranche le '
+                                                             'fond, statue sur une exception de procédure, '
+                                                             'une fin de non-recevoir ou tout autre '
+                                                             'incident" ; "A autorité de la chose jugée dès '
+                                                             'son prononcé" ; "Peut ordonner une mesure '
+                                                             'provisoire ou une mesure d’instruction".'},
+                                             {'question': 'Annales de synthèse - Le jugement mixte',
+                                              'options': ['Est qualifié comme tel lorsqu’il accorde à la '
+                                                          'fois une provision et ordonne une expertise',
+                                                          'Tranche pour partie le fond et statue pour partie '
+                                                          'avant dire droit',
+                                                          'Peut faire l’objet d’une voie de recours '
+                                                          'immédiate',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.'],
+                                              'answer': ['Tranche pour partie le fond et statue pour partie '
+                                                         'avant dire droit',
+                                                         'Peut faire l’objet d’une voie de recours '
+                                                         'immédiate'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Tranche pour partie le fond '
+                                                             'et statue pour partie avant dire droit" ; '
+                                                             '"Peut faire l’objet d’une voie de recours '
+                                                             'immédiate".'},
+                                             {'question': 'Annales de synthèse - L’élaboration du '
+                                                          'jugement - propositions 1 a 4 (QCM 1/3)',
+                                              'options': ['Suppose un délibéré public',
+                                                          'Suppose, hormis en matière prud’homale, que les '
+                                                          'juges statuent en nombre impair',
+                                                          'Est constatée sur un document officiel appelé la '
+                                                          'minute',
+                                                          'Est constatée sur un document officiel appelé le '
+                                                          'journal'],
+                                              'answer': ['Suppose, hormis en matière prud’homale, que les '
+                                                         'juges statuent en nombre impair',
+                                                         'Est constatée sur un document officiel appelé la '
+                                                         'minute'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Suppose, hormis en matière '
+                                                             'prud’homale, que les juges statuent en nombre '
+                                                             'impair" ; "Est constatée sur un document '
+                                                             'officiel appelé la minute".'},
+                                             {'question': 'Annales de synthèse - L’élaboration du '
+                                                          'jugement - propositions 5 a 8 (QCM 2/3)',
+                                              'options': ['Est constatée dans un écrit signé par le seul '
+                                                          'greffier',
+                                                          'Est constatée par un écrit signé par le président '
+                                                          'ou le juge qui a présidé',
+                                                          'Commence par la phase du délibéré',
+                                                          'Suppose un vote des juges à l’unanimité'],
+                                              'answer': ['Est constatée par un écrit signé par le président '
+                                                         'ou le juge qui a présidé',
+                                                         'Commence par la phase du délibéré'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Est constatée par un écrit '
+                                                             'signé par le président ou le juge qui a '
+                                                             'présidé" ; "Commence par la phase du '
+                                                             'délibéré".'},
+                                             {'question': 'Annales de synthèse - L’élaboration du '
+                                                          'jugement - propositions 9 a 11 (QCM 3/3)',
+                                              'options': ['Doit faire apparaître une motivation suffisante',
+                                                          'Dont la motivation énonce la décision prise par '
+                                                          'le juge',
+                                                          'Le document officiel indique le nom des juges qui '
+                                                          'ont participé au délibéré',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.'],
+                                              'answer': ['Doit faire apparaître une motivation suffisante',
+                                                         'Le document officiel indique le nom des juges qui '
+                                                         'ont participé au délibéré'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Doit faire apparaître une '
+                                                             'motivation suffisante" ; "Le document officiel '
+                                                             'indique le nom des juges qui ont participé au '
+                                                             'délibéré".'},
+                                             {'question': 'Annales de synthèse - Le délibéré',
+                                              'options': ['Intervient normalement aussitôt après la clôture '
+                                                          'des débats dont il est la conséquence',
+                                                          'Est secret',
+                                                          'A une durée maximum de trois mois',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.'],
+                                              'answer': ['Intervient normalement aussitôt après la clôture '
+                                                         'des débats dont il est la conséquence',
+                                                         'Est secret'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Intervient normalement '
+                                                             'aussitôt après la clôture des débats dont il '
+                                                             'est la conséquence" ; "Est secret".'},
+                                             {'question': 'Annales de synthèse - Le prononcé du '
+                                                          'jugement - propositions 1 a 4 (QCM 1/3)',
+                                              'options': ['Nécessite la présence obligatoire des parties ou '
+                                                          'de leurs représentants',
+                                                          'Peut se réaliser par mise à disposition au greffe',
+                                                          'Ne rend pas la décision immédiatement exécutoire',
+                                                          'Rend le jugement de plein droit exécutoire'],
+                                              'answer': ['Peut se réaliser par mise à disposition au greffe',
+                                                         'Ne rend pas la décision immédiatement exécutoire'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Peut se réaliser par mise à '
+                                                             'disposition au greffe" ; "Ne rend pas la '
+                                                             'décision immédiatement exécutoire".'},
+                                             {'question': 'Annales de synthèse - Le prononcé du '
+                                                          'jugement - propositions 5 a 8 (QCM 2/3)',
+                                              'options': ['Empêche d’invoquer certaines nullités',
+                                                          'Entraîne le dessaisissement du juge',
+                                                          'N’empêche pas de saisir le tribunal qui a statué '
+                                                          'pour lui demander d’interpréter sa décision',
+                                                          'Interdit au tribunal de rectifier sa décision en '
+                                                          'cas d’erreur matérielle'],
+                                              'answer': ['Empêche d’invoquer certaines nullités',
+                                                         'Entraîne le dessaisissement du juge',
+                                                         'N’empêche pas de saisir le tribunal qui a statué '
+                                                         'pour lui demander d’interpréter sa décision'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Empêche d’invoquer '
+                                                             'certaines nullités" ; "Entraîne le '
+                                                             'dessaisissement du juge" ; "N’empêche pas de '
+                                                             'saisir le tribunal qui a statué pour lui '
+                                                             'demander d’interpréter sa décision".'},
+                                             {'question': 'Annales de synthèse - Le prononcé du '
+                                                          'jugement - propositions 9 a 9 (QCM 3/3)',
+                                              'options': ['Est rendu à la date indiquée à l’issue des débats '
+                                                          'ou dans le calendrier de procédure',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.',
+                                                          'Les motifs decisifs ont toujours autorite de '
+                                                          'chose jugee.',
+                                                          'Toute decision gracieuse tranche necessairement '
+                                                          'un litige.'],
+                                              'answer': ['Est rendu à la date indiquée à l’issue des débats '
+                                                         'ou dans le calendrier de procédure'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Est rendu à la date '
+                                                             'indiquée à l’issue des débats ou dans le '
+                                                             'calendrier de procédure".'},
+                                             {'question': 'Annales de synthèse - La nullité du jugement',
+                                              'options': ['Peut être prononcée dès lors que toutes les '
+                                                          'formes relatives à son élaboration et à son '
+                                                          'prononcé n’ont pas été respectées',
+                                                          'Ne peut être mise en œuvre que par le biais d’une '
+                                                          'voie de recours prévue par la loi',
+                                                          'Est écartée par le jeu de présomptions de '
+                                                          'régularité déduites d’autres mentions du jugement',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.'],
+                                              'answer': ['Peut être prononcée dès lors que toutes les formes '
+                                                         'relatives à son élaboration et à son prononcé '
+                                                         'n’ont pas été respectées',
+                                                         'Ne peut être mise en œuvre que par le biais d’une '
+                                                         'voie de recours prévue par la loi',
+                                                         'Est écartée par le jeu de présomptions de '
+                                                         'régularité déduites d’autres mentions du jugement'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Peut être prononcée dès '
+                                                             'lors que toutes les formes relatives à son '
+                                                             'élaboration et à son prononcé n’ont pas été '
+                                                             'respectées" ; "Ne peut être mise en œuvre que '
+                                                             'par le biais d’une voie de recours prévue par '
+                                                             'la loi" ; "Est écartée par le jeu de '
+                                                             'présomptions de régularité déduites d’autres '
+                                                             'mentions du jugement".'},
+                                             {'question': 'Annales de synthèse - La notification du '
+                                                          'jugement - propositions 1 a 4 (QCM 1/3)',
+                                              'options': ['Est une condition de sa force exécutoire',
+                                                          'Doit intervenir dans les 6 mois après son '
+                                                          'prononcé s’il est rendu par défaut ou réputé '
+                                                          'contradictoire au motif qu’il est susceptible '
+                                                          'd’appel',
+                                                          'Doit intervenir dans l’année après son prononcé '
+                                                          'si la partie a comparu',
+                                                          'Doit intervenir dans les 2 ans après son prononcé '
+                                                          'sauf à ce que le jugement soit non avenu'],
+                                              'answer': ['Est une condition de sa force exécutoire',
+                                                         'Doit intervenir dans les 6 mois après son prononcé '
+                                                         's’il est rendu par défaut ou réputé contradictoire '
+                                                         'au motif qu’il est susceptible d’appel'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Est une condition de sa '
+                                                             'force exécutoire" ; "Doit intervenir dans les '
+                                                             '6 mois après son prononcé s’il est rendu par '
+                                                             'défaut ou réputé contradictoire au motif qu’il '
+                                                             'est susceptible d’appel". Les délais et règles '
+                                                             'anciennes sont à lire à la lumière du CPC en '
+                                                             "vigueur; notamment, l'exécution provisoire de "
+                                                             'droit est devenue le principe pour les '
+                                                             'décisions de première instance à compter de '
+                                                             '2020.'},
+                                             {'question': 'Annales de synthèse - La notification du '
+                                                          'jugement - propositions 5 a 8 (QCM 2/3)',
+                                              'options': ['Doit intervenir dans les 2 ans après son prononcé '
+                                                          'sauf à ce que la partie qui a comparu ne puisse '
+                                                          'plus exercer de recours',
+                                                          'Doit préalablement être faite à l’avocat dans les '
+                                                          'procédures avec représentation obligatoire',
+                                                          'Doit être faite à l’avocat de la partie après '
+                                                          'avoir été faite aux parties elles-mêmes en cas de '
+                                                          'représentation obligatoire',
+                                                          'Doit indiquer de manière apparente le délai et '
+                                                          'les modalités d’exercice des voies de recours'],
+                                              'answer': ['Doit préalablement être faite à l’avocat dans les '
+                                                         'procédures avec représentation obligatoire',
+                                                         'Doit indiquer de manière apparente le délai et les '
+                                                         'modalités d’exercice des voies de recours'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Doit préalablement être '
+                                                             'faite à l’avocat dans les procédures avec '
+                                                             'représentation obligatoire" ; "Doit indiquer '
+                                                             'de manière apparente le délai et les modalités '
+                                                             'd’exercice des voies de recours". Les délais '
+                                                             'et règles anciennes sont à lire à la lumière '
+                                                             "du CPC en vigueur; notamment, l'exécution "
+                                                             'provisoire de droit est devenue le principe '
+                                                             'pour les décisions de première instance à '
+                                                             'compter de 2020.'},
+                                             {'question': 'Annales de synthèse - La notification du '
+                                                          'jugement - propositions 9 a 10 (QCM 3/3)',
+                                              'options': ['Fait courir les délais d’exercice des voies de '
+                                                          'recours',
+                                                          'Se fait en principe sous la forme ordinaire',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.',
+                                                          'Les motifs decisifs ont toujours autorite de '
+                                                          'chose jugee.'],
+                                              'answer': ['Fait courir les délais d’exercice des voies de '
+                                                         'recours'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Fait courir les délais '
+                                                             'd’exercice des voies de recours". Les délais '
+                                                             'et règles anciennes sont à lire à la lumière '
+                                                             "du CPC en vigueur; notamment, l'exécution "
+                                                             'provisoire de droit est devenue le principe '
+                                                             'pour les décisions de première instance à '
+                                                             'compter de 2020.'},
+                                             {'question': 'Annales de synthèse - Le dessaisissement du '
+                                                          'juge',
+                                              'options': ['Intervient dès le prononcé du jugement',
+                                                          'Peut être conditionnel lorsque le juge rend un '
+                                                          'jugement « en l’état »',
+                                                          'Interdit toute rectification postérieure fondée '
+                                                          'sur une erreur ou omission matérielle',
+                                                          'N’empêche pas les parties de former une requête '
+                                                          'pour qu’il soit statué sur les chefs de demande '
+                                                          'omis par le juge'],
+                                              'answer': ['Intervient dès le prononcé du jugement',
+                                                         'Peut être conditionnel lorsque le juge rend un '
+                                                         'jugement « en l’état »',
+                                                         'N’empêche pas les parties de former une requête '
+                                                         'pour qu’il soit statué sur les chefs de demande '
+                                                         'omis par le juge'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Intervient dès le prononcé '
+                                                             'du jugement" ; "Peut être conditionnel lorsque '
+                                                             'le juge rend un jugement « en l’état »" ; '
+                                                             '"N’empêche pas les parties de former une '
+                                                             'requête pour qu’il soit statué sur les chefs '
+                                                             'de demande omis par le juge".'},
+                                             {'question': 'Annales de synthèse - L’autorité de la chose '
+                                                          'jugée - propositions 1 a 4 (QCM 1/4)',
+                                              'options': ['Est réglementée à l’article 1355 du code civil',
+                                                          'Empêche de recommencer indéfiniment les mêmes '
+                                                          'procès',
+                                                          'Est subordonnée à l’épuisement des voies de '
+                                                          'recours',
+                                                          'Prend également le nom de force de chose jugée'],
+                                              'answer': ['Est réglementée à l’article 1355 du code civil',
+                                                         'Empêche de recommencer indéfiniment les mêmes '
+                                                         'procès'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Est réglementée à l’article '
+                                                             '1355 du code civil" ; "Empêche de recommencer '
+                                                             'indéfiniment les mêmes procès". Réserve : '
+                                                             "l'énoncé ancien est conservé; lorsqu'une "
+                                                             'formulation ne permet pas de trancher une '
+                                                             'exception, appliquer la règle actuelle du CPC '
+                                                             "plutôt que généraliser la réponse d'annale."},
+                                             {'question': 'Annales de synthèse - L’autorité de la chose '
+                                                          'jugée - propositions 5 a 8 (QCM 2/4)',
+                                              'options': ['Est invoquée par le jeu d’une fin de non-recevoir',
+                                                          'Est attribuée aux mesures d’administration '
+                                                          'judiciaire',
+                                                          'Est attribuée à la décision gracieuse',
+                                                          'Est attribuée au jugement mixte'],
+                                              'answer': ['Est invoquée par le jeu d’une fin de non-recevoir',
+                                                         'Est attribuée au jugement mixte'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Est invoquée par le jeu '
+                                                             'd’une fin de non-recevoir" ; "Est attribuée au '
+                                                             'jugement mixte". Réserve : l\'énoncé ancien '
+                                                             "est conservé; lorsqu'une formulation ne permet "
+                                                             'pas de trancher une exception, appliquer la '
+                                                             'règle actuelle du CPC plutôt que généraliser '
+                                                             "la réponse d'annale."},
+                                             {'question': 'Annales de synthèse - L’autorité de la chose '
+                                                          'jugée - propositions 9 a 12 (QCM 3/4)',
+                                              'options': ['Est attribuée au jugement d’expédient',
+                                                          'N’est pas attribuée au jugement avant dire droit',
+                                                          'S’étend aux motifs décisifs du jugement',
+                                                          'S’étend au dispositif du jugement'],
+                                              'answer': ['Est attribuée au jugement d’expédient',
+                                                         'N’est pas attribuée au jugement avant dire droit',
+                                                         'S’étend au dispositif du jugement'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Est attribuée au jugement '
+                                                             'd’expédient" ; "N’est pas attribuée au '
+                                                             'jugement avant dire droit" ; "S’étend au '
+                                                             'dispositif du jugement". Réserve : l\'énoncé '
+                                                             "ancien est conservé; lorsqu'une formulation ne "
+                                                             'permet pas de trancher une exception, '
+                                                             'appliquer la règle actuelle du CPC plutôt que '
+                                                             "généraliser la réponse d'annale."},
+                                             {'question': 'Annales de synthèse - L’autorité de la chose '
+                                                          'jugée - propositions 13 a 16 (QCM 4/4)',
+                                              'options': ['S’étend à ce qui est implicitement compris dans '
+                                                          'le dispositif du jugement',
+                                                          'Dépend du caractère contentieux du jugement',
+                                                          'N’est pas subordonnée à la régularité du jugement',
+                                                          'Couvre l’ensemble du dispositif du jugement'],
+                                              'answer': ['N’est pas subordonnée à la régularité du jugement',
+                                                         'Couvre l’ensemble du dispositif du jugement'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "N’est pas subordonnée à la '
+                                                             'régularité du jugement" ; "Couvre l’ensemble '
+                                                             'du dispositif du jugement". Réserve : '
+                                                             "l'énoncé ancien est conservé; lorsqu'une "
+                                                             'formulation ne permet pas de trancher une '
+                                                             'exception, appliquer la règle actuelle du CPC '
+                                                             "plutôt que généraliser la réponse d'annale."},
+                                             {'question': 'Annales de synthèse - L’autorité de la chose '
+                                                          'jugée empêche de recommencer le procès lorsque la '
+                                                          'nouvelle demande - propositions 1 a 4 (QCM 1/2)',
+                                              'options': ['Est portée devant la même chambre du même '
+                                                          'tribunal',
+                                                          'Est formée entre les mêmes parties quelle que '
+                                                          'soit leur qualité',
+                                                          'Repose sur la même situation juridique de fait',
+                                                          'Repose sur une situation de fait différente'],
+                                              'answer': ['Repose sur la même situation juridique de fait'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "Repose sur la même '
+                                                             'situation juridique de fait".'},
+                                             {'question': 'Annales de synthèse - L’autorité de la chose '
+                                                          'jugée empêche de recommencer le procès lorsque la '
+                                                          'nouvelle demande - propositions 5 a 7 (QCM 2/2)',
+                                              'options': ['Tend à obtenir un résultat juridique différent de '
+                                                          'celui antérieurement réclamé',
+                                                          'S’appuie sur un fondement juridique qui aurait pu '
+                                                          'être invoqué lors de la première instance',
+                                                          'Repose sur un fondement textuel différent',
+                                                          'Tout jugement est executoire des son prononce, '
+                                                          'sans notification.'],
+                                              'answer': ['S’appuie sur un fondement juridique qui aurait pu '
+                                                         'être invoqué lors de la première instance'],
+                                              'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                             'est reconstitué à partir des deux supports de '
+                                                             'cours de procédure civile; les formulations '
+                                                             'incertaines ne sont pas présentées comme règle '
+                                                             "générale. L'autorité de la chose jugée "
+                                                             "s'attache au dispositif dans les limites "
+                                                             'légales; prononcé, notification et force '
+                                                             'exécutoire sont des notions distinctes. '
+                                                             'Réponse retenue : "S’appuie sur un fondement '
+                                                             'juridique qui aurait pu être invoqué lors de '
+                                                             'la première instance".'}],
+ 'Tribunal judiciaire et juridictions spécialisées': [{'question': 'Annales 2019-2020 - La procédure devant '
+                                                                   'le tribunal de grande instance',
+                                                       'options': ['Constitue le modèle de toutes les '
+                                                                   'procédures civiles depuis 1975',
+                                                                   'Est une procédure écrite',
+                                                                   'Est une procédure avec représentation '
+                                                                   'obligatoire',
+                                                                   'Toutes les juridictions civiles imposent '
+                                                                   'la representation par avocat.'],
+                                                       'answer': ['Est une procédure écrite',
+                                                                  'Est une procédure avec représentation '
+                                                                  'obligatoire'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Est une procédure écrite" '
+                                                                      '; "Est une procédure avec '
+                                                                      'représentation obligatoire". Le TGI a '
+                                                                      'été remplacé par le tribunal '
+                                                                      'judiciaire en 2020; les éléments '
+                                                                      'historiques sont conservés comme '
+                                                                      'annale et ne décrivent pas '
+                                                                      'nécessairement la règle actuelle.'},
+                                                      {'question': 'Annales 2019-2020 - Au 1 er décembre '
+                                                                   '2019, l’introduction de l’instance '
+                                                                   'devant le tribunal de grande instance se '
+                                                                   'fait en principe',
+                                                       'options': ['Par assignation',
+                                                                   'Par requête conjointe',
+                                                                   'Par la présentation volontaire des '
+                                                                   'parties',
+                                                                   'Par lettre recommandée avec AR'],
+                                                       'answer': ['Par assignation', 'Par requête conjointe'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Par assignation" ; "Par '
+                                                                      'requête conjointe". Le TGI a été '
+                                                                      'remplacé par le tribunal judiciaire '
+                                                                      'en 2020; les éléments historiques '
+                                                                      'sont conservés comme annale et ne '
+                                                                      'décrivent pas nécessairement la règle '
+                                                                      'actuelle. Les délais et règles '
+                                                                      'anciennes sont à lire à la lumière du '
+                                                                      'CPC en vigueur; notamment, '
+                                                                      "l'exécution provisoire de droit est "
+                                                                      'devenue le principe pour les '
+                                                                      'décisions de première instance à '
+                                                                      'compter de 2020.'},
+                                                      {'question': 'Annales 2019-2020 - Les mentions '
+                                                                   'requises à peine de nullité pour '
+                                                                   'l’assignation devant le Tribunal de '
+                                                                   'grande instance sont',
+                                                       'options': ['L’indication du tribunal',
+                                                                   'La constitution d’avocat du demandeur',
+                                                                   'L’indication des pièces sur lesquelles '
+                                                                   'la demande est fondée et leur '
+                                                                   'énumération sur un bordereau qui est '
+                                                                   'annexé à l’assignation',
+                                                                   'Les diligences entreprises en vue de '
+                                                                   'parvenir à une résolution amiable du '
+                                                                   'litige'],
+                                                       'answer': ['L’indication du tribunal',
+                                                                  'La constitution d’avocat du demandeur',
+                                                                  'L’indication des pièces sur lesquelles la '
+                                                                  'demande est fondée et leur énumération '
+                                                                  'sur un bordereau qui est annexé à '
+                                                                  'l’assignation',
+                                                                  'Les diligences entreprises en vue de '
+                                                                  'parvenir à une résolution amiable du '
+                                                                  'litige'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "L’indication du tribunal" '
+                                                                      '; "La constitution d’avocat du '
+                                                                      'demandeur" ; "L’indication des pièces '
+                                                                      'sur lesquelles la demande est fondée '
+                                                                      'et leur énumération sur un bordereau '
+                                                                      'qui est annexé à l’assignation" ; '
+                                                                      '"Les diligences entreprises en vue de '
+                                                                      'parvenir à une résolution amiable du '
+                                                                      'litige". Le TGI a été remplacé par le '
+                                                                      'tribunal judiciaire en 2020; les '
+                                                                      'éléments historiques sont conservés '
+                                                                      'comme annale et ne décrivent pas '
+                                                                      'nécessairement la règle actuelle.'},
+                                                      {'question': 'Annales 2019-2020 - Devant le tribunal '
+                                                                   'd’instance - propositions 1 a 4 (QCM '
+                                                                   '1/2)',
+                                                       'options': ['La procédure est orale',
+                                                                   'La faculté est laissée au demandeur de '
+                                                                   'provoquer une tentative de conciliation '
+                                                                   'avant d’assigner',
+                                                                   'L’assignation à toutes fins doit être '
+                                                                   'signifiée au moins un mois avant la date '
+                                                                   'd’audience',
+                                                                   'Les parties peuvent se présenter '
+                                                                   'volontairement devant le juge'],
+                                                       'answer': ['La procédure est orale',
+                                                                  'La faculté est laissée au demandeur de '
+                                                                  'provoquer une tentative de conciliation '
+                                                                  'avant d’assigner',
+                                                                  'Les parties peuvent se présenter '
+                                                                  'volontairement devant le juge'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "La procédure est orale" ; '
+                                                                      '"La faculté est laissée au demandeur '
+                                                                      'de provoquer une tentative de '
+                                                                      'conciliation avant d’assigner" ; "Les '
+                                                                      'parties peuvent se présenter '
+                                                                      'volontairement devant le juge". Le '
+                                                                      "tribunal d'instance a été fusionné "
+                                                                      'dans le tribunal judiciaire depuis '
+                                                                      '2020.'},
+                                                      {'question': 'Annales 2019-2020 - Devant le tribunal '
+                                                                   'd’instance - propositions 5 a 5 (QCM '
+                                                                   '2/2)',
+                                                       'options': ['Des demandes reconventionnelles faites à '
+                                                                   'l’audience sont irrecevables',
+                                                                   'Aucune proposition originale de ce '
+                                                                   "groupe n'est exacte.",
+                                                                   'Toutes les juridictions civiles imposent '
+                                                                   'la representation par avocat.',
+                                                                   'Toutes les procedures devant le tribunal '
+                                                                   'judiciaire sont ecrites.'],
+                                                       'answer': ['Aucune proposition originale de ce groupe '
+                                                                  "n'est exacte."],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Aucune proposition '
+                                                                      "originale de ce groupe n'est "
+                                                                      'exacte.". Le tribunal d\'instance a '
+                                                                      'été fusionné dans le tribunal '
+                                                                      'judiciaire depuis 2020.'},
+                                                      {'question': 'Annales 2019-2020 - Devant le tribunal '
+                                                                   'de commerce',
+                                                       'options': ['L’introduction de l’instance se fait en '
+                                                                   'principe par voie de requête unilatérale '
+                                                                   'auprès du tribunal de commerce',
+                                                                   'L’assignation doit être placée au moins '
+                                                                   'huit jours avant la date de l’audience à '
+                                                                   'peine de caducité',
+                                                                   'Un juge de la mise en état appartenant '
+                                                                   'au Tribunal de grande instance est '
+                                                                   'chargé de l’instruction',
+                                                                   'La procédure est orale'],
+                                                       'answer': ['L’assignation doit être placée au moins '
+                                                                  'huit jours avant la date de l’audience à '
+                                                                  'peine de caducité',
+                                                                  'La procédure est orale'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "L’assignation doit être '
+                                                                      'placée au moins huit jours avant la '
+                                                                      'date de l’audience à peine de '
+                                                                      'caducité" ; "La procédure est orale". '
+                                                                      'Le TGI a été remplacé par le tribunal '
+                                                                      'judiciaire en 2020; les éléments '
+                                                                      'historiques sont conservés comme '
+                                                                      'annale et ne décrivent pas '
+                                                                      'nécessairement la règle actuelle. '
+                                                                      'Depuis le décret du 18 juillet 2025, '
+                                                                      "l'instruction conventionnelle "
+                                                                      'constitue le principe; à défaut '
+                                                                      "d'accord, le JME organise "
+                                                                      "l'instruction et tranche les "
+                                                                      'incidents dans les limites de ses '
+                                                                      'compétences.'},
+                                                      {'question': 'Annales 2019-2020 - Devant le conseil de '
+                                                                   'prud’hommes - propositions 1 a 4 (QCM '
+                                                                   '1/2)',
+                                                       'options': ['La demande en justice ne peut être '
+                                                                   'formée que par requête ou, '
+                                                                   'exceptionnellement, par présentation '
+                                                                   'volontaire des parties devant le bureau '
+                                                                   'de conciliation et d’orientation',
+                                                                   'La phase de conciliation peut être '
+                                                                   'écartée si elle ne semble pas nécessaire',
+                                                                   'On applique aujourd’hui le principe '
+                                                                   'd’unicité de l’instance',
+                                                                   'Le bureau de conciliation et '
+                                                                   'd’orientation peut, en cas d’échec de la '
+                                                                   'conciliation, statuer directement sur le '
+                                                                   'fond de l’affaire'],
+                                                       'answer': ['La demande en justice ne peut être formée '
+                                                                  'que par requête ou, exceptionnellement, '
+                                                                  'par présentation volontaire des parties '
+                                                                  'devant le bureau de conciliation et '
+                                                                  'd’orientation'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "La demande en justice ne '
+                                                                      'peut être formée que par requête ou, '
+                                                                      'exceptionnellement, par présentation '
+                                                                      'volontaire des parties devant le '
+                                                                      'bureau de conciliation et '
+                                                                      'd’orientation".'},
+                                                      {'question': 'Annales 2019-2020 - Devant le conseil de '
+                                                                   'prud’hommes - propositions 5 a 5 (QCM '
+                                                                   '2/2)',
+                                                       'options': ['La formation du bureau de jugement de '
+                                                                   'départage est composée de deux '
+                                                                   'conseillers prud’hommes employeurs et de '
+                                                                   'deux conseillers prud’hommes salariés, '
+                                                                   'et présidée par un magistrat '
+                                                                   'professionnel désigné par le TGI',
+                                                                   'Toutes les juridictions civiles imposent '
+                                                                   'la representation par avocat.',
+                                                                   'Toutes les procedures devant le tribunal '
+                                                                   'judiciaire sont ecrites.',
+                                                                   'Les juridictions specialisees sont '
+                                                                   'saisies uniquement par requete.'],
+                                                       'answer': ['La formation du bureau de jugement de '
+                                                                  'départage est composée de deux '
+                                                                  'conseillers prud’hommes employeurs et de '
+                                                                  'deux conseillers prud’hommes salariés, et '
+                                                                  'présidée par un magistrat professionnel '
+                                                                  'désigné par le TGI'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "La formation du bureau de '
+                                                                      'jugement de départage est composée de '
+                                                                      'deux conseillers prud’hommes '
+                                                                      'employeurs et de deux conseillers '
+                                                                      'prud’hommes salariés, et présidée par '
+                                                                      'un magistrat professionnel désigné '
+                                                                      'par le TGI".'},
+                                                      {'question': 'Annales 2023-2024 Session 1 - Devant le '
+                                                                   'tribunal judiciaire',
+                                                       'options': ['Un préliminaire de règlement amiable '
+                                                                   'doit systématiquement être organisé',
+                                                                   'La procédure est toujours écrite',
+                                                                   'La procédure peut se faire sans '
+                                                                   'représentation obligatoire',
+                                                                   'La saisine de la juridiction doit '
+                                                                   'intervenir 15 jours avant la date fixée '
+                                                                   'pour l’audience'],
+                                                       'answer': ['La procédure peut se faire sans '
+                                                                  'représentation obligatoire',
+                                                                  'La saisine de la juridiction doit '
+                                                                  'intervenir 15 jours avant la date fixée '
+                                                                  'pour l’audience'],
+                                                       'explanation': 'Les annotations positives (+1/+2) du '
+                                                                      'sujet 2023-2024 servent de corrigé de '
+                                                                      'départ; elles sont rapprochées des '
+                                                                      'fiches de cours actualisées. Les '
+                                                                      'règles de compétence, de '
+                                                                      'représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "La procédure peut se faire '
+                                                                      'sans représentation obligatoire" ; '
+                                                                      '"La saisine de la juridiction doit '
+                                                                      'intervenir 15 jours avant la date '
+                                                                      'fixée pour l’audience".'},
+                                                      {'question': 'Annales 2023-2024 Session 1 - '
+                                                                   'L’introduction de l’instance devant le '
+                                                                   'tribunal judiciaire peut notamment se '
+                                                                   'faire - propositions 1 a 4 (QCM 1/2)',
+                                                       'options': ['Par la présentation volontaire des '
+                                                                   'parties',
+                                                                   'Par déclaration au greffe',
+                                                                   'Par requête',
+                                                                   'Par lettre recommandée avec AR'],
+                                                       'answer': ['Par requête'],
+                                                       'explanation': 'Les annotations positives (+1/+2) du '
+                                                                      'sujet 2023-2024 servent de corrigé de '
+                                                                      'départ; elles sont rapprochées des '
+                                                                      'fiches de cours actualisées. Les '
+                                                                      'règles de compétence, de '
+                                                                      'représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Par requête".'},
+                                                      {'question': 'Annales 2023-2024 Session 1 - '
+                                                                   'L’introduction de l’instance devant le '
+                                                                   'tribunal judiciaire peut notamment se '
+                                                                   'faire - propositions 5 a 5 (QCM 2/2)',
+                                                       'options': ['Par requête conjointe',
+                                                                   'Toutes les juridictions civiles imposent '
+                                                                   'la representation par avocat.',
+                                                                   'Toutes les procedures devant le tribunal '
+                                                                   'judiciaire sont ecrites.',
+                                                                   'Les juridictions specialisees sont '
+                                                                   'saisies uniquement par requete.'],
+                                                       'answer': ['Par requête conjointe'],
+                                                       'explanation': 'Les annotations positives (+1/+2) du '
+                                                                      'sujet 2023-2024 servent de corrigé de '
+                                                                      'départ; elles sont rapprochées des '
+                                                                      'fiches de cours actualisées. Les '
+                                                                      'règles de compétence, de '
+                                                                      'représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Par requête conjointe".'},
+                                                      {'question': 'Annales 2023-2024 Session 1 - Les '
+                                                                   'mentions requises à peine de nullité '
+                                                                   'pour l’assignation devant le tribunal '
+                                                                   'judiciaire sont',
+                                                       'options': ['Les jours, lieu et heure de l’audience à '
+                                                                   'laquelle l’affaire sera appelée',
+                                                                   'Un bref résumé des faits sans exposé du '
+                                                                   'droit',
+                                                                   'Dans tous les cas, la constitution '
+                                                                   'd’avocat du demandeur',
+                                                                   'La liste des pièces sur lesquelles la '
+                                                                   'demande est fondée dans un bordereau qui '
+                                                                   'lui est annexé'],
+                                                       'answer': ['Les jours, lieu et heure de l’audience à '
+                                                                  'laquelle l’affaire sera appelée',
+                                                                  'La liste des pièces sur lesquelles la '
+                                                                  'demande est fondée dans un bordereau qui '
+                                                                  'lui est annexé'],
+                                                       'explanation': 'Les annotations positives (+1/+2) du '
+                                                                      'sujet 2023-2024 servent de corrigé de '
+                                                                      'départ; elles sont rapprochées des '
+                                                                      'fiches de cours actualisées. Les '
+                                                                      'règles de compétence, de '
+                                                                      'représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Les jours, lieu et heure '
+                                                                      'de l’audience à laquelle l’affaire '
+                                                                      'sera appelée" ; "La liste des pièces '
+                                                                      'sur lesquelles la demande est fondée '
+                                                                      'dans un bordereau qui lui est '
+                                                                      'annexé".'},
+                                                      {'question': 'Annales 2023-2024 Session 1 - Devant le '
+                                                                   'tribunal de commerce - propositions 1 a '
+                                                                   '4 (QCM 1/2)',
+                                                       'options': ['L’introduction de l’instance se fait en '
+                                                                   'principe par voie de présentation '
+                                                                   'volontaire des parties',
+                                                                   'L’assignation doit être placée au moins '
+                                                                   'huit jours avant la date de l’audience à '
+                                                                   'peine de caducité',
+                                                                   'Le juge chargé d’instruire l’affaire '
+                                                                   'présente oralement un rapport avant les '
+                                                                   'plaidoiries',
+                                                                   'La procédure est écrite'],
+                                                       'answer': ['L’assignation doit être placée au moins '
+                                                                  'huit jours avant la date de l’audience à '
+                                                                  'peine de caducité',
+                                                                  'Le juge chargé d’instruire l’affaire '
+                                                                  'présente oralement un rapport avant les '
+                                                                  'plaidoiries'],
+                                                       'explanation': 'Les annotations positives (+1/+2) du '
+                                                                      'sujet 2023-2024 servent de corrigé de '
+                                                                      'départ; elles sont rapprochées des '
+                                                                      'fiches de cours actualisées. Les '
+                                                                      'règles de compétence, de '
+                                                                      'représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "L’assignation doit être '
+                                                                      'placée au moins huit jours avant la '
+                                                                      'date de l’audience à peine de '
+                                                                      'caducité" ; "Le juge chargé '
+                                                                      'd’instruire l’affaire présente '
+                                                                      'oralement un rapport avant les '
+                                                                      'plaidoiries".'},
+                                                      {'question': 'Annales 2023-2024 Session 1 - Devant le '
+                                                                   'tribunal de commerce - propositions 5 a '
+                                                                   '5 (QCM 2/2)',
+                                                       'options': ['La représentation est en principe '
+                                                                   'obligatoire',
+                                                                   'Toutes les juridictions civiles imposent '
+                                                                   'la representation par avocat.',
+                                                                   'Toutes les procedures devant le tribunal '
+                                                                   'judiciaire sont ecrites.',
+                                                                   'Les juridictions specialisees sont '
+                                                                   'saisies uniquement par requete.'],
+                                                       'answer': ['La représentation est en principe '
+                                                                  'obligatoire'],
+                                                       'explanation': 'Les annotations positives (+1/+2) du '
+                                                                      'sujet 2023-2024 servent de corrigé de '
+                                                                      'départ; elles sont rapprochées des '
+                                                                      'fiches de cours actualisées. Les '
+                                                                      'règles de compétence, de '
+                                                                      'représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "La représentation est en '
+                                                                      'principe obligatoire".'},
+                                                      {'question': 'Annales 2023-2024 Session 1 - Devant le '
+                                                                   'conseil de prud’hommes - propositions 1 '
+                                                                   'a 4 (QCM 1/2)',
+                                                       'options': ['La procédure a été réformée par la loi '
+                                                                   'du 6 août 2015 dite loi Macron et le '
+                                                                   'décret du 20 mai 2016 pris pour son '
+                                                                   'application',
+                                                                   'Les parties ne peuvent être représentées '
+                                                                   'que par un défenseur syndical',
+                                                                   'La phase de conciliation peut être '
+                                                                   'écartée si elle ne semble pas nécessaire',
+                                                                   'Le bureau de conciliation et '
+                                                                   'd’orientation peut, en cas d’échec de la '
+                                                                   'conciliation, statuer directement sur le '
+                                                                   'fond de l’affaire'],
+                                                       'answer': ['La procédure a été réformée par la loi du '
+                                                                  '6 août 2015 dite loi Macron et le décret '
+                                                                  'du 20 mai 2016 pris pour son application'],
+                                                       'explanation': 'Les annotations positives (+1/+2) du '
+                                                                      'sujet 2023-2024 servent de corrigé de '
+                                                                      'départ; elles sont rapprochées des '
+                                                                      'fiches de cours actualisées. Les '
+                                                                      'règles de compétence, de '
+                                                                      'représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "La procédure a été '
+                                                                      'réformée par la loi du 6 août 2015 '
+                                                                      'dite loi Macron et le décret du 20 '
+                                                                      'mai 2016 pris pour son application".'},
+                                                      {'question': 'Annales 2023-2024 Session 1 - Devant le '
+                                                                   'conseil de prud’hommes - propositions 5 '
+                                                                   'a 5 (QCM 2/2)',
+                                                       'options': ['La formation du bureau de jugement de '
+                                                                   'départage est composée de deux '
+                                                                   'conseillers prud’hommes employeurs et de '
+                                                                   'deux conseillers prud’hommes salariés, '
+                                                                   'et présidée par un magistrat '
+                                                                   'professionnel désigné par le tribunal '
+                                                                   'judiciaire',
+                                                                   'Toutes les juridictions civiles imposent '
+                                                                   'la representation par avocat.',
+                                                                   'Toutes les procedures devant le tribunal '
+                                                                   'judiciaire sont ecrites.',
+                                                                   'Les juridictions specialisees sont '
+                                                                   'saisies uniquement par requete.'],
+                                                       'answer': ['La formation du bureau de jugement de '
+                                                                  'départage est composée de deux '
+                                                                  'conseillers prud’hommes employeurs et de '
+                                                                  'deux conseillers prud’hommes salariés, et '
+                                                                  'présidée par un magistrat professionnel '
+                                                                  'désigné par le tribunal judiciaire'],
+                                                       'explanation': 'Les annotations positives (+1/+2) du '
+                                                                      'sujet 2023-2024 servent de corrigé de '
+                                                                      'départ; elles sont rapprochées des '
+                                                                      'fiches de cours actualisées. Les '
+                                                                      'règles de compétence, de '
+                                                                      'représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "La formation du bureau de '
+                                                                      'jugement de départage est composée de '
+                                                                      'deux conseillers prud’hommes '
+                                                                      'employeurs et de deux conseillers '
+                                                                      'prud’hommes salariés, et présidée par '
+                                                                      'un magistrat professionnel désigné '
+                                                                      'par le tribunal judiciaire".'},
+                                                      {'question': 'Annales de synthèse - Devant le '
+                                                                   'tribunal judiciaire',
+                                                       'options': ['La procédure est toujours écrite',
+                                                                   'La procédure peut être introduite par '
+                                                                   'requête lorsque le montant de la demande '
+                                                                   'n’excède pas 5.000 euros en procédure '
+                                                                   'orale ordinaire',
+                                                                   'La procédure peut être introduite par '
+                                                                   'déclaration de créance',
+                                                                   'La juridiction est saisie par la remise '
+                                                                   'au greffe de l’assignation 15 jours '
+                                                                   'avant la date d’audience'],
+                                                       'answer': ['La procédure peut être introduite par '
+                                                                  'requête lorsque le montant de la demande '
+                                                                  'n’excède pas 5.000 euros en procédure '
+                                                                  'orale ordinaire',
+                                                                  'La juridiction est saisie par la remise '
+                                                                  'au greffe de l’assignation 15 jours avant '
+                                                                  'la date d’audience'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "La procédure peut être '
+                                                                      'introduite par requête lorsque le '
+                                                                      'montant de la demande n’excède pas '
+                                                                      '5.000 euros en procédure orale '
+                                                                      'ordinaire" ; "La juridiction est '
+                                                                      'saisie par la remise au greffe de '
+                                                                      'l’assignation 15 jours avant la date '
+                                                                      'd’audience".'},
+                                                      {'question': 'Annales de synthèse - L’assignation '
+                                                                   'devant le tribunal judiciaire doit '
+                                                                   'indiquer à peine de nullité - '
+                                                                   'propositions 1 a 4 (QCM 1/2)',
+                                                       'options': ["Les lieu, jour et heure de l'audience à "
+                                                                   "laquelle l'affaire sera appelée",
+                                                                   'La liste des pièces sur lesquelles la '
+                                                                   'demande est fondée dans un bordereau '
+                                                                   'adressé directement au greffe',
+                                                                   'L’indication des pièces sur lesquelles '
+                                                                   'la demande est fondée et leur '
+                                                                   'énumération sur un bordereau qui est '
+                                                                   'annexé à l’assignation',
+                                                                   'Si la représentation est obligatoire, '
+                                                                   'l’indication du délai de quinze jours '
+                                                                   'pour que le défendeur constitue avocat'],
+                                                       'answer': ["Les lieu, jour et heure de l'audience à "
+                                                                  "laquelle l'affaire sera appelée",
+                                                                  'L’indication des pièces sur lesquelles la '
+                                                                  'demande est fondée et leur énumération '
+                                                                  'sur un bordereau qui est annexé à '
+                                                                  'l’assignation',
+                                                                  'Si la représentation est obligatoire, '
+                                                                  'l’indication du délai de quinze jours '
+                                                                  'pour que le défendeur constitue avocat'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Les lieu, jour et heure de '
+                                                                      "l'audience à laquelle l'affaire sera "
+                                                                      'appelée" ; "L’indication des pièces '
+                                                                      'sur lesquelles la demande est fondée '
+                                                                      'et leur énumération sur un bordereau '
+                                                                      'qui est annexé à l’assignation" ; "Si '
+                                                                      'la représentation est obligatoire, '
+                                                                      'l’indication du délai de quinze jours '
+                                                                      'pour que le défendeur constitue '
+                                                                      'avocat". Les délais et règles '
+                                                                      'anciennes sont à lire à la lumière du '
+                                                                      'CPC en vigueur; notamment, '
+                                                                      "l'exécution provisoire de droit est "
+                                                                      'devenue le principe pour les '
+                                                                      'décisions de première instance à '
+                                                                      'compter de 2020.'},
+                                                      {'question': 'Annales de synthèse - L’assignation '
+                                                                   'devant le tribunal judiciaire doit '
+                                                                   'indiquer à peine de nullité - '
+                                                                   'propositions 5 a 8 (QCM 2/2)',
+                                                       'options': ['Si la représentation est obligatoire, la '
+                                                                   'constitution d’avocat du demandeur',
+                                                                   'Les éléments d’identification du ou des '
+                                                                   'défendeurs personnes physiques (nom, '
+                                                                   'prénoms, profession, domicile, '
+                                                                   'nationalité, date et lieu de naissance) '
+                                                                   'ou personnes morales (forme, sa '
+                                                                   'dénomination, son siège social et '
+                                                                   "l'organe)",
+                                                                   'L’indication du tribunal',
+                                                                   'Les diligences entreprises en vue de '
+                                                                   'parvenir à une résolution amiable du '
+                                                                   'litige'],
+                                                       'answer': ['Si la représentation est obligatoire, la '
+                                                                  'constitution d’avocat du demandeur',
+                                                                  'Les éléments d’identification du ou des '
+                                                                  'défendeurs personnes physiques (nom, '
+                                                                  'prénoms, profession, domicile, '
+                                                                  'nationalité, date et lieu de naissance) '
+                                                                  'ou personnes morales (forme, sa '
+                                                                  'dénomination, son siège social et '
+                                                                  "l'organe)",
+                                                                  'L’indication du tribunal',
+                                                                  'Les diligences entreprises en vue de '
+                                                                  'parvenir à une résolution amiable du '
+                                                                  'litige'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Si la représentation est '
+                                                                      'obligatoire, la constitution d’avocat '
+                                                                      'du demandeur" ; "Les éléments '
+                                                                      'd’identification du ou des défendeurs '
+                                                                      'personnes physiques (nom, prénoms, '
+                                                                      'profession, domicile, nationalité, '
+                                                                      'date et lieu de naissance) ou '
+                                                                      'personnes morales (forme, sa '
+                                                                      'dénomination, son siège social et '
+                                                                      'l\'organe)" ; "L’indication du '
+                                                                      'tribunal" ; "Les diligences '
+                                                                      'entreprises en vue de parvenir à une '
+                                                                      'résolution amiable du litige". Les '
+                                                                      'délais et règles anciennes sont à '
+                                                                      'lire à la lumière du CPC en vigueur; '
+                                                                      "notamment, l'exécution provisoire de "
+                                                                      'droit est devenue le principe pour '
+                                                                      'les décisions de première instance à '
+                                                                      'compter de 2020.'},
+                                                      {'question': 'Annales de synthèse - La saisine du '
+                                                                   'tribunal de grande instance',
+                                                       'options': ['Précède l’assignation',
+                                                                   'Suppose l’envoi au greffe de l’original '
+                                                                   'l’assignation',
+                                                                   'Devient parfaite par l’enrôlement',
+                                                                   'Doit intervenir dans les 4 mois de '
+                                                                   'l’assignation sous peine de caducité'],
+                                                       'answer': ['Devient parfaite par l’enrôlement',
+                                                                  'Doit intervenir dans les 4 mois de '
+                                                                  'l’assignation sous peine de caducité'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Devient parfaite par '
+                                                                      'l’enrôlement" ; "Doit intervenir dans '
+                                                                      'les 4 mois de l’assignation sous '
+                                                                      'peine de caducité". Le TGI a été '
+                                                                      'remplacé par le tribunal judiciaire '
+                                                                      'en 2020; les éléments historiques '
+                                                                      'sont conservés comme annale et ne '
+                                                                      'décrivent pas nécessairement la règle '
+                                                                      'actuelle.'},
+                                                      {'question': 'Annales de synthèse - La mise en '
+                                                                   'état de l’affaire devant le tribunal '
+                                                                   'judiciaire',
+                                                       'options': ['Est systématiquement décidée lors de '
+                                                                   'l’audience d’appel des causes',
+                                                                   'Peut être régie par un calendrier de '
+                                                                   'procédure',
+                                                                   'Permet de statuer sur les fins de '
+                                                                   'non-recevoir',
+                                                                   'Prend fin par le prononcé d’une '
+                                                                   'ordonnance de clôture'],
+                                                       'answer': ['Peut être régie par un calendrier de '
+                                                                  'procédure',
+                                                                  'Permet de statuer sur les fins de '
+                                                                  'non-recevoir',
+                                                                  'Prend fin par le prononcé d’une '
+                                                                  'ordonnance de clôture'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Peut être régie par un '
+                                                                      'calendrier de procédure" ; "Permet de '
+                                                                      'statuer sur les fins de non-recevoir" '
+                                                                      '; "Prend fin par le prononcé d’une '
+                                                                      'ordonnance de clôture". Depuis le '
+                                                                      'décret du 18 juillet 2025, '
+                                                                      "l'instruction conventionnelle "
+                                                                      'constitue le principe; à défaut '
+                                                                      "d'accord, le JME organise "
+                                                                      "l'instruction et tranche les "
+                                                                      'incidents dans les limites de ses '
+                                                                      'compétences.'},
+                                                      {'question': 'Annales de synthèse - L’enrôlement '
+                                                                   'devant le Tribunal judiciaire',
+                                                       'options': ['Précède l’assignation',
+                                                                   'Parfait la saisine de la juridiction',
+                                                                   'Doit intervenir dans les 6 mois de '
+                                                                   'l’assignation',
+                                                                   'Se réalise par la remise au greffe une '
+                                                                   'copie de l’assignation'],
+                                                       'answer': ['Parfait la saisine de la juridiction',
+                                                                  'Se réalise par la remise au greffe une '
+                                                                  'copie de l’assignation'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Parfait la saisine de la '
+                                                                      'juridiction" ; "Se réalise par la '
+                                                                      'remise au greffe une copie de '
+                                                                      'l’assignation".'},
+                                                      {'question': 'Annales de synthèse - Devant le '
+                                                                   'Tribunal judiciaire - propositions 1 a 4 '
+                                                                   '(QCM 1/2)',
+                                                       'options': ['Sa tentative préalable de conciliation '
+                                                                   'est obligatoire',
+                                                                   'La conciliation peut être déléguée par '
+                                                                   'le juge',
+                                                                   'L’instance est introduite par '
+                                                                   'assignation, requête conjointe, '
+                                                                   'présentation volontaire des parties, ou '
+                                                                   'déclaration au greffe lorsque le montant '
+                                                                   'de la demande est inférieur au taux de '
+                                                                   'compétence en dernier ressort',
+                                                                   'La procédure est écrite'],
+                                                       'answer': ['La conciliation peut être déléguée par le '
+                                                                  'juge'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "La conciliation peut être '
+                                                                      'déléguée par le juge".'},
+                                                      {'question': 'Annales de synthèse - Devant le '
+                                                                   'Tribunal judiciaire - propositions 5 a 6 '
+                                                                   '(QCM 2/2)',
+                                                       'options': ['Le demandeur peut provoquer une '
+                                                                   'tentative de conciliation avant '
+                                                                   'd’assigner',
+                                                                   'Le juge ne peut déléguer la conciliation '
+                                                                   'à un conciliateur de justice',
+                                                                   'Toutes les juridictions civiles imposent '
+                                                                   'la representation par avocat.',
+                                                                   'Toutes les procedures devant le tribunal '
+                                                                   'judiciaire sont ecrites.'],
+                                                       'answer': ['Le demandeur peut provoquer une tentative '
+                                                                  'de conciliation avant d’assigner'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Le demandeur peut '
+                                                                      'provoquer une tentative de '
+                                                                      'conciliation avant d’assigner".'},
+                                                      {'question': 'Annales de synthèse - Devant le '
+                                                                   'tribunal de commerce - propositions 1 a '
+                                                                   '4 (QCM 1/3)',
+                                                       'options': ['La représentation est en principe '
+                                                                   'obligatoire',
+                                                                   'L’assignation doit être délivrée au '
+                                                                   'moins quinze jours avant la date '
+                                                                   'd’audience',
+                                                                   'Le juge chargé d’instruire l’affaire à '
+                                                                   'des pouvoirs comparables à ceux d’un '
+                                                                   'juge de la mise en état',
+                                                                   'L’introduction de l’instance se fait en '
+                                                                   'principe par voie de requête unilatérale '
+                                                                   'auprès du tribunal de commerce'],
+                                                       'answer': ['Le juge chargé d’instruire l’affaire à '
+                                                                  'des pouvoirs comparables à ceux d’un juge '
+                                                                  'de la mise en état'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Le juge chargé d’instruire '
+                                                                      'l’affaire à des pouvoirs comparables '
+                                                                      'à ceux d’un juge de la mise en état". '
+                                                                      'Le TGI a été remplacé par le tribunal '
+                                                                      'judiciaire en 2020; les éléments '
+                                                                      'historiques sont conservés comme '
+                                                                      'annale et ne décrivent pas '
+                                                                      'nécessairement la règle actuelle. '
+                                                                      'Depuis le décret du 18 juillet 2025, '
+                                                                      "l'instruction conventionnelle "
+                                                                      'constitue le principe; à défaut '
+                                                                      "d'accord, le JME organise "
+                                                                      "l'instruction et tranche les "
+                                                                      'incidents dans les limites de ses '
+                                                                      'compétences.'},
+                                                      {'question': 'Annales de synthèse - Devant le '
+                                                                   'tribunal de commerce - propositions 5 a '
+                                                                   '8 (QCM 2/3)',
+                                                       'options': ['L’introduction de l’instance se fait en '
+                                                                   'principe par voie de présentation '
+                                                                   'volontaire des parties',
+                                                                   'Un juge de la mise en état appartenant '
+                                                                   'au Tribunal de grande instance est '
+                                                                   'chargé de l’instruction',
+                                                                   'Le juge chargé d’instruire l’affaire '
+                                                                   'présente oralement un rapport avant les '
+                                                                   'plaidoiries',
+                                                                   'La procédure est orale'],
+                                                       'answer': ['Le juge chargé d’instruire l’affaire '
+                                                                  'présente oralement un rapport avant les '
+                                                                  'plaidoiries',
+                                                                  'La procédure est orale'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Le juge chargé d’instruire '
+                                                                      'l’affaire présente oralement un '
+                                                                      'rapport avant les plaidoiries" ; "La '
+                                                                      'procédure est orale". Le TGI a été '
+                                                                      'remplacé par le tribunal judiciaire '
+                                                                      'en 2020; les éléments historiques '
+                                                                      'sont conservés comme annale et ne '
+                                                                      'décrivent pas nécessairement la règle '
+                                                                      'actuelle. Depuis le décret du 18 '
+                                                                      "juillet 2025, l'instruction "
+                                                                      'conventionnelle constitue le '
+                                                                      "principe; à défaut d'accord, le JME "
+                                                                      "organise l'instruction et tranche les "
+                                                                      'incidents dans les limites de ses '
+                                                                      'compétences.'},
+                                                      {'question': 'Annales de synthèse - Devant le '
+                                                                   'tribunal de commerce - propositions 9 a '
+                                                                   '9 (QCM 3/3)',
+                                                       'options': ['L’assignation doit être placée au moins '
+                                                                   'huit jours avant la date de l’audience à '
+                                                                   'peine de caducité',
+                                                                   'Toutes les juridictions civiles imposent '
+                                                                   'la representation par avocat.',
+                                                                   'Toutes les procedures devant le tribunal '
+                                                                   'judiciaire sont ecrites.',
+                                                                   'Les juridictions specialisees sont '
+                                                                   'saisies uniquement par requete.'],
+                                                       'answer': ['L’assignation doit être placée au moins '
+                                                                  'huit jours avant la date de l’audience à '
+                                                                  'peine de caducité'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "L’assignation doit être '
+                                                                      'placée au moins huit jours avant la '
+                                                                      'date de l’audience à peine de '
+                                                                      'caducité". Le TGI a été remplacé par '
+                                                                      'le tribunal judiciaire en 2020; les '
+                                                                      'éléments historiques sont conservés '
+                                                                      'comme annale et ne décrivent pas '
+                                                                      'nécessairement la règle actuelle. '
+                                                                      'Depuis le décret du 18 juillet 2025, '
+                                                                      "l'instruction conventionnelle "
+                                                                      'constitue le principe; à défaut '
+                                                                      "d'accord, le JME organise "
+                                                                      "l'instruction et tranche les "
+                                                                      'incidents dans les limites de ses '
+                                                                      'compétences.'},
+                                                      {'question': 'Annales de synthèse - Devant le '
+                                                                   'conseil de prud’hommes - propositions 1 '
+                                                                   'a 4 (QCM 1/4)',
+                                                       'options': ['Les textes applicables résultent de la '
+                                                                   'loi n° 2015-990 du 6 août 2015 pour la '
+                                                                   'croissance, l’activité et l’égalité des '
+                                                                   'chances économiques dite loi Macron',
+                                                                   'La procédure a été réformée par la loi '
+                                                                   'du 6 août 2015 dite loi Macron et le '
+                                                                   'décret du 20 mai 2016 pris pour son '
+                                                                   'application',
+                                                                   'Les seules personnes habilitées à '
+                                                                   'assister ou à représenter les parties '
+                                                                   'sont l’avocat ou les défenseurs '
+                                                                   'syndicaux',
+                                                                   'Les parties peuvent être représentées '
+                                                                   'par un défenseur syndical'],
+                                                       'answer': ['Les textes applicables résultent de la '
+                                                                  'loi n° 2015-990 du 6 août 2015 pour la '
+                                                                  'croissance, l’activité et l’égalité des '
+                                                                  'chances économiques dite loi Macron',
+                                                                  'La procédure a été réformée par la loi du '
+                                                                  '6 août 2015 dite loi Macron et le décret '
+                                                                  'du 20 mai 2016 pris pour son application',
+                                                                  'Les parties peuvent être représentées par '
+                                                                  'un défenseur syndical'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Les textes applicables '
+                                                                      'résultent de la loi n° 2015-990 du 6 '
+                                                                      'août 2015 pour la croissance, '
+                                                                      'l’activité et l’égalité des chances '
+                                                                      'économiques dite loi Macron" ; "La '
+                                                                      'procédure a été réformée par la loi '
+                                                                      'du 6 août 2015 dite loi Macron et le '
+                                                                      'décret du 20 mai 2016 pris pour son '
+                                                                      'application" ; "Les parties peuvent '
+                                                                      'être représentées par un défenseur '
+                                                                      'syndical". Le TGI a été remplacé par '
+                                                                      'le tribunal judiciaire en 2020; les '
+                                                                      'éléments historiques sont conservés '
+                                                                      'comme annale et ne décrivent pas '
+                                                                      'nécessairement la règle actuelle. '
+                                                                      'Depuis le décret du 18 juillet 2025, '
+                                                                      "l'instruction conventionnelle "
+                                                                      'constitue le principe; à défaut '
+                                                                      "d'accord, le JME organise "
+                                                                      "l'instruction et tranche les "
+                                                                      'incidents dans les limites de ses '
+                                                                      'compétences.'},
+                                                      {'question': 'Annales de synthèse - Devant le '
+                                                                   'conseil de prud’hommes - propositions 5 '
+                                                                   'a 8 (QCM 2/4)',
+                                                       'options': ['La procédure ne peut être qu’orale',
+                                                                   'La mise en état est assurée par le '
+                                                                   'bureau de conciliation et d’orientation',
+                                                                   'La phase de conciliation peut être '
+                                                                   'écartée si elle ne semble pas nécessaire',
+                                                                   'En cas d’échec de la conciliation, le '
+                                                                   'bureau de conciliation et d’orientation '
+                                                                   'peut orienter l’affaire relative à un '
+                                                                   'licenciement vers la formation '
+                                                                   'restreinte du bureau de jugement'],
+                                                       'answer': ['La mise en état est assurée par le bureau '
+                                                                  'de conciliation et d’orientation',
+                                                                  'En cas d’échec de la conciliation, le '
+                                                                  'bureau de conciliation et d’orientation '
+                                                                  'peut orienter l’affaire relative à un '
+                                                                  'licenciement vers la formation restreinte '
+                                                                  'du bureau de jugement'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "La mise en état est '
+                                                                      'assurée par le bureau de conciliation '
+                                                                      'et d’orientation" ; "En cas d’échec '
+                                                                      'de la conciliation, le bureau de '
+                                                                      'conciliation et d’orientation peut '
+                                                                      'orienter l’affaire relative à un '
+                                                                      'licenciement vers la formation '
+                                                                      'restreinte du bureau de jugement". Le '
+                                                                      'TGI a été remplacé par le tribunal '
+                                                                      'judiciaire en 2020; les éléments '
+                                                                      'historiques sont conservés comme '
+                                                                      'annale et ne décrivent pas '
+                                                                      'nécessairement la règle actuelle. '
+                                                                      'Depuis le décret du 18 juillet 2025, '
+                                                                      "l'instruction conventionnelle "
+                                                                      'constitue le principe; à défaut '
+                                                                      "d'accord, le JME organise "
+                                                                      "l'instruction et tranche les "
+                                                                      'incidents dans les limites de ses '
+                                                                      'compétences.'},
+                                                      {'question': 'Annales de synthèse - Devant le '
+                                                                   'conseil de prud’hommes - propositions 9 '
+                                                                   'a 12 (QCM 3/4)',
+                                                       'options': ['Le bureau de conciliation et '
+                                                                   'd’orientation peut, en cas d’échec de la '
+                                                                   'conciliation, statuer directement sur le '
+                                                                   'fond de l’affaire',
+                                                                   'Une saisine directe du bureau de '
+                                                                   'jugement est prévue par le code du '
+                                                                   'travail en cas de requalification en '
+                                                                   'contrat à durée indéterminée d’un '
+                                                                   'contrat à durée déterminée',
+                                                                   'La demande en justice ne peut être '
+                                                                   'formée que par requête ou, '
+                                                                   'exceptionnellement, par présentation '
+                                                                   'volontaire des parties devant le bureau '
+                                                                   'de conciliation et d’orientation',
+                                                                   'Un juge de la mise en état appartenant '
+                                                                   'au tribunal de grande instance est '
+                                                                   'chargé de l’instruction'],
+                                                       'answer': ['Une saisine directe du bureau de jugement '
+                                                                  'est prévue par le code du travail en cas '
+                                                                  'de requalification en contrat à durée '
+                                                                  'indéterminée d’un contrat à durée '
+                                                                  'déterminée',
+                                                                  'La demande en justice ne peut être formée '
+                                                                  'que par requête ou, exceptionnellement, '
+                                                                  'par présentation volontaire des parties '
+                                                                  'devant le bureau de conciliation et '
+                                                                  'd’orientation'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Une saisine directe du '
+                                                                      'bureau de jugement est prévue par le '
+                                                                      'code du travail en cas de '
+                                                                      'requalification en contrat à durée '
+                                                                      'indéterminée d’un contrat à durée '
+                                                                      'déterminée" ; "La demande en justice '
+                                                                      'ne peut être formée que par requête '
+                                                                      'ou, exceptionnellement, par '
+                                                                      'présentation volontaire des parties '
+                                                                      'devant le bureau de conciliation et '
+                                                                      'd’orientation". Le TGI a été remplacé '
+                                                                      'par le tribunal judiciaire en 2020; '
+                                                                      'les éléments historiques sont '
+                                                                      'conservés comme annale et ne '
+                                                                      'décrivent pas nécessairement la règle '
+                                                                      'actuelle. Depuis le décret du 18 '
+                                                                      "juillet 2025, l'instruction "
+                                                                      'conventionnelle constitue le '
+                                                                      "principe; à défaut d'accord, le JME "
+                                                                      "organise l'instruction et tranche les "
+                                                                      'incidents dans les limites de ses '
+                                                                      'compétences.'},
+                                                      {'question': 'Annales de synthèse - Devant le '
+                                                                   'conseil de prud’hommes - propositions 13 '
+                                                                   'a 15 (QCM 4/4)',
+                                                       'options': ['On applique aujourd’hui le principe '
+                                                                   'd’unicité de l’instance',
+                                                                   'Le bureau de conciliation et '
+                                                                   'd’orientation peut renvoyer les parties, '
+                                                                   'si elles le demandent ou si la nature du '
+                                                                   'litige le justifie, devant la formation '
+                                                                   'du bureau de jugement de départage',
+                                                                   'La formation du bureau de jugement de '
+                                                                   'départage est composée de deux '
+                                                                   'conseillers prud’hommes employeurs et de '
+                                                                   'deux conseillers prud’hommes salariés, '
+                                                                   'et présidée par un magistrat '
+                                                                   'professionnel désigné par le TJ',
+                                                                   'Toutes les juridictions civiles imposent '
+                                                                   'la representation par avocat.'],
+                                                       'answer': ['Le bureau de conciliation et '
+                                                                  'd’orientation peut renvoyer les parties, '
+                                                                  'si elles le demandent ou si la nature du '
+                                                                  'litige le justifie, devant la formation '
+                                                                  'du bureau de jugement de départage',
+                                                                  'La formation du bureau de jugement de '
+                                                                  'départage est composée de deux '
+                                                                  'conseillers prud’hommes employeurs et de '
+                                                                  'deux conseillers prud’hommes salariés, et '
+                                                                  'présidée par un magistrat professionnel '
+                                                                  'désigné par le TJ'],
+                                                       'explanation': "Le bloc source n'est pas annoté : le "
+                                                                      'corrigé est reconstitué à partir des '
+                                                                      'deux supports de cours de procédure '
+                                                                      'civile; les formulations incertaines '
+                                                                      'ne sont pas présentées comme règle '
+                                                                      'générale. Les règles de compétence, '
+                                                                      'de représentation et de procédure '
+                                                                      'dépendent de la juridiction et de la '
+                                                                      'matière; les anciennes dénominations '
+                                                                      'sont conservées uniquement dans '
+                                                                      "l'intitulé historique. Réponse "
+                                                                      'retenue : "Le bureau de conciliation '
+                                                                      'et d’orientation peut renvoyer les '
+                                                                      'parties, si elles le demandent ou si '
+                                                                      'la nature du litige le justifie, '
+                                                                      'devant la formation du bureau de '
+                                                                      'jugement de départage" ; "La '
+                                                                      'formation du bureau de jugement de '
+                                                                      'départage est composée de deux '
+                                                                      'conseillers prud’hommes employeurs et '
+                                                                      'de deux conseillers prud’hommes '
+                                                                      'salariés, et présidée par un '
+                                                                      'magistrat professionnel désigné par '
+                                                                      'le TJ". Le TGI a été remplacé par le '
+                                                                      'tribunal judiciaire en 2020; les '
+                                                                      'éléments historiques sont conservés '
+                                                                      'comme annale et ne décrivent pas '
+                                                                      'nécessairement la règle actuelle. '
+                                                                      'Depuis le décret du 18 juillet 2025, '
+                                                                      "l'instruction conventionnelle "
+                                                                      'constitue le principe; à défaut '
+                                                                      "d'accord, le JME organise "
+                                                                      "l'instruction et tranche les "
+                                                                      'incidents dans les limites de ses '
+                                                                      'compétences.'}],
+ 'Cour d’appel et voies de recours': [{'question': 'Annales 2019-2020 - Dans la procédure ordinaire devant '
+                                                   'la cour d’appel',
+                                       'options': ['L’appelant doit préciser dans la déclaration d’appel les '
+                                                   'chefs du jugement expressément critiqués auxquels '
+                                                   'l’appel est limité',
+                                                   'L’appelant dispose d’un délai de 2 mois pour conclure à '
+                                                   'compter de la déclaration d’appel à peine de caducité',
+                                                   'L’intimé doit déposer ses conclusions et le cas échéant '
+                                                   'former appel incident, dans le délai de 3 mois à compter '
+                                                   'de la notification des écritures adverses',
+                                                   'Les conclusions des parties peuvent être notifiées aux '
+                                                   'avocats après le délai de leur remise au greffe de la '
+                                                   'cour'],
+                                       'answer': ['L’appelant doit préciser dans la déclaration d’appel les '
+                                                  'chefs du jugement expressément critiqués auxquels l’appel '
+                                                  'est limité'],
+                                       'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                      'reconstitué à partir des deux supports de cours de '
+                                                      'procédure civile; les formulations incertaines ne '
+                                                      'sont pas présentées comme règle générale. Les délais '
+                                                      'et pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : '
+                                                      '"L’appelant doit préciser dans la déclaration d’appel '
+                                                      'les chefs du jugement expressément critiqués auxquels '
+                                                      'l’appel est limité". Les délais et règles anciennes '
+                                                      'sont à lire à la lumière du CPC en vigueur; '
+                                                      "notamment, l'exécution provisoire de droit est "
+                                                      'devenue le principe pour les décisions de première '
+                                                      'instance à compter de 2020.'},
+                                      {'question': 'Annales 2019-2020 - Devant la Cour d’appel, le '
+                                                   'conseiller de la mise en état',
+                                       'options': ['A exactement les mêmes pouvoirs que le juge de la mise '
+                                                   'en état',
+                                                   'A compétence exclusive pour prononcer la caducité de '
+                                                   'l’appel ou déclarer l’appel irrecevable',
+                                                   'Rend ayant autorité de la chose jugée au principal '
+                                                   'lorsqu’elles statuent sur l’irrecevabilité ou la '
+                                                   'caducité de l’appel',
+                                                   'Rend des décisions qui ne sont susceptibles d’aucun '
+                                                   'recours'],
+                                       'answer': ['A compétence exclusive pour prononcer la caducité de '
+                                                  'l’appel ou déclarer l’appel irrecevable',
+                                                  'Rend ayant autorité de la chose jugée au principal '
+                                                  'lorsqu’elles statuent sur l’irrecevabilité ou la caducité '
+                                                  'de l’appel'],
+                                       'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                      'reconstitué à partir des deux supports de cours de '
+                                                      'procédure civile; les formulations incertaines ne '
+                                                      'sont pas présentées comme règle générale. Les délais '
+                                                      'et pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : "A '
+                                                      'compétence exclusive pour prononcer la caducité de '
+                                                      'l’appel ou déclarer l’appel irrecevable" ; "Rend '
+                                                      'ayant autorité de la chose jugée au principal '
+                                                      'lorsqu’elles statuent sur l’irrecevabilité ou la '
+                                                      'caducité de l’appel". Depuis le décret du 18 juillet '
+                                                      "2025, l'instruction conventionnelle constitue le "
+                                                      "principe; à défaut d'accord, le JME organise "
+                                                      "l'instruction et tranche les incidents dans les "
+                                                      'limites de ses compétences.'},
+                                      {'question': 'Annales 2023-2024 Session 1 - Dans la procédure '
+                                                   'ordinaire devant la cour d’appel',
+                                       'options': ['La déclaration d’appel a pour conséquence de saisir la '
+                                                   'cour d’appel de l’ensemble des chefs du jugement, sauf '
+                                                   'indication contraire limitant les chefs critiqués',
+                                                   'L’intimé doit déposer ses conclusions et le cas échéant '
+                                                   'former appel incident, dans le délai de 1 mois à compter '
+                                                   'de la notification des écritures adverses',
+                                                   'Les moyens tendant à l’irrecevabilité de l’appel doivent '
+                                                   'être soulevés simultanément',
+                                                   'Les premières conclusions des parties doivent présenter '
+                                                   'l’ensemble de leurs prétentions sur le fond'],
+                                       'answer': ['Les moyens tendant à l’irrecevabilité de l’appel doivent '
+                                                  'être soulevés simultanément',
+                                                  'Les premières conclusions des parties doivent présenter '
+                                                  'l’ensemble de leurs prétentions sur le fond'],
+                                       'explanation': 'Les annotations positives (+1/+2) du sujet 2023-2024 '
+                                                      'servent de corrigé de départ; elles sont rapprochées '
+                                                      'des fiches de cours actualisées. Les délais et '
+                                                      'pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : '
+                                                      '"Les moyens tendant à l’irrecevabilité de l’appel '
+                                                      'doivent être soulevés simultanément" ; "Les premières '
+                                                      'conclusions des parties doivent présenter l’ensemble '
+                                                      'de leurs prétentions sur le fond". Les délais et '
+                                                      'règles anciennes sont à lire à la lumière du CPC en '
+                                                      "vigueur; notamment, l'exécution provisoire de droit "
+                                                      'est devenue le principe pour les décisions de '
+                                                      'première instance à compter de 2020.'},
+                                      {'question': 'Annales 2023-2024 Session 1 - Dans la procédure '
+                                                   'ordinaire devant la cour d’appel, le conseiller de la '
+                                                   'mise en état - propositions 1 a 4 (QCM 1/2)',
+                                       'options': ['Exerce des pouvoirs en matière d’exécution provisoire',
+                                                   'A compétence exclusive pour statuer sur les demandes '
+                                                   'nouvelles en appel',
+                                                   'A compétence exclusive pour prononcer la caducité de '
+                                                   'l’appel',
+                                                   'Est saisi par des conclusions qui lui sont spécialement '
+                                                   'adressées'],
+                                       'answer': ['Exerce des pouvoirs en matière d’exécution provisoire',
+                                                  'A compétence exclusive pour prononcer la caducité de '
+                                                  'l’appel',
+                                                  'Est saisi par des conclusions qui lui sont spécialement '
+                                                  'adressées'],
+                                       'explanation': 'Les annotations positives (+1/+2) du sujet 2023-2024 '
+                                                      'servent de corrigé de départ; elles sont rapprochées '
+                                                      'des fiches de cours actualisées. Les délais et '
+                                                      'pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : '
+                                                      '"Exerce des pouvoirs en matière d’exécution '
+                                                      'provisoire" ; "A compétence exclusive pour prononcer '
+                                                      'la caducité de l’appel" ; "Est saisi par des '
+                                                      'conclusions qui lui sont spécialement adressées". Les '
+                                                      'délais et règles anciennes sont à lire à la lumière '
+                                                      "du CPC en vigueur; notamment, l'exécution provisoire "
+                                                      'de droit est devenue le principe pour les décisions '
+                                                      "de première instance à compter de 2020. L'arrêt de "
+                                                      "l'exécution provisoire de droit suppose les "
+                                                      "conditions cumulatives prévues par l'article 514-3 "
+                                                      'CPC; le seul appel ou le seul risque excessif ne '
+                                                      'suffit pas. Depuis le décret du 18 juillet 2025, '
+                                                      "l'instruction conventionnelle constitue le principe; "
+                                                      "à défaut d'accord, le JME organise l'instruction et "
+                                                      'tranche les incidents dans les limites de ses '
+                                                      'compétences.'},
+                                      {'question': 'Annales 2023-2024 Session 1 - Dans la procédure '
+                                                   'ordinaire devant la cour d’appel, le conseiller de la '
+                                                   'mise en état - propositions 5 a 5 (QCM 2/2)',
+                                       'options': ['Rend des décisions qui peuvent toujours être déférées '
+                                                   'par requête à la cour dans un délai de 15 jours',
+                                                   "Aucune proposition originale de ce groupe n'est exacte.",
+                                                   "L'appel est toujours suspensif de l'execution "
+                                                   'provisoire.',
+                                                   "Les delais d'appel sont identiques dans toutes les "
+                                                   'procedures.'],
+                                       'answer': ["Aucune proposition originale de ce groupe n'est exacte."],
+                                       'explanation': 'Les annotations positives (+1/+2) du sujet 2023-2024 '
+                                                      'servent de corrigé de départ; elles sont rapprochées '
+                                                      'des fiches de cours actualisées. Les délais et '
+                                                      'pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : '
+                                                      '"Aucune proposition originale de ce groupe n\'est '
+                                                      'exacte.". Les délais et règles anciennes sont à lire '
+                                                      'à la lumière du CPC en vigueur; notamment, '
+                                                      "l'exécution provisoire de droit est devenue le "
+                                                      'principe pour les décisions de première instance à '
+                                                      "compter de 2020. L'arrêt de l'exécution provisoire de "
+                                                      'droit suppose les conditions cumulatives prévues par '
+                                                      "l'article 514-3 CPC; le seul appel ou le seul risque "
+                                                      'excessif ne suffit pas. Depuis le décret du 18 '
+                                                      "juillet 2025, l'instruction conventionnelle constitue "
+                                                      "le principe; à défaut d'accord, le JME organise "
+                                                      "l'instruction et tranche les incidents dans les "
+                                                      'limites de ses compétences.'},
+                                      {'question': 'Annales de synthèse - Dans la procédure ordinaire '
+                                                   'devant la cour d’appel - propositions 1 a 4 (QCM 1/3)',
+                                       'options': ['N’est plus applicable aux appels interjetés contre les '
+                                                   'décisions du conseil de prud’hommes depuis le décret n° '
+                                                   '2016-660 du 20 mai 2016',
+                                                   'A été réformée par le décret n° 2009-1524 du 9 décembre '
+                                                   '2009 dit décret “Magendie”',
+                                                   'Est une procédure avec représentation obligatoire par un '
+                                                   'avoué',
+                                                   'L’appelant doit préciser dans la déclaration d’appel les '
+                                                   'chefs du jugement expressément critiqués auxquels '
+                                                   'l’appel est limité'],
+                                       'answer': ['A été réformée par le décret n° 2009-1524 du 9 décembre '
+                                                  '2009 dit décret “Magendie”',
+                                                  'L’appelant doit préciser dans la déclaration d’appel les '
+                                                  'chefs du jugement expressément critiqués auxquels l’appel '
+                                                  'est limité'],
+                                       'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                      'reconstitué à partir des deux supports de cours de '
+                                                      'procédure civile; les formulations incertaines ne '
+                                                      'sont pas présentées comme règle générale. Les délais '
+                                                      'et pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : "A '
+                                                      'été réformée par le décret n° 2009-1524 du 9 décembre '
+                                                      '2009 dit décret “Magendie”" ; "L’appelant doit '
+                                                      'préciser dans la déclaration d’appel les chefs du '
+                                                      'jugement expressément critiqués auxquels l’appel est '
+                                                      'limité". Les délais et règles anciennes sont à lire à '
+                                                      "la lumière du CPC en vigueur; notamment, l'exécution "
+                                                      'provisoire de droit est devenue le principe pour les '
+                                                      'décisions de première instance à compter de 2020. La '
+                                                      "profession d'avoué a été supprimée en 2012; les "
+                                                      'règles actuelles de représentation en appel ne '
+                                                      'reprennent pas cette ancienne dénomination.'},
+                                      {'question': 'Annales de synthèse - Dans la procédure ordinaire '
+                                                   'devant la cour d’appel - propositions 5 a 8 (QCM 2/3)',
+                                       'options': ['L’appelant dispose d’un délai de 3 mois pour conclure à '
+                                                   'compter de la déclaration d’appel à peine de caducité',
+                                                   'L’intimé doit déposer ses conclusions et le cas échéant '
+                                                   'former appel incident, dans le délai de 3 mois à compter '
+                                                   'de la notification des écritures adverses',
+                                                   'Les conclusions des parties peuvent être notifiées aux '
+                                                   'avocats après le délai de leur remise au greffe de la '
+                                                   'cour',
+                                                   'Les conclusions des parties doivent être qualificatives '
+                                                   'et récapitulatives'],
+                                       'answer': ['L’appelant dispose d’un délai de 3 mois pour conclure à '
+                                                  'compter de la déclaration d’appel à peine de caducité',
+                                                  'L’intimé doit déposer ses conclusions et le cas échéant '
+                                                  'former appel incident, dans le délai de 3 mois à compter '
+                                                  'de la notification des écritures adverses',
+                                                  'Les conclusions des parties doivent être qualificatives '
+                                                  'et récapitulatives'],
+                                       'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                      'reconstitué à partir des deux supports de cours de '
+                                                      'procédure civile; les formulations incertaines ne '
+                                                      'sont pas présentées comme règle générale. Les délais '
+                                                      'et pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : '
+                                                      '"L’appelant dispose d’un délai de 3 mois pour '
+                                                      'conclure à compter de la déclaration d’appel à peine '
+                                                      'de caducité" ; "L’intimé doit déposer ses conclusions '
+                                                      'et le cas échéant former appel incident, dans le '
+                                                      'délai de 3 mois à compter de la notification des '
+                                                      'écritures adverses" ; "Les conclusions des parties '
+                                                      'doivent être qualificatives et récapitulatives". Les '
+                                                      'délais et règles anciennes sont à lire à la lumière '
+                                                      "du CPC en vigueur; notamment, l'exécution provisoire "
+                                                      'de droit est devenue le principe pour les décisions '
+                                                      'de première instance à compter de 2020. La profession '
+                                                      "d'avoué a été supprimée en 2012; les règles actuelles "
+                                                      'de représentation en appel ne reprennent pas cette '
+                                                      'ancienne dénomination.'},
+                                      {'question': 'Annales de synthèse - Dans la procédure ordinaire '
+                                                   'devant la cour d’appel - propositions 9 a 9 (QCM 3/3)',
+                                       'options': ['Les premières conclusions des parties doivent présenter '
+                                                   'l’ensemble de leurs prétentions sur le fond',
+                                                   "L'appel est toujours suspensif de l'execution "
+                                                   'provisoire.',
+                                                   "Les delais d'appel sont identiques dans toutes les "
+                                                   'procedures.',
+                                                   'Le conseiller de la mise en etat ne peut connaitre '
+                                                   "d'aucun incident."],
+                                       'answer': ['Les premières conclusions des parties doivent présenter '
+                                                  'l’ensemble de leurs prétentions sur le fond'],
+                                       'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                      'reconstitué à partir des deux supports de cours de '
+                                                      'procédure civile; les formulations incertaines ne '
+                                                      'sont pas présentées comme règle générale. Les délais '
+                                                      'et pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : '
+                                                      '"Les premières conclusions des parties doivent '
+                                                      'présenter l’ensemble de leurs prétentions sur le '
+                                                      'fond". Les délais et règles anciennes sont à lire à '
+                                                      "la lumière du CPC en vigueur; notamment, l'exécution "
+                                                      'provisoire de droit est devenue le principe pour les '
+                                                      'décisions de première instance à compter de 2020. La '
+                                                      "profession d'avoué a été supprimée en 2012; les "
+                                                      'règles actuelles de représentation en appel ne '
+                                                      'reprennent pas cette ancienne dénomination.'},
+                                      {'question': 'Annales de synthèse - Les conclusions des parties - '
+                                                   'propositions 1 a 4 (QCM 1/2)',
+                                       'options': ['Sont un document écrit rédigé et signé par un avocat',
+                                                   'Doivent comporter un exposé des faits et de la '
+                                                   'procédure, une discussion des prétentions et des moyens '
+                                                   'ainsi qu’un dispositif récapitulant les prétentions',
+                                                   'Doivent être qualificatives et récapitulatives',
+                                                   'Peuvent être remplacées par des déclarations à '
+                                                   'l’audience devant les juridictions de droit commun'],
+                                       'answer': ['Doivent comporter un exposé des faits et de la procédure, '
+                                                  'une discussion des prétentions et des moyens ainsi qu’un '
+                                                  'dispositif récapitulant les prétentions',
+                                                  'Doivent être qualificatives et récapitulatives'],
+                                       'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                      'reconstitué à partir des deux supports de cours de '
+                                                      'procédure civile; les formulations incertaines ne '
+                                                      'sont pas présentées comme règle générale. Les délais '
+                                                      'et pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : '
+                                                      '"Doivent comporter un exposé des faits et de la '
+                                                      'procédure, une discussion des prétentions et des '
+                                                      'moyens ainsi qu’un dispositif récapitulant les '
+                                                      'prétentions" ; "Doivent être qualificatives et '
+                                                      'récapitulatives".'},
+                                      {'question': 'Annales de synthèse - Les conclusions des parties - '
+                                                   'propositions 5 a 5 (QCM 2/2)',
+                                       'options': ['Ont une valeur autonome dans les procédures orales '
+                                                   'classiques',
+                                                   "L'appel est toujours suspensif de l'execution "
+                                                   'provisoire.',
+                                                   "Les delais d'appel sont identiques dans toutes les "
+                                                   'procedures.',
+                                                   'Le conseiller de la mise en etat ne peut connaitre '
+                                                   "d'aucun incident."],
+                                       'answer': ['Ont une valeur autonome dans les procédures orales '
+                                                  'classiques'],
+                                       'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                      'reconstitué à partir des deux supports de cours de '
+                                                      'procédure civile; les formulations incertaines ne '
+                                                      'sont pas présentées comme règle générale. Les délais '
+                                                      'et pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : '
+                                                      '"Ont une valeur autonome dans les procédures orales '
+                                                      'classiques".'},
+                                      {'question': 'Annales de synthèse - Le conseiller de la mise en '
+                                                   'état - propositions 1 a 4 (QCM 1/2)',
+                                       'options': ['A exactement les mêmes pouvoirs que le juge de la mise '
+                                                   'en état',
+                                                   'A compétence exclusive pour prononcer la caducité de '
+                                                   'l’appel ou déclarer l’appel irrecevable',
+                                                   'Rend ayant autorité de la chose jugée au principal '
+                                                   'lorsqu’elles statuent sur l’irrecevabilité ou la '
+                                                   'caducité de l’appel',
+                                                   'Rend des décisions qui ne sont susceptibles d’aucun '
+                                                   'recours'],
+                                       'answer': ['A compétence exclusive pour prononcer la caducité de '
+                                                  'l’appel ou déclarer l’appel irrecevable',
+                                                  'Rend ayant autorité de la chose jugée au principal '
+                                                  'lorsqu’elles statuent sur l’irrecevabilité ou la caducité '
+                                                  'de l’appel'],
+                                       'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                      'reconstitué à partir des deux supports de cours de '
+                                                      'procédure civile; les formulations incertaines ne '
+                                                      'sont pas présentées comme règle générale. Les délais '
+                                                      'et pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : "A '
+                                                      'compétence exclusive pour prononcer la caducité de '
+                                                      'l’appel ou déclarer l’appel irrecevable" ; "Rend '
+                                                      'ayant autorité de la chose jugée au principal '
+                                                      'lorsqu’elles statuent sur l’irrecevabilité ou la '
+                                                      'caducité de l’appel". Les délais et règles anciennes '
+                                                      'sont à lire à la lumière du CPC en vigueur; '
+                                                      "notamment, l'exécution provisoire de droit est "
+                                                      'devenue le principe pour les décisions de première '
+                                                      "instance à compter de 2020. L'arrêt de l'exécution "
+                                                      'provisoire de droit suppose les conditions '
+                                                      "cumulatives prévues par l'article 514-3 CPC; le seul "
+                                                      'appel ou le seul risque excessif ne suffit pas. '
+                                                      "Depuis le décret du 18 juillet 2025, l'instruction "
+                                                      'conventionnelle constitue le principe; à défaut '
+                                                      "d'accord, le JME organise l'instruction et tranche "
+                                                      'les incidents dans les limites de ses compétences.'},
+                                      {'question': 'Annales de synthèse - Le conseiller de la mise en '
+                                                   'état - propositions 5 a 7 (QCM 2/2)',
+                                       'options': ['Rend des décisions qui peuvent être déférées par requête '
+                                                   'à la cour lorsqu’elles statuent sur l’irrecevabilité ou '
+                                                   'la caducité de l’appel',
+                                                   'Exerce des pouvoirs en matière d’exécution provisoire',
+                                                   'Est saisi par des conclusions qui lui sont spécialement '
+                                                   'adressées',
+                                                   "L'appel est toujours suspensif de l'execution "
+                                                   'provisoire.'],
+                                       'answer': ['Rend des décisions qui peuvent être déférées par requête '
+                                                  'à la cour lorsqu’elles statuent sur l’irrecevabilité ou '
+                                                  'la caducité de l’appel',
+                                                  'Exerce des pouvoirs en matière d’exécution provisoire',
+                                                  'Est saisi par des conclusions qui lui sont spécialement '
+                                                  'adressées'],
+                                       'explanation': "Le bloc source n'est pas annoté : le corrigé est "
+                                                      'reconstitué à partir des deux supports de cours de '
+                                                      'procédure civile; les formulations incertaines ne '
+                                                      'sont pas présentées comme règle générale. Les délais '
+                                                      'et pouvoirs en appel dépendent du régime procédural '
+                                                      'applicable; les conclusions déterminent les '
+                                                      'prétentions soumises à la cour. Réponse retenue : '
+                                                      '"Rend des décisions qui peuvent être déférées par '
+                                                      'requête à la cour lorsqu’elles statuent sur '
+                                                      'l’irrecevabilité ou la caducité de l’appel" ; "Exerce '
+                                                      'des pouvoirs en matière d’exécution provisoire" ; '
+                                                      '"Est saisi par des conclusions qui lui sont '
+                                                      'spécialement adressées". Les délais et règles '
+                                                      'anciennes sont à lire à la lumière du CPC en vigueur; '
+                                                      "notamment, l'exécution provisoire de droit est "
+                                                      'devenue le principe pour les décisions de première '
+                                                      "instance à compter de 2020. L'arrêt de l'exécution "
+                                                      'provisoire de droit suppose les conditions '
+                                                      "cumulatives prévues par l'article 514-3 CPC; le seul "
+                                                      'appel ou le seul risque excessif ne suffit pas. '
+                                                      "Depuis le décret du 18 juillet 2025, l'instruction "
+                                                      'conventionnelle constitue le principe; à défaut '
+                                                      "d'accord, le JME organise l'instruction et tranche "
+                                                      'les incidents dans les limites de ses compétences.'}],
+ 'Référé, requête et procédures accélérées': [{'question': 'Annales 2019-2020 - La procédure sur requête',
+                                               'options': ['Est réservée au cas où le requérant est fondé à '
+                                                           'ne pas appeler de partie adverse',
+                                                           'Est ouverte lorsque la loi le permet ou la '
+                                                           'nécessité le commande',
+                                                           'Est une procédure contradictoire',
+                                                           'Aboutit au prononcé d’une ordonnance sur requête '
+                                                           'qui a autorité de la chose jugée'],
+                                               'answer': ['Est réservée au cas où le requérant est fondé à '
+                                                          'ne pas appeler de partie adverse',
+                                                          'Est ouverte lorsque la loi le permet ou la '
+                                                          'nécessité le commande'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est réservée '
+                                                              'au cas où le requérant est fondé à ne pas '
+                                                              'appeler de partie adverse" ; "Est ouverte '
+                                                              'lorsque la loi le permet ou la nécessité le '
+                                                              'commande".'},
+                                              {'question': 'Annales 2019-2020 - La procédure gracieuse '
+                                                           'devant le tribunal de grande instance',
+                                               'options': ['Intervient lorsque le contrôle du juge est rendu '
+                                                           'nécessaire par la nature de l’affaire ou la '
+                                                           'qualité du requérant',
+                                                           'Est introduite par voie d’assignation',
+                                                           'Repose sur un débat contradictoire',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.'],
+                                               'answer': ['Intervient lorsque le contrôle du juge est rendu '
+                                                          'nécessaire par la nature de l’affaire ou la '
+                                                          'qualité du requérant'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Intervient '
+                                                              'lorsque le contrôle du juge est rendu '
+                                                              'nécessaire par la nature de l’affaire ou la '
+                                                              'qualité du requérant". Le TGI a été remplacé '
+                                                              'par le tribunal judiciaire en 2020; les '
+                                                              'éléments historiques sont conservés comme '
+                                                              'annale et ne décrivent pas nécessairement la '
+                                                              'règle actuelle.'},
+                                              {'question': 'Annales 2019-2020 - Le juge des référés - '
+                                                           'propositions 1 a 4 (QCM 1/2)',
+                                               'options': ['A été créé par le Code de procédure civile de '
+                                                           '1975',
+                                                           'Est en principe le président du tribunal',
+                                                           'Prend, en cas d’urgence, des mesures qui ne se '
+                                                           'heurtent à aucune contestation sérieuse',
+                                                           'Peut statuer directement sur le fond de '
+                                                           'l’affaire'],
+                                               'answer': ['Est en principe le président du tribunal',
+                                                          'Prend, en cas d’urgence, des mesures qui ne se '
+                                                          'heurtent à aucune contestation sérieuse'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est en '
+                                                              'principe le président du tribunal" ; "Prend, '
+                                                              'en cas d’urgence, des mesures qui ne se '
+                                                              'heurtent à aucune contestation sérieuse".'},
+                                              {'question': 'Annales 2019-2020 - Le juge des référés - '
+                                                           'propositions 5 a 5 (QCM 2/2)',
+                                               'options': ['Doit vérifier le caractère non sérieusement '
+                                                           'contestable de l’obligation quand il alloue une '
+                                                           'provision',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.',
+                                                           'La procedure sur requete est toujours '
+                                                           'contradictoire.',
+                                                           'La procedure gracieuse suppose toujours un '
+                                                           'litige entre parties.'],
+                                               'answer': ['Doit vérifier le caractère non sérieusement '
+                                                          'contestable de l’obligation quand il alloue une '
+                                                          'provision'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Doit '
+                                                              'vérifier le caractère non sérieusement '
+                                                              'contestable de l’obligation quand il alloue '
+                                                              'une provision".'},
+                                              {'question': 'Annales 2019-2020 - La procédure de référé - '
+                                                           'propositions 1 a 4 (QCM 1/2)',
+                                               'options': ['Est contradictoire',
+                                                           'N’est pas une procédure avec représentation '
+                                                           'obligatoire par avocat',
+                                                           'Est orale',
+                                                           'Se termine par une ordonnance ayant autorité de '
+                                                           'la chose jugée au principal'],
+                                               'answer': ['Est contradictoire',
+                                                          'N’est pas une procédure avec représentation '
+                                                          'obligatoire par avocat',
+                                                          'Est orale'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est '
+                                                              'contradictoire" ; "N’est pas une procédure '
+                                                              'avec représentation obligatoire par avocat" ; '
+                                                              '"Est orale".'},
+                                              {'question': 'Annales 2019-2020 - La procédure de référé - '
+                                                           'propositions 5 a 5 (QCM 2/2)',
+                                               'options': ['Peut être remplacée par une procédure “en la '
+                                                           'forme des référés”',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.',
+                                                           'La procedure sur requete est toujours '
+                                                           'contradictoire.',
+                                                           'La procedure gracieuse suppose toujours un '
+                                                           'litige entre parties.'],
+                                               'answer': ['Peut être remplacée par une procédure “en la '
+                                                          'forme des référés”'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Peut être '
+                                                              'remplacée par une procédure “en la forme des '
+                                                              'référés”".'},
+                                              {'question': 'Annales 2023-2024 Session 1 - Le juge des '
+                                                           'référés',
+                                               'options': ['Est compétent dans le strict cadre de la '
+                                                           'compétence d’attribution de la juridiction dont '
+                                                           'il est l’émanation',
+                                                           'Prend en cas d’urgence des mesures qui ne se '
+                                                           'heurtent à aucune contestation sérieuse',
+                                                           'Peut prescrire les mesures qui s’imposent pour '
+                                                           'faire cesser un trouble manifestement illicite '
+                                                           'sauf en cas de contestation sérieuse',
+                                                           'Peut allouer une provision qui donnera lieu à '
+                                                           'consignation'],
+                                               'answer': ['Est compétent dans le strict cadre de la '
+                                                          'compétence d’attribution de la juridiction dont '
+                                                          'il est l’émanation',
+                                                          'Prend en cas d’urgence des mesures qui ne se '
+                                                          'heurtent à aucune contestation sérieuse'],
+                                               'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                              '2023-2024 servent de corrigé de départ; elles '
+                                                              'sont rapprochées des fiches de cours '
+                                                              'actualisées. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est '
+                                                              'compétent dans le strict cadre de la '
+                                                              'compétence d’attribution de la juridiction '
+                                                              'dont il est l’émanation" ; "Prend en cas '
+                                                              'd’urgence des mesures qui ne se heurtent à '
+                                                              'aucune contestation sérieuse".'},
+                                              {'question': 'Annales 2023-2024 Session 1 - La procédure de '
+                                                           'référé',
+                                               'options': ['Est non contradictoire',
+                                                           'Peut être introduite nonobstant l’existence d’un '
+                                                           'préliminaire légal de conciliation',
+                                                           'Suppose obligatoirement la représentation par '
+                                                           'avocat',
+                                                           'Aboutit à une ordonnance ayant autorité de la '
+                                                           'chose jugée au provisoire'],
+                                               'answer': ['Peut être introduite nonobstant l’existence d’un '
+                                                          'préliminaire légal de conciliation',
+                                                          'Aboutit à une ordonnance ayant autorité de la '
+                                                          'chose jugée au provisoire'],
+                                               'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                              '2023-2024 servent de corrigé de départ; elles '
+                                                              'sont rapprochées des fiches de cours '
+                                                              'actualisées. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Peut être '
+                                                              'introduite nonobstant l’existence d’un '
+                                                              'préliminaire légal de conciliation" ; '
+                                                              '"Aboutit à une ordonnance ayant autorité de '
+                                                              'la chose jugée au provisoire".'},
+                                              {'question': 'Annales 2023-2024 Session 1 - L’ordonnance de '
+                                                           'référé - propositions 1 a 4 (QCM 1/2)',
+                                               'options': ['A autorité de la chose jugée au principal',
+                                                           'A un caractère provisoire',
+                                                           'Est exécutoire de droit à titre provisoire',
+                                                           'Peut toujours être modifiée ou rapportée par le '
+                                                           'juge qui l’a rendue'],
+                                               'answer': ['A un caractère provisoire',
+                                                          'Est exécutoire de droit à titre provisoire'],
+                                               'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                              '2023-2024 servent de corrigé de départ; elles '
+                                                              'sont rapprochées des fiches de cours '
+                                                              'actualisées. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "A un '
+                                                              'caractère provisoire" ; "Est exécutoire de '
+                                                              'droit à titre provisoire". Les délais et '
+                                                              'règles anciennes sont à lire à la lumière du '
+                                                              "CPC en vigueur; notamment, l'exécution "
+                                                              'provisoire de droit est devenue le principe '
+                                                              'pour les décisions de première instance à '
+                                                              'compter de 2020.'},
+                                              {'question': 'Annales 2023-2024 Session 1 - L’ordonnance de '
+                                                           'référé - propositions 5 a 5 (QCM 2/2)',
+                                               'options': ['Peut faire l’objet d’un appel dans un délai de '
+                                                           '15 jours de sa notification',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.',
+                                                           'La procedure sur requete est toujours '
+                                                           'contradictoire.',
+                                                           'La procedure gracieuse suppose toujours un '
+                                                           'litige entre parties.'],
+                                               'answer': ['Peut faire l’objet d’un appel dans un délai de 15 '
+                                                          'jours de sa notification'],
+                                               'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                              '2023-2024 servent de corrigé de départ; elles '
+                                                              'sont rapprochées des fiches de cours '
+                                                              'actualisées. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Peut faire '
+                                                              'l’objet d’un appel dans un délai de 15 jours '
+                                                              'de sa notification". Les délais et règles '
+                                                              'anciennes sont à lire à la lumière du CPC en '
+                                                              "vigueur; notamment, l'exécution provisoire de "
+                                                              'droit est devenue le principe pour les '
+                                                              'décisions de première instance à compter de '
+                                                              '2020.'},
+                                              {'question': 'Annales 2023-2024 Session 1 - La procédure à '
+                                                           'jour fixe devant le tribunal judiciaire',
+                                               'options': ['Est une procédure qui aboutit à une décision '
+                                                           'provisoire',
+                                                           'Suppose de démontrer l’urgence',
+                                                           'Peut être directement introduite par voie '
+                                                           'd’assignation',
+                                                           'Peut être plaidée sur le champ en l’absence de '
+                                                           'conclusions du défendeur comparant ou sur de '
+                                                           'simples conclusions verbales'],
+                                               'answer': ['Suppose de démontrer l’urgence',
+                                                          'Peut être plaidée sur le champ en l’absence de '
+                                                          'conclusions du défendeur comparant ou sur de '
+                                                          'simples conclusions verbales'],
+                                               'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                              '2023-2024 servent de corrigé de départ; elles '
+                                                              'sont rapprochées des fiches de cours '
+                                                              'actualisées. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Suppose de '
+                                                              'démontrer l’urgence" ; "Peut être plaidée sur '
+                                                              'le champ en l’absence de conclusions du '
+                                                              'défendeur comparant ou sur de simples '
+                                                              'conclusions verbales".'},
+                                              {'question': 'Annales 2023-2024 Session 1 - La procédure sur '
+                                                           'requête - propositions 1 a 4 (QCM 1/2)',
+                                               'options': ['Est réservée au cas où le requérant est fondé à '
+                                                           'ne pas appeler de partie adverse',
+                                                           'Est ouverte devant toutes les juridictions',
+                                                           'Est introduite par une requête motivée présentée '
+                                                           'par un avocat ou remise ou adressée au greffe '
+                                                           'par le requérant ou par tout mandataire',
+                                                           'Aboutit au prononcé d’une ordonnance exécutoire '
+                                                           'au seul vu de la minute'],
+                                               'answer': ['Est réservée au cas où le requérant est fondé à '
+                                                          'ne pas appeler de partie adverse',
+                                                          'Est introduite par une requête motivée présentée '
+                                                          'par un avocat ou remise ou adressée au greffe par '
+                                                          'le requérant ou par tout mandataire',
+                                                          'Aboutit au prononcé d’une ordonnance exécutoire '
+                                                          'au seul vu de la minute'],
+                                               'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                              '2023-2024 servent de corrigé de départ; elles '
+                                                              'sont rapprochées des fiches de cours '
+                                                              'actualisées. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est réservée '
+                                                              'au cas où le requérant est fondé à ne pas '
+                                                              'appeler de partie adverse" ; "Est introduite '
+                                                              'par une requête motivée présentée par un '
+                                                              'avocat ou remise ou adressée au greffe par le '
+                                                              'requérant ou par tout mandataire" ; "Aboutit '
+                                                              'au prononcé d’une ordonnance exécutoire au '
+                                                              'seul vu de la minute".'},
+                                              {'question': 'Annales 2023-2024 Session 1 - La procédure sur '
+                                                           'requête - propositions 5 a 5 (QCM 2/2)',
+                                               'options': ['Aboutit au prononcé d’une ordonnance sur requête '
+                                                           'qui peut immédiatement faire l’objet d’un appel',
+                                                           "Aucune proposition originale de ce groupe n'est "
+                                                           'exacte.',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.',
+                                                           'La procedure sur requete est toujours '
+                                                           'contradictoire.'],
+                                               'answer': ["Aucune proposition originale de ce groupe n'est "
+                                                          'exacte.'],
+                                               'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                              '2023-2024 servent de corrigé de départ; elles '
+                                                              'sont rapprochées des fiches de cours '
+                                                              'actualisées. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Aucune '
+                                                              "proposition originale de ce groupe n'est "
+                                                              'exacte.".'},
+                                              {'question': 'Annales 2023-2024 Session 1 - La procédure '
+                                                           'gracieuse',
+                                               'options': ['Intervient lorsque le contrôle du juge est rendu '
+                                                           'nécessaire par la nature de l’affaire ou la '
+                                                           'qualité du requérant',
+                                                           'Est introduite par voie d’assignation',
+                                                           'Repose sur un débat contradictoire',
+                                                           'Se déroule, s’agissant de l’audience, en chambre '
+                                                           'du conseil'],
+                                               'answer': ['Intervient lorsque le contrôle du juge est rendu '
+                                                          'nécessaire par la nature de l’affaire ou la '
+                                                          'qualité du requérant',
+                                                          'Se déroule, s’agissant de l’audience, en chambre '
+                                                          'du conseil'],
+                                               'explanation': 'Les annotations positives (+1/+2) du sujet '
+                                                              '2023-2024 servent de corrigé de départ; elles '
+                                                              'sont rapprochées des fiches de cours '
+                                                              'actualisées. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Intervient '
+                                                              'lorsque le contrôle du juge est rendu '
+                                                              'nécessaire par la nature de l’affaire ou la '
+                                                              'qualité du requérant" ; "Se déroule, '
+                                                              's’agissant de l’audience, en chambre du '
+                                                              'conseil".'},
+                                              {'question': 'Annales de synthèse - Le juge des référés - '
+                                                           'propositions 1 a 4 (QCM 1/3)',
+                                               'options': ['A été créé par le Code de procédure civile de '
+                                                           '1975',
+                                                           'N’a pas le pouvoir de statuer s’il n’y a pas '
+                                                           'd’urgence',
+                                                           'Peut accorder une provision au demandeur lorsque '
+                                                           'l’existence de l’obligation n’est pas '
+                                                           'sérieusement contestable',
+                                                           'Peut, dans les matières qui relèvent de sa '
+                                                           'compétence, être le président du tribunal de '
+                                                           'commerce ou du tribunal paritaire des baux '
+                                                           'ruraux'],
+                                               'answer': ['Peut accorder une provision au demandeur lorsque '
+                                                          'l’existence de l’obligation n’est pas '
+                                                          'sérieusement contestable',
+                                                          'Peut, dans les matières qui relèvent de sa '
+                                                          'compétence, être le président du tribunal de '
+                                                          'commerce ou du tribunal paritaire des baux '
+                                                          'ruraux'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Peut '
+                                                              'accorder une provision au demandeur lorsque '
+                                                              'l’existence de l’obligation n’est pas '
+                                                              'sérieusement contestable" ; "Peut, dans les '
+                                                              'matières qui relèvent de sa compétence, être '
+                                                              'le président du tribunal de commerce ou du '
+                                                              'tribunal paritaire des baux ruraux". Réserve '
+                                                              ": l'énoncé ancien est conservé; lorsqu'une "
+                                                              'formulation ne permet pas de trancher une '
+                                                              'exception, appliquer la règle actuelle du CPC '
+                                                              "plutôt que généraliser la réponse d'annale."},
+                                              {'question': 'Annales de synthèse - Le juge des référés - '
+                                                           'propositions 5 a 8 (QCM 2/3)',
+                                               'options': ['Est en principe le président du tribunal',
+                                                           'Prend, en cas d’urgence, des mesures qui ne se '
+                                                           'heurtent à aucune contestation sérieuse',
+                                                           'Peut statuer directement sur le fond de '
+                                                           'l’affaire',
+                                                           'Est compétent dans le strict cadre de la '
+                                                           'compétence d’attribution de la juridiction dont '
+                                                           'il est l’émanation'],
+                                               'answer': ['Est en principe le président du tribunal',
+                                                          'Prend, en cas d’urgence, des mesures qui ne se '
+                                                          'heurtent à aucune contestation sérieuse',
+                                                          'Est compétent dans le strict cadre de la '
+                                                          'compétence d’attribution de la juridiction dont '
+                                                          'il est l’émanation'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est en '
+                                                              'principe le président du tribunal" ; "Prend, '
+                                                              'en cas d’urgence, des mesures qui ne se '
+                                                              'heurtent à aucune contestation sérieuse" ; '
+                                                              '"Est compétent dans le strict cadre de la '
+                                                              'compétence d’attribution de la juridiction '
+                                                              'dont il est l’émanation". Réserve : l\'énoncé '
+                                                              "ancien est conservé; lorsqu'une formulation "
+                                                              'ne permet pas de trancher une exception, '
+                                                              'appliquer la règle actuelle du CPC plutôt que '
+                                                              "généraliser la réponse d'annale."},
+                                              {'question': 'Annales de synthèse - Le juge des référés - '
+                                                           'propositions 9 a 10 (QCM 3/3)',
+                                               'options': ['Peut prescrire les mesures qui s’imposent pour '
+                                                           'faire cesser un trouble manifestement illicite '
+                                                           'sauf en cas de contestation sérieuse',
+                                                           'Peut allouer une provision qui donnera lieu à '
+                                                           'consignation',
+                                                           "Aucune proposition originale de ce groupe n'est "
+                                                           'exacte.',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.'],
+                                               'answer': ["Aucune proposition originale de ce groupe n'est "
+                                                          'exacte.'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Aucune '
+                                                              "proposition originale de ce groupe n'est "
+                                                              'exacte.". Réserve : l\'énoncé ancien est '
+                                                              "conservé; lorsqu'une formulation ne permet "
+                                                              'pas de trancher une exception, appliquer la '
+                                                              'règle actuelle du CPC plutôt que généraliser '
+                                                              "la réponse d'annale."},
+                                              {'question': 'Annales de synthèse - La procédure de '
+                                                           'référé - propositions 1 a 4 (QCM 1/3)',
+                                               'options': ['Est introduite par voie d’assignation pour une '
+                                                           'audience tenue à cet effet aux jour et heure '
+                                                           'habituels',
+                                                           'Peut sur autorisation être introduite d’heure à '
+                                                           'heure même un jour férié ou chômé',
+                                                           'Est orale',
+                                                           'Est contradictoire'],
+                                               'answer': ['Est introduite par voie d’assignation pour une '
+                                                          'audience tenue à cet effet aux jour et heure '
+                                                          'habituels',
+                                                          'Peut sur autorisation être introduite d’heure à '
+                                                          'heure même un jour férié ou chômé',
+                                                          'Est orale',
+                                                          'Est contradictoire'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est '
+                                                              'introduite par voie d’assignation pour une '
+                                                              'audience tenue à cet effet aux jour et heure '
+                                                              'habituels" ; "Peut sur autorisation être '
+                                                              'introduite d’heure à heure même un jour férié '
+                                                              'ou chômé" ; "Est orale" ; "Est '
+                                                              'contradictoire".'},
+                                              {'question': 'Annales de synthèse - La procédure de '
+                                                           'référé - propositions 5 a 8 (QCM 2/3)',
+                                               'options': ['Suppose obligatoirement la représentation par '
+                                                           'avocat',
+                                                           'Se déroule toujours devant un juge unique',
+                                                           'Se termine par une ordonnance ayant autorité de '
+                                                           'la chose jugée au principal',
+                                                           'Peut être remplacée par une procédure “accélérée '
+                                                           'au fond”'],
+                                               'answer': ['Se déroule toujours devant un juge unique'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Se déroule '
+                                                              'toujours devant un juge unique".'},
+                                              {'question': 'Annales de synthèse - La procédure de '
+                                                           'référé - propositions 9 a 9 (QCM 3/3)',
+                                               'options': ['Suppose une autorisation dans le référé d’heure '
+                                                           'à heure',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.',
+                                                           'La procedure sur requete est toujours '
+                                                           'contradictoire.',
+                                                           'La procedure gracieuse suppose toujours un '
+                                                           'litige entre parties.'],
+                                               'answer': ['Suppose une autorisation dans le référé d’heure à '
+                                                          'heure'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Suppose une '
+                                                              'autorisation dans le référé d’heure à '
+                                                              'heure".'},
+                                              {'question': 'Annales de synthèse - L’ordonnance de '
+                                                           'référé - propositions 1 a 4 (QCM 1/2)',
+                                               'options': ['A un caractère provisoire',
+                                                           'N’a pas autorité de la chose jugée au principal',
+                                                           'Peut être modifiée ou rapportées en cas de '
+                                                           'circonstances nouvelles',
+                                                           'Peut faire l’objet d’un appel dans un délai de '
+                                                           '15 jours'],
+                                               'answer': ['A un caractère provisoire',
+                                                          'N’a pas autorité de la chose jugée au principal',
+                                                          'Peut être modifiée ou rapportées en cas de '
+                                                          'circonstances nouvelles',
+                                                          'Peut faire l’objet d’un appel dans un délai de 15 '
+                                                          'jours'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "A un '
+                                                              'caractère provisoire" ; "N’a pas autorité de '
+                                                              'la chose jugée au principal" ; "Peut être '
+                                                              'modifiée ou rapportées en cas de '
+                                                              'circonstances nouvelles" ; "Peut faire '
+                                                              'l’objet d’un appel dans un délai de 15 '
+                                                              'jours". Les délais et règles anciennes sont à '
+                                                              'lire à la lumière du CPC en vigueur; '
+                                                              "notamment, l'exécution provisoire de droit "
+                                                              'est devenue le principe pour les décisions de '
+                                                              'première instance à compter de 2020.'},
+                                              {'question': 'Annales de synthèse - L’ordonnance de '
+                                                           'référé - propositions 5 a 5 (QCM 2/2)',
+                                               'options': ['Est exécutoire à titre provisoire',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.',
+                                                           'La procedure sur requete est toujours '
+                                                           'contradictoire.',
+                                                           'La procedure gracieuse suppose toujours un '
+                                                           'litige entre parties.'],
+                                               'answer': ['Est exécutoire à titre provisoire'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est '
+                                                              'exécutoire à titre provisoire". Les délais et '
+                                                              'règles anciennes sont à lire à la lumière du '
+                                                              "CPC en vigueur; notamment, l'exécution "
+                                                              'provisoire de droit est devenue le principe '
+                                                              'pour les décisions de première instance à '
+                                                              'compter de 2020.'},
+                                              {'question': 'Annales de synthèse - La procédure à jour '
+                                                           'fixe devant le tribunal judiciaire',
+                                               'options': ['Est une procédure fondée sur l’urgence',
+                                                           'Est directement introduite par voie '
+                                                           'd’assignation',
+                                                           'Peut être plaidée sur le champ en l’absence de '
+                                                           'conclusions du défendeur comparant ou sur de '
+                                                           'simples conclusions verbales',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.'],
+                                               'answer': ['Est une procédure fondée sur l’urgence',
+                                                          'Peut être plaidée sur le champ en l’absence de '
+                                                          'conclusions du défendeur comparant ou sur de '
+                                                          'simples conclusions verbales'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est une '
+                                                              'procédure fondée sur l’urgence" ; "Peut être '
+                                                              'plaidée sur le champ en l’absence de '
+                                                              'conclusions du défendeur comparant ou sur de '
+                                                              'simples conclusions verbales".'},
+                                              {'question': 'Annales de synthèse - Le juge des requêtes',
+                                               'options': ['130. n’existe pas devant toutes les juridictions '
+                                                           'judiciaires',
+                                                           '131. est saisi par une assignation',
+                                                           '132. est saisi lorsque la loi le permet ou la '
+                                                           'nécessité le commande',
+                                                           '133. prend des ordonnances qui ne peuvent plus '
+                                                           'être rétractées une fois le juge du fond saisi '
+                                                           'de l’affaire'],
+                                               'answer': ['130. n’existe pas devant toutes les juridictions '
+                                                          'judiciaires',
+                                                          '132. est saisi lorsque la loi le permet ou la '
+                                                          'nécessité le commande'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "130. '
+                                                              'n’existe pas devant toutes les juridictions '
+                                                              'judiciaires" ; "132. est saisi lorsque la loi '
+                                                              'le permet ou la nécessité le commande".'},
+                                              {'question': 'Annales de synthèse - La procédure sur '
+                                                           'requête - propositions 1 a 4 (QCM 1/3)',
+                                               'options': ['Est introduite par voie présentation volontaire '
+                                                           'devant le juge',
+                                                           'Est introduite par voie d’assignation',
+                                                           'Est contradictoire',
+                                                           'Est ouverte lorsque la loi le permet ou la '
+                                                           'nécessité le commande'],
+                                               'answer': ['Est ouverte lorsque la loi le permet ou la '
+                                                          'nécessité le commande'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est ouverte '
+                                                              'lorsque la loi le permet ou la nécessité le '
+                                                              'commande".'},
+                                              {'question': 'Annales de synthèse - La procédure sur '
+                                                           'requête - propositions 5 a 8 (QCM 2/3)',
+                                               'options': ['Aboutit au prononcé d’une ordonnance ayant un '
+                                                           'caractère provisoire',
+                                                           'Aboutit au prononcé d’une ordonnance susceptible '
+                                                           'de rétractation à la demande de tout intéressé',
+                                                           'Aboutit au prononcé d’une ordonnance sur requête '
+                                                           'qui a autorité de la chose jugée',
+                                                           'Aboutit au prononcé d’une ordonnance qui n’a pas '
+                                                           'autorité de la chose jugée au principal'],
+                                               'answer': ['Aboutit au prononcé d’une ordonnance ayant un '
+                                                          'caractère provisoire',
+                                                          'Aboutit au prononcé d’une ordonnance susceptible '
+                                                          'de rétractation à la demande de tout intéressé',
+                                                          'Aboutit au prononcé d’une ordonnance qui n’a pas '
+                                                          'autorité de la chose jugée au principal'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Aboutit au '
+                                                              'prononcé d’une ordonnance ayant un caractère '
+                                                              'provisoire" ; "Aboutit au prononcé d’une '
+                                                              'ordonnance susceptible de rétractation à la '
+                                                              'demande de tout intéressé" ; "Aboutit au '
+                                                              'prononcé d’une ordonnance qui n’a pas '
+                                                              'autorité de la chose jugée au principal".'},
+                                              {'question': 'Annales de synthèse - La procédure sur '
+                                                           'requête - propositions 9 a 9 (QCM 3/3)',
+                                               'options': ['Est réservée au cas où le requérant est fondé à '
+                                                           'ne pas appeler de partie adverse',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.',
+                                                           'La procedure sur requete est toujours '
+                                                           'contradictoire.',
+                                                           'La procedure gracieuse suppose toujours un '
+                                                           'litige entre parties.'],
+                                               'answer': ['Est réservée au cas où le requérant est fondé à '
+                                                          'ne pas appeler de partie adverse'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Est réservée '
+                                                              'au cas où le requérant est fondé à ne pas '
+                                                              'appeler de partie adverse".'},
+                                              {'question': 'Annales de synthèse - La procédure en '
+                                                           'matière gracieuse - propositions 1 a 4 (QCM 1/2)',
+                                               'options': ['Se caractérise par l’absence de litige',
+                                                           'Obéit à l’ensemble des principes directeurs du '
+                                                           'procès civil',
+                                                           'Est publique',
+                                                           'Intervient lorsque le contrôle du juge est rendu '
+                                                           'nécessaire par la nature de l’affaire ou la '
+                                                           'qualité du requérant'],
+                                               'answer': ['Se caractérise par l’absence de litige',
+                                                          'Intervient lorsque le contrôle du juge est rendu '
+                                                          'nécessaire par la nature de l’affaire ou la '
+                                                          'qualité du requérant'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Se '
+                                                              'caractérise par l’absence de litige" ; '
+                                                              '"Intervient lorsque le contrôle du juge est '
+                                                              'rendu nécessaire par la nature de l’affaire '
+                                                              'ou la qualité du requérant".'},
+                                              {'question': 'Annales de synthèse - La procédure en '
+                                                           'matière gracieuse - propositions 5 a 6 (QCM 2/2)',
+                                               'options': ['Est introduite par voie d’assignation',
+                                                           'Repose sur un débat contradictoire',
+                                                           "Aucune proposition originale de ce groupe n'est "
+                                                           'exacte.',
+                                                           "L'ordonnance de refere tranche definitivement le "
+                                                           'principal.'],
+                                               'answer': ["Aucune proposition originale de ce groupe n'est "
+                                                          'exacte.'],
+                                               'explanation': "Le bloc source n'est pas annoté : le corrigé "
+                                                              'est reconstitué à partir des deux supports de '
+                                                              'cours de procédure civile; les formulations '
+                                                              'incertaines ne sont pas présentées comme '
+                                                              'règle générale. Le référé est une procédure '
+                                                              'contradictoire provisoire; la requête est non '
+                                                              'contradictoire lorsque la loi ou la nécessité '
+                                                              'le justifie, avec possibilité de '
+                                                              'rétractation. Réponse retenue : "Aucune '
+                                                              "proposition originale de ce groupe n'est "
+                                                              'exacte.".'}],
+ 'Exécution des décisions': [{'question': 'Annales 2019-2020 - L’exécution forcée du jugement - propositions '
+                                          '1 a 4 (QCM 1/2)',
+                              'options': ['Suppose que le jugement soit exécutoire',
+                                          'Suppose toujours que le jugement ait été préalablement notifié',
+                                          'Suppose que le jugement ait autorité de la chose jugée au '
+                                          'principal',
+                                          'Suppose que le jugement ne puisse faire l’objet d’un recours '
+                                          'suspensif'],
+                              'answer': ['Suppose que le jugement soit exécutoire',
+                                         'Suppose toujours que le jugement ait été préalablement notifié'],
+                              'explanation': "Le bloc source n'est pas annoté : le corrigé est reconstitué à "
+                                             'partir des deux supports de cours de procédure civile; les '
+                                             'formulations incertaines ne sont pas présentées comme règle '
+                                             "générale. L'exécution forcée exige un titre exécutoire et les "
+                                             "formalités applicables; depuis l'entrée en vigueur de la "
+                                             "réforme de 2020, l'exécution provisoire est en principe de "
+                                             'droit en première instance. Réponse retenue : "Suppose que le '
+                                             'jugement soit exécutoire" ; "Suppose toujours que le jugement '
+                                             'ait été préalablement notifié".'},
+                             {'question': 'Annales 2019-2020 - L’exécution forcée du jugement - propositions '
+                                          '5 a 5 (QCM 2/2)',
+                              'options': ['Suppose que le jugement soit revêtu de la formule exécutoire',
+                                          "L'execution forcee est possible sans titre executoire.",
+                                          "L'appel arrete toujours l'execution provisoire de droit.",
+                                          "L'execution provisoire ne peut jamais etre assortie d'une "
+                                          'garantie.'],
+                              'answer': ['Suppose que le jugement soit revêtu de la formule exécutoire'],
+                              'explanation': "Le bloc source n'est pas annoté : le corrigé est reconstitué à "
+                                             'partir des deux supports de cours de procédure civile; les '
+                                             'formulations incertaines ne sont pas présentées comme règle '
+                                             "générale. L'exécution forcée exige un titre exécutoire et les "
+                                             "formalités applicables; depuis l'entrée en vigueur de la "
+                                             "réforme de 2020, l'exécution provisoire est en principe de "
+                                             'droit en première instance. Réponse retenue : "Suppose que le '
+                                             'jugement soit revêtu de la formule exécutoire".'},
+                             {'question': 'Annales 2019-2020 - L’exécution provisoire de droit',
+                              'options': ['Sera supprimée en 2020',
+                                          'Peut être aménagée par le premier président de la Cour d’appel en '
+                                          'cas de violation manifeste du principe du contradictoire',
+                                          'S’applique aux ordonnances de référé ou sur requête',
+                                          "L'execution forcee est possible sans titre executoire."],
+                              'answer': ['S’applique aux ordonnances de référé ou sur requête'],
+                              'explanation': "Le bloc source n'est pas annoté : le corrigé est reconstitué à "
+                                             'partir des deux supports de cours de procédure civile; les '
+                                             'formulations incertaines ne sont pas présentées comme règle '
+                                             "générale. L'exécution forcée exige un titre exécutoire et les "
+                                             "formalités applicables; depuis l'entrée en vigueur de la "
+                                             "réforme de 2020, l'exécution provisoire est en principe de "
+                                             'droit en première instance. Réponse retenue : "S’applique aux '
+                                             'ordonnances de référé ou sur requête". Les délais et règles '
+                                             'anciennes sont à lire à la lumière du CPC en vigueur; '
+                                             "notamment, l'exécution provisoire de droit est devenue le "
+                                             'principe pour les décisions de première instance à compter de '
+                                             "2020. L'arrêt de l'exécution provisoire de droit suppose les "
+                                             "conditions cumulatives prévues par l'article 514-3 CPC; le "
+                                             'seul appel ou le seul risque excessif ne suffit pas.'},
+                             {'question': 'Annales 2019-2020 - L’exécution provisoire facultative',
+                              'options': ['A lieu aux risques de celui qui la poursuit',
+                                          'Peut être ordonnée chaque fois que le juge l’estime nécessaire et '
+                                          'compatible avec la nature de l’affaire si elle n’est pas '
+                                          'interdite par la loi',
+                                          'Peut être suspendue par le juge qui l’a décidée',
+                                          'Peut, si elle n’est pas respectée par l’appelant, entraîner la '
+                                          'caducité de l’appel'],
+                              'answer': ['A lieu aux risques de celui qui la poursuit',
+                                         'Peut être ordonnée chaque fois que le juge l’estime nécessaire et '
+                                         'compatible avec la nature de l’affaire si elle n’est pas interdite '
+                                         'par la loi'],
+                              'explanation': "Le bloc source n'est pas annoté : le corrigé est reconstitué à "
+                                             'partir des deux supports de cours de procédure civile; les '
+                                             'formulations incertaines ne sont pas présentées comme règle '
+                                             "générale. L'exécution forcée exige un titre exécutoire et les "
+                                             "formalités applicables; depuis l'entrée en vigueur de la "
+                                             "réforme de 2020, l'exécution provisoire est en principe de "
+                                             'droit en première instance. Réponse retenue : "A lieu aux '
+                                             'risques de celui qui la poursuit" ; "Peut être ordonnée chaque '
+                                             'fois que le juge l’estime nécessaire et compatible avec la '
+                                             'nature de l’affaire si elle n’est pas interdite par la loi". '
+                                             'Les délais et règles anciennes sont à lire à la lumière du CPC '
+                                             "en vigueur; notamment, l'exécution provisoire de droit est "
+                                             'devenue le principe pour les décisions de première instance à '
+                                             "compter de 2020. Pour l'exécution provisoire facultative, son "
+                                             'arrêt en appel relève des conditions des articles 514-3 et '
+                                             "514-4 CPC; le défaut d'exécution peut entraîner une radiation "
+                                             'dans les cas prévus, et non une caducité automatique de '
+                                             "l'appel. Réserve : l'énoncé ancien est conservé; lorsqu'une "
+                                             'formulation ne permet pas de trancher une exception, appliquer '
+                                             'la règle actuelle du CPC plutôt que généraliser la réponse '
+                                             "d'annale."},
+                             {'question': 'Annales 2023-2024 Session 1 - L’exécution forcée du jugement',
+                              'options': ['Suppose en principe que le jugement ait été préalablement notifié',
+                                          'Suppose que le jugement ait autorité de la chose jugée au '
+                                          'principal',
+                                          'Requiert la présentation d’une expédition revêtue de la formule '
+                                          'exécutoire',
+                                          'Peut être poursuivie pendant un délai de cinq ans'],
+                              'answer': ['Suppose en principe que le jugement ait été préalablement notifié',
+                                         'Requiert la présentation d’une expédition revêtue de la formule '
+                                         'exécutoire'],
+                              'explanation': 'Les annotations positives (+1/+2) du sujet 2023-2024 servent '
+                                             'de corrigé de départ; elles sont rapprochées des fiches de '
+                                             "cours actualisées. L'exécution forcée exige un titre "
+                                             "exécutoire et les formalités applicables; depuis l'entrée en "
+                                             "vigueur de la réforme de 2020, l'exécution provisoire est en "
+                                             'principe de droit en première instance. Réponse retenue : '
+                                             '"Suppose en principe que le jugement ait été préalablement '
+                                             'notifié" ; "Requiert la présentation d’une expédition revêtue '
+                                             'de la formule exécutoire". Les délais et règles anciennes sont '
+                                             "à lire à la lumière du CPC en vigueur; notamment, l'exécution "
+                                             'provisoire de droit est devenue le principe pour les décisions '
+                                             'de première instance à compter de 2020.'},
+                             {'question': 'Annales 2023-2024 Session 1 - L’exécution provisoire - '
+                                          'propositions 1 a 4 (QCM 1/2)',
+                              'options': ['Est toujours discrétionnairement décidée par le juge',
+                                          'Est aujourd’hui de droit pour les décisions de première instance '
+                                          'sauf si la loi ou la décision en décide autrement',
+                                          'Peut être subordonnée à la constitution d’une garantie par le '
+                                          'bénéficiaire de l’exécution',
+                                          'Ne peut jamais être arrêtée même s’il existe des moyens sérieux '
+                                          'd’annulation ou de réformation de la décision'],
+                              'answer': ['Est aujourd’hui de droit pour les décisions de première instance '
+                                         'sauf si la loi ou la décision en décide autrement',
+                                         'Peut être subordonnée à la constitution d’une garantie par le '
+                                         'bénéficiaire de l’exécution'],
+                              'explanation': 'Les annotations positives (+1/+2) du sujet 2023-2024 servent '
+                                             'de corrigé de départ; elles sont rapprochées des fiches de '
+                                             "cours actualisées. L'exécution forcée exige un titre "
+                                             "exécutoire et les formalités applicables; depuis l'entrée en "
+                                             "vigueur de la réforme de 2020, l'exécution provisoire est en "
+                                             'principe de droit en première instance. Réponse retenue : "Est '
+                                             'aujourd’hui de droit pour les décisions de première instance '
+                                             'sauf si la loi ou la décision en décide autrement" ; "Peut '
+                                             'être subordonnée à la constitution d’une garantie par le '
+                                             'bénéficiaire de l’exécution". Les délais et règles anciennes '
+                                             'sont à lire à la lumière du CPC en vigueur; notamment, '
+                                             "l'exécution provisoire de droit est devenue le principe pour "
+                                             "les décisions de première instance à compter de 2020. L'arrêt "
+                                             "de l'exécution provisoire de droit suppose les conditions "
+                                             "cumulatives prévues par l'article 514-3 CPC; le seul appel ou "
+                                             'le seul risque excessif ne suffit pas.'},
+                             {'question': 'Annales 2023-2024 Session 1 - L’exécution provisoire - '
+                                          'propositions 5 a 5 (QCM 2/2)',
+                              'options': ['Peut être arrêtée par le premier président de la Cour d’appel '
+                                          'statuant en référé',
+                                          "L'execution forcee est possible sans titre executoire.",
+                                          "L'appel arrete toujours l'execution provisoire de droit.",
+                                          "L'execution provisoire ne peut jamais etre assortie d'une "
+                                          'garantie.'],
+                              'answer': ['Peut être arrêtée par le premier président de la Cour d’appel '
+                                         'statuant en référé'],
+                              'explanation': 'Les annotations positives (+1/+2) du sujet 2023-2024 servent '
+                                             'de corrigé de départ; elles sont rapprochées des fiches de '
+                                             "cours actualisées. L'exécution forcée exige un titre "
+                                             "exécutoire et les formalités applicables; depuis l'entrée en "
+                                             "vigueur de la réforme de 2020, l'exécution provisoire est en "
+                                             'principe de droit en première instance. Réponse retenue : '
+                                             '"Peut être arrêtée par le premier président de la Cour d’appel '
+                                             'statuant en référé". Les délais et règles anciennes sont à '
+                                             "lire à la lumière du CPC en vigueur; notamment, l'exécution "
+                                             'provisoire de droit est devenue le principe pour les décisions '
+                                             "de première instance à compter de 2020. L'arrêt de l'exécution "
+                                             'provisoire de droit suppose les conditions cumulatives prévues '
+                                             "par l'article 514-3 CPC; le seul appel ou le seul risque "
+                                             'excessif ne suffit pas.'},
+                             {'question': 'Annales de synthèse - L’exécution forcée du jugement - '
+                                          'propositions 1 a 4 (QCM 1/3)',
+                              'options': ['Suppose que le jugement soit exécutoire',
+                                          'Suppose que le jugement ait autorité de la chose jugée au '
+                                          'principal',
+                                          'Suppose que le jugement soit passé en force de chose jugée',
+                                          'Suppose la présentation de la minute revêtue de la formule '
+                                          'exécutoire'],
+                              'answer': ['Suppose que le jugement soit exécutoire'],
+                              'explanation': "Le bloc source n'est pas annoté : le corrigé est reconstitué à "
+                                             'partir des deux supports de cours de procédure civile; les '
+                                             'formulations incertaines ne sont pas présentées comme règle '
+                                             "générale. L'exécution forcée exige un titre exécutoire et les "
+                                             "formalités applicables; depuis l'entrée en vigueur de la "
+                                             "réforme de 2020, l'exécution provisoire est en principe de "
+                                             'droit en première instance. Réponse retenue : "Suppose que le '
+                                             'jugement soit exécutoire". Les délais et règles anciennes sont '
+                                             "à lire à la lumière du CPC en vigueur; notamment, l'exécution "
+                                             'provisoire de droit est devenue le principe pour les décisions '
+                                             'de première instance à compter de 2020.'},
+                             {'question': 'Annales de synthèse - L’exécution forcée du jugement - '
+                                          'propositions 5 a 8 (QCM 2/3)',
+                              'options': ['Requiert la présentation d’une expédition revêtue de la formule '
+                                          'exécutoire',
+                                          'Peut être poursuivie pendant un délai de dix ans',
+                                          'Peut sur autorisation du juge intervenir un jour férié',
+                                          'Suppose toujours que le jugement ait été préalablement notifié'],
+                              'answer': ['Requiert la présentation d’une expédition revêtue de la formule '
+                                         'exécutoire',
+                                         'Peut être poursuivie pendant un délai de dix ans',
+                                         'Peut sur autorisation du juge intervenir un jour férié',
+                                         'Suppose toujours que le jugement ait été préalablement notifié'],
+                              'explanation': "Le bloc source n'est pas annoté : le corrigé est reconstitué à "
+                                             'partir des deux supports de cours de procédure civile; les '
+                                             'formulations incertaines ne sont pas présentées comme règle '
+                                             "générale. L'exécution forcée exige un titre exécutoire et les "
+                                             "formalités applicables; depuis l'entrée en vigueur de la "
+                                             "réforme de 2020, l'exécution provisoire est en principe de "
+                                             'droit en première instance. Réponse retenue : "Requiert la '
+                                             'présentation d’une expédition revêtue de la formule '
+                                             'exécutoire" ; "Peut être poursuivie pendant un délai de dix '
+                                             'ans" ; "Peut sur autorisation du juge intervenir un jour '
+                                             'férié" ; "Suppose toujours que le jugement ait été '
+                                             'préalablement notifié". Les délais et règles anciennes sont à '
+                                             "lire à la lumière du CPC en vigueur; notamment, l'exécution "
+                                             'provisoire de droit est devenue le principe pour les décisions '
+                                             'de première instance à compter de 2020.'},
+                             {'question': 'Annales de synthèse - L’exécution forcée du jugement - '
+                                          'propositions 9 a 10 (QCM 3/3)',
+                              'options': ['Peut intervenir n’importe quel jour et à n’importe quelle heure',
+                                          'Suppose que le jugement ne puisse faire l’objet d’un recours '
+                                          'suspensif',
+                                          "Aucune proposition originale de ce groupe n'est exacte.",
+                                          "L'execution forcee est possible sans titre executoire."],
+                              'answer': ["Aucune proposition originale de ce groupe n'est exacte."],
+                              'explanation': "Le bloc source n'est pas annoté : le corrigé est reconstitué à "
+                                             'partir des deux supports de cours de procédure civile; les '
+                                             'formulations incertaines ne sont pas présentées comme règle '
+                                             "générale. L'exécution forcée exige un titre exécutoire et les "
+                                             "formalités applicables; depuis l'entrée en vigueur de la "
+                                             "réforme de 2020, l'exécution provisoire est en principe de "
+                                             'droit en première instance. Réponse retenue : "Aucune '
+                                             'proposition originale de ce groupe n\'est exacte.". Les délais '
+                                             'et règles anciennes sont à lire à la lumière du CPC en '
+                                             "vigueur; notamment, l'exécution provisoire de droit est "
+                                             'devenue le principe pour les décisions de première instance à '
+                                             'compter de 2020.'},
+                             {'question': 'Annales de synthèse - L’exécution provisoire - propositions '
+                                          '1 a 4 (QCM 1/3)',
+                              'options': ['Est de droit pour les décisions de première instance sauf si la '
+                                          'loi ou la décision en décide autrement',
+                                          'Peut toujours être ordonnée par la formation collégiale de la '
+                                          'Cour d’appel si elle a été refusée par le tribunal',
+                                          'Peut être arrêtée uniquement en cas de violation manifeste du '
+                                          'principe du contradictoire ou de l’article 12 et si l’exécution '
+                                          'risque d’entraîner des conséquences manifestement excessives',
+                                          'Peut être arrêtée par le premier président de la Cour d’appel '
+                                          'statuant en référé'],
+                              'answer': ['Est de droit pour les décisions de première instance sauf si la '
+                                         'loi ou la décision en décide autrement',
+                                         'Peut être arrêtée par le premier président de la Cour d’appel '
+                                         'statuant en référé'],
+                              'explanation': "Le bloc source n'est pas annoté : le corrigé est reconstitué à "
+                                             'partir des deux supports de cours de procédure civile; les '
+                                             'formulations incertaines ne sont pas présentées comme règle '
+                                             "générale. L'exécution forcée exige un titre exécutoire et les "
+                                             "formalités applicables; depuis l'entrée en vigueur de la "
+                                             "réforme de 2020, l'exécution provisoire est en principe de "
+                                             'droit en première instance. Réponse retenue : "Est de droit '
+                                             'pour les décisions de première instance sauf si la loi ou la '
+                                             'décision en décide autrement" ; "Peut être arrêtée par le '
+                                             'premier président de la Cour d’appel statuant en référé". Les '
+                                             'délais et règles anciennes sont à lire à la lumière du CPC en '
+                                             "vigueur; notamment, l'exécution provisoire de droit est "
+                                             'devenue le principe pour les décisions de première instance à '
+                                             "compter de 2020. L'arrêt de l'exécution provisoire de droit "
+                                             "suppose les conditions cumulatives prévues par l'article 514-3 "
+                                             'CPC; le seul appel ou le seul risque excessif ne suffit pas. '
+                                             "Réserve : l'énoncé ancien est conservé; lorsqu'une formulation "
+                                             'ne permet pas de trancher une exception, appliquer la règle '
+                                             "actuelle du CPC plutôt que généraliser la réponse d'annale."},
+                             {'question': 'Annales de synthèse - L’exécution provisoire - propositions '
+                                          '5 a 8 (QCM 2/3)',
+                              'options': ['Peut toujours être aménagée lorsqu’elle est de droit',
+                                          'Peut être ordonnée chaque fois que le juge l’estime nécessaire et '
+                                          'compatible avec la nature de l’affaire si elle n’est pas '
+                                          'interdite par la loi',
+                                          'Peut être subordonnée à la constitution d’une garantie par le '
+                                          'bénéficiaire de l’exécution',
+                                          'Est automatiquement attachée à certaines décisions comme les '
+                                          'ordonnances de référé ou les décisions du juge de l’exécution'],
+                              'answer': ['Peut être ordonnée chaque fois que le juge l’estime nécessaire et '
+                                         'compatible avec la nature de l’affaire si elle n’est pas interdite '
+                                         'par la loi',
+                                         'Peut être subordonnée à la constitution d’une garantie par le '
+                                         'bénéficiaire de l’exécution',
+                                         'Est automatiquement attachée à certaines décisions comme les '
+                                         'ordonnances de référé ou les décisions du juge de l’exécution'],
+                              'explanation': "Le bloc source n'est pas annoté : le corrigé est reconstitué à "
+                                             'partir des deux supports de cours de procédure civile; les '
+                                             'formulations incertaines ne sont pas présentées comme règle '
+                                             "générale. L'exécution forcée exige un titre exécutoire et les "
+                                             "formalités applicables; depuis l'entrée en vigueur de la "
+                                             "réforme de 2020, l'exécution provisoire est en principe de "
+                                             'droit en première instance. Réponse retenue : "Peut être '
+                                             'ordonnée chaque fois que le juge l’estime nécessaire et '
+                                             'compatible avec la nature de l’affaire si elle n’est pas '
+                                             'interdite par la loi" ; "Peut être subordonnée à la '
+                                             'constitution d’une garantie par le bénéficiaire de '
+                                             'l’exécution" ; "Est automatiquement attachée à certaines '
+                                             'décisions comme les ordonnances de référé ou les décisions du '
+                                             'juge de l’exécution". Les délais et règles anciennes sont à '
+                                             "lire à la lumière du CPC en vigueur; notamment, l'exécution "
+                                             'provisoire de droit est devenue le principe pour les décisions '
+                                             "de première instance à compter de 2020. L'arrêt de l'exécution "
+                                             'provisoire de droit suppose les conditions cumulatives prévues '
+                                             "par l'article 514-3 CPC; le seul appel ou le seul risque "
+                                             "excessif ne suffit pas. Réserve : l'énoncé ancien est "
+                                             "conservé; lorsqu'une formulation ne permet pas de trancher une "
+                                             'exception, appliquer la règle actuelle du CPC plutôt que '
+                                             "généraliser la réponse d'annale."},
+                             {'question': 'Annales de synthèse - L’exécution provisoire - propositions '
+                                          '9 a 12 (QCM 3/3)',
+                              'options': ['Déroge au principe de l’effet suspensif de l’appel',
+                                          'Peut en tout état de cause être arrêtée par le juge qui l’a '
+                                          'prononcée',
+                                          'Peut être suspendue par le juge qui l’a décidée',
+                                          'N’ouvre pas droit, s’il y a infirmation en appel, à la réparation '
+                                          'des dommages qu’elle a pu faire naître'],
+                              'answer': ['Déroge au principe de l’effet suspensif de l’appel'],
+                              'explanation': "Le bloc source n'est pas annoté : le corrigé est reconstitué à "
+                                             'partir des deux supports de cours de procédure civile; les '
+                                             'formulations incertaines ne sont pas présentées comme règle '
+                                             "générale. L'exécution forcée exige un titre exécutoire et les "
+                                             "formalités applicables; depuis l'entrée en vigueur de la "
+                                             "réforme de 2020, l'exécution provisoire est en principe de "
+                                             'droit en première instance. Réponse retenue : "Déroge au '
+                                             'principe de l’effet suspensif de l’appel". Les délais et '
+                                             'règles anciennes sont à lire à la lumière du CPC en vigueur; '
+                                             "notamment, l'exécution provisoire de droit est devenue le "
+                                             'principe pour les décisions de première instance à compter de '
+                                             "2020. L'arrêt de l'exécution provisoire de droit suppose les "
+                                             "conditions cumulatives prévues par l'article 514-3 CPC; le "
+                                             'seul appel ou le seul risque excessif ne suffit pas. Réserve : '
+                                             "l'énoncé ancien est conservé; lorsqu'une formulation ne permet "
+                                             'pas de trancher une exception, appliquer la règle actuelle du '
+                                             "CPC plutôt que généraliser la réponse d'annale."}]}
+_PROCEDURE_ANNALS_SUBJECT = next(k for k in QCM_DATA if k.startswith('Proc'))
+for _chapter, _questions in _PROCEDURE_WORD_ANNALS.items():
+    QCM_DATA[_PROCEDURE_ANNALS_SUBJECT][_chapter].extend(_questions)

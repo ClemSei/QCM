@@ -14,16 +14,16 @@ py -m streamlit run app.py
 Modifie `qcm_data.py`. Les matières contiennent des chapitres, eux-mêmes constitués
 de questions. Chaque question doit avoir un énoncé, une liste d’options et une réponse exacte
 correspondant à une option, ou une liste de réponses exactes si plusieurs choix
-sont justes. L’explication est facultative.
+sont justes. Une explication doit justifier chaque corrigé.
 
 ```python
 "Nom de la matière": {
     "Nom du chapitre": [
         {
             "question": "Énoncé de la question ?",
-            "options": ["Option A", "Option B", "Option C"],
+            "options": ["Option A", "Option B", "Option C", "Option D"],
             "answer": ["Option B"],
-            "explanation": "Explication facultative de la réponse.",
+            "explanation": "Explication qui justifie le corrigé.",
         },
     ],
 },
@@ -33,7 +33,7 @@ Les 160 questions du texte transmis ont été ajoutées à DIP et réparties ent
 quatre chapitres relevés dans le cours. Contrats Spéciaux contient 90 questions
 fondées sur les PDF du cours, réparties entre l’introduction et la formation de la
 vente, les avant-contrats, les effets et garanties de la vente, et le contrat
-d’entreprise. Procédure Civile reste en attente de ses chapitres et QCM.
+d’entreprise. La banque conserve les 56 QCM déjà présents (dont les annales photographiées) et ajoute 235 QCM issus de 150 questions Word distinctes. Le document source contient 44 questions 2019–2020, 42 questions 2023–2024 Session 1 et 79 questions dans ANNALS SYNTHESE ; 15 doublons stricts d’intitulé et de propositions après retrait des annotations de points sont dédupliqués. Ces 150 questions distinctes sont réparties en 50 QCM pour 2019–2020, 57 pour 2023–2024 Session 1 et 128 pour ANNALS SYNTHESE, sans perdre de proposition. Total Procédure Civile : 291 QCM. Les corrigés 2023–2024 s’appuient sur les points positifs ; les blocs non annotés sont corrigés à partir des fiches et notes de cours, en signalant les règles anciennes actualisées, notamment depuis le décret du 18 juillet 2025.
 
 Pour une seule bonne réponse, `answer` peut aussi être une chaîne :
 `"answer": "Option B"`.
